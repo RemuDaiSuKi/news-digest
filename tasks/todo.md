@@ -21,24 +21,34 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Dependencies:** None
 **Files:** `index.html`、`README.md`、`.gitignore`
 
-### T2：實測雲端排程任務（S，需要你操作）
+### T2：實測雲端排程任務（S，需要你操作）✅ 2026-11-28 完成
 
-**Description:** 建立網路權限為 Full 的雲端環境，再建一個一次性的排程任務，提示詞是：搜尋 1 則台灣 NBA 新聞和 1 則國際 AI 新聞，打開原文，把標題、網址和前 100 字寫進 `spike/test.json`，push 到 `main`。用「Run now」執行。
+**Description:** 建立網路權限為 Full 的雲端環境，再建一個一次性的排程任務，提示詞是：搜尋 1 則台灣 NBA 新聞和 1 則國際 AI 新聞，打開原文，把標題、網址和自己寫的 100 字內摘要寫進 `spike/test.json`，push 到 `main`。
 
 **Acceptance criteria:**
-- [ ] `main` 上出現 `spike/test.json`，網址打得開而且內容相符
-- [ ] 記錄這次 run 用了多少額度（到 usage 頁面看）
-- [ ] 確認用了哪些工具：網路搜尋、讀取網頁，還是 `curl`
-- [ ] 在雲端用 `curl` 抓一個台灣和一個國際媒體的 RSS，確認 Full 網路下抓得到（T4b 的腳本要在雲端跑）
+- [x] `main` 上出現 `spike/test.json`，網址打得開而且內容相符
+- [x] 記錄這次 run 用了多少額度（到 usage 頁面看）
+- [x] 確認用了哪些工具：網路搜尋、讀取網頁，還是 `curl`
+- [x] 在雲端用 `curl` 抓一個台灣和一個國際媒體的 RSS，確認 Full 網路下抓得到（T4b 的腳本要在雲端跑）
 
 **Verification:**
-- [ ] 手動：檢查 GitHub 上的 commit，並打開 JSON 裡的網址
+- [x] 手動：檢查 GitHub 上的 commit，並打開 JSON 裡的網址
+
+**實測結果（2026-11-28）：**
+- 環境 `news-digest`（Full 網路，id `env_016xoBzCs96GntpkJYLURR7b`），排程任務 `trig_01X3yEQ5v5FRxH16HA5eUusW`（一次性，Sonnet，不附加 connector）。這個任務是用 RemoteTrigger API 建立的。
+- **第 1 次執行（約 90 秒）：** 搜尋、讀網頁、curl、RSS 都正常，但 push 到 `main` 回傳 403：「Claude doesn't have GitHub access」。**要 push 就必須在 repo 安裝 Claude GitHub App**。只連結 GitHub 帳號不夠，plan.md 原本的說法是錯的。
+- **安裝 Claude GitHub App 之後（只授權 `news-digest`），第 2 次執行成功 push**。commit 作者是 `Claude <noreply@anthropic.com>`，不會公開個人 email。
+- 工具：WebSearch、WebFetch、Bash(curl) 都能用。雲端 Node 是 v22.23.5。
+- **WebFetch 會擋部分網域：** `www.bbc.co.uk` 回「unable to fetch」，但同一個網址用 curl 可以抓到（HTTP 200）。改用 curl 時，任務只讀了 og:description，沒有讀全文，不符合精讀規則，所以新增了 T4c。
+- RSS：iThome、BBC World 都回 200。
+- 抽查：NOWnews（NBA 11/26 戰報）標題、日期、比分和人名都和原文相符；TechCrunch（Character.AI 聊天紀錄拍賣）的 42 州、2,100 萬帳號、12/1 拍賣也都相符。TechCrunch 擋本機的 curl（Cloudflare），但雲端的 WebFetch 讀得到。
+- 用量：第 1 次執行前後，5 小時從 12% 升到 17%（+5），每週從 6% 升到 7%（+1）。但這段時間本機的 Claude Code 對話（Opus）也在扣同一個額度，所以 +5 是上限，不是雲端任務的實際用量。T8 要在沒有同時使用 Claude 時量。
 
 **Dependencies:** T1
 **Files:** `spike/test.json`（排程任務產生，驗證完刪除）
 
 ### Checkpoint 0
-- [ ] T1、T2 都通過
+- [x] T1、T2 都通過（T1 的手機檢查待你確認）
 - [ ] 不通的話先停下來，討論 RSS 等替代方案再繼續
 
 ---
@@ -106,6 +116,23 @@ Source: `SPEC.md`、`tasks/plan.md`
 
 **Dependencies:** None（可以和 T3、T4 同時做）
 **Files:** `routine/sources.json`、`scripts/fetch-feeds.mjs`、`tests/fetch-feeds.test.mjs`、`tests/fixtures/*.xml`
+
+### T4c：讀文章內文的腳本（S）
+
+**Description:** T2 發現 WebFetch 會擋部分網域（例如 `bbc.co.uk`），但 curl 抓得到。可是直接讀原始 HTML 太花 token，只讀描述又不算精讀。所以實作 `scripts/read-article.mjs <url>`：用 Node 內建的 `fetch` 抓網頁，取出標題、發布時間和內文，輸出精簡的 JSON。內文依序找：JSON-LD 的 `articleBody`、`<article>` 裡的 `<p>`，最後才用整頁的 `<p>`。去掉 script、style、nav、footer 等雜訊，內文上限約 6,000 字。不使用任何套件。Routine 在 WebFetch 失敗時才改用這支腳本。
+
+**Acceptance criteria:**
+- [ ] 輸出 `{ url, final_url, status, title, published, text, truncated }`；抓不到或不是 HTML 時，輸出 `error` 並以 exit code 1 結束
+- [ ] 內文不含 HTML 標籤，HTML 實體已解碼，連續空白已合併
+- [ ] 有 JSON-LD `articleBody` 時優先用它；`published` 從 `datePublished` 或 `article:published_time` 取得
+- [ ] 只接受 `https://` 網址，逾時 15 秒
+
+**Verification:**
+- [ ] `node --test tests/` 通過（`tests/read-article.test.mjs`，用 `tests/fixtures/` 的 HTML 範例和假的 `fetch`）
+- [ ] 手動：對一篇 BBC 和一篇台灣媒體的文章實跑，內文和網頁上看到的一致
+
+**Dependencies:** None
+**Files:** `scripts/read-article.mjs`、`tests/read-article.test.mjs`、`tests/fixtures/*.html`
 
 ### Checkpoint 1
 - [ ] `node --test tests/` 全部通過
@@ -194,7 +221,7 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Verification:**
 - [ ] 手動：打開 Pages 看當天日報，並記錄這次的用量（預估 10～14%，上限 25%）
 
-**Dependencies:** T2、T4、T4b、T5
+**Dependencies:** T2、T4、T4b、T4c、T5
 **Files:** `routine/PROMPT.md`、`README.md`（加上排程設定步驟）
 
 ### T9：設定每天 05:37 的排程，觀察第一週（XS，需要你操作）

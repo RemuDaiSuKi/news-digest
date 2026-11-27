@@ -104,6 +104,7 @@ routine/sources.json     → 每個領域的優先來源和 RSS 網址
 scripts/validate.mjs     → 檢查 JSON 格式、則數、網址、日期
 scripts/prune.mjs        → 刪除超過 7 天的日報並更新 index.json
 scripts/fetch-feeds.mjs  → 抓 sources.json 的 RSS，輸出時間範圍內的候選新聞
+scripts/read-article.mjs → WebFetch 被擋時，抓網頁並只輸出標題、發布時間和內文
 tests/                   → validate、prune、fetch-feeds、渲染邏輯的測試
 usage_prediction/        → Pro 額度用量預測模型（USAGE-MODEL.md、usage_model.py）
 SPEC.md                  → 本文件

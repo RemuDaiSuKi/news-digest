@@ -19,7 +19,7 @@ Source spec: `SPEC.md`（2026-11-22 核准）
 | 排程時間 | 有每天等預設選項，也能自訂 cron。cron 用 UTC，可加 `CRON_TZ=` 指定時區。整點啟動可能晚幾分鐘 | 用 `CRON_TZ=Asia/Taipei 37 5 * * *`，05:37 開始跑，06:00 前後就能看到 |
 | 方案與額度 | Pro 可用，扣訂閱額度的方式和互動式 session 一樣。額度用完、又沒開額外用量時，執行會被拒 | 和規格一致。文件沒寫每天執行次數上限 |
 | 網路 | 預設環境是「Limited」，只開放套件庫、GitHub 等網域，新聞網站很可能被擋。可以改成「Full」（任何網域） | **要建立一個 Full 網路的環境**。網路搜尋工具在雲端能不能用，文件沒寫，所以 T2 要先實測 |
-| repo 存取 | 需要連結 GitHub 身分，在任務的進階設定選 repo。只用排程的話不需要安裝 GitHub App | 你在 claude.ai 連結 GitHub 即可 |
+| repo 存取 | 需要連結 GitHub 身分，在任務的進階設定選 repo | **T2 實測更正（2026-11-28）：** 只連結 GitHub 可以 clone，但 push 會被拒（403）。必須在 repo 安裝 Claude GitHub App。已安裝，只授權 `news-digest` |
 | 手動測試 | 任務頁有「Run now」 | T2、T8 都用它測試 |
 | Node | 雲端環境預裝 Node 22 | 腳本不需要 setup script |
 
@@ -38,17 +38,18 @@ Source spec: `SPEC.md`（2026-11-22 核准）
 
 ### Phase 0：先排除最大風險
 - [x] T1：建立 repo、啟用 GitHub Pages，放一個佔位頁 *（需要你操作）*
-- [ ] T2：實測雲端排程任務能不能搜尋、打開新聞網站，並 push 到 `main` *（需要你操作）*
+- [x] T2：實測雲端排程任務能不能搜尋、打開新聞網站，並 push 到 `main` *（需要你操作）*，結果見 `tasks/todo.md` 的 T2
 
 ### Checkpoint 0
-- [ ] 手機打得開佔位網址
-- [ ] 測試 run 有 push 一個檔案到 `main`，而且從台灣和國際新聞網站都抓得到內容
+- [ ] 手機打得開佔位網址（待你確認）
+- [x] 測試 run 有 push 一個檔案到 `main`，而且從台灣和國際新聞網站都抓得到內容
 - [ ] 不通的話先停下來，和你討論替代方案
 
 ### Phase 1：資料核心
 - [x] T3：定義 JSON 格式和 `validate.mjs`，加上範例資料和測試
 - [ ] T4：`prune.mjs`，只保留 7 天並更新 `index.json`，加上測試
 - [ ] T4b：`routine/sources.json` 來源清單（查證 RSS 網址）和 `fetch-feeds.mjs` 候選腳本，加上測試
+- [ ] T4c：`read-article.mjs`，WebFetch 被擋時用來讀文章內文，加上測試
 
 ### Checkpoint 1
 - [ ] `node --test tests/` 全部通過
@@ -119,13 +120,13 @@ Phase 4 只依賴 Phase 1，可以和 Phase 3 同時進行。但 Phase 3 要等�
 ## 目前狀態
 
 - **已完成：** 需求訪談 → `SPEC.md` 已核准 → 本計畫已寫好。
-- **已完成（2026-11-28）：** T1、T3。
-  - repo：https://github.com/RemuDaiSuKi/news-digest（公開，`main` 沒有分支保護）
+- **已完成（2026-11-28）：** T1、T2、T3。
+  - repo：https://github.com/RemuDaiSuKi/news-digest（公開，`main` 沒有分支保護，已安裝 Claude GitHub App）
   - 網頁：https://remudaisuki.github.io/news-digest/
-  - gh 2.106.0 已安裝並登入（`C:Program FilesGitHub CLIgh.exe`）
+  - gh 2.106.0 已安裝並登入（`C:\Program Files\GitHub CLI\gh.exe`）
   - 這個 repo 的 commit email 設成 GitHub noreply（只設在 repo 的 local config，全域設定不動），避免公開個人 email。之後在這個 repo commit 都會用它。
-- **下一步：** T2（需要使用者在 claude.ai 操作）；不需要使用者的 T4、T4b 可以先做。
-- **下一步：** T1（建立 repo）。同一時間也可以先做 T3（不需要網路）。
+  - 雲端環境 `news-digest`（Full 網路）已建立。T2 的一次性測試任務已經跑完，不會再執行；要刪除的話到 https://claude.ai/code/routines 。
+- **下一步：** T4、T4b、T4c（都不需要使用者操作），然後是 Phase 2。
 
 ## 使用者偏好（訪談時確認的）
 
@@ -181,7 +182,7 @@ odejs`，新開的終端機才會在 PATH 裡）。腳本設計成 Node 20 以�
 
 ## T2 的設定步驟（使用者在 claude.ai 操作，Claude 在旁說明）
 
-1. 在 claude.ai 的 Claude Code 設定裡連結 GitHub 帳號（排程任務 clone repo 用）。只用排程的話不需要安裝 GitHub App。
+1. 在 claude.ai 的 Claude Code 設定裡連結 GitHub 帳號（排程任務 clone repo 用），並在 repo 安裝 Claude GitHub App（push 需要，T2 實測確認）。
 2. 建立一個雲端環境，例如命名為 `news-digest`：
    - 網路權限選 **Full**（任何網域）。預設的 Limited 只開放 GitHub、套件庫等網站，新聞網站會被擋，回傳 403 或 ENOTFOUND。
    - 不需要 setup script，雲端已經預裝 Node 22。
