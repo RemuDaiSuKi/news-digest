@@ -45,19 +45,19 @@ Source: `SPEC.md`、`tasks/plan.md`
 
 ## Phase 1：資料核心
 
-### T3：JSON 格式和驗證腳本（M）
+### T3：JSON 格式和驗證腳本（M）✅ 2026-11-28 完成
 
 **Description:** 實作 `scripts/validate.mjs`，檢查 `data/topics.json`、`data/index.json`、`data/digests/*.json` 是否符合 SPEC 的格式，再放一份 7 個領域（4 重 3 輕）的範例日報給後面的頁面開發用。
 
 **Acceptance criteria:**
-- [ ] 符合格式的範例資料通過驗證，exit code 0
-- [ ] `topics.json`：每個領域都要有 `name` 和 `tier`，`tier` 只能是 `heavy` 或 `light`，名稱不能重複
-- [ ] 以下情況會報錯：缺欄位、重領域精讀不在 1～5 則或快訊超過 5 則、輕領域精讀不在 1～4 則或有快訊、精讀少於 3 則卻沒有 `note`、網址不是 https、日期不是 `YYYY-MM-DD`、同一天有重複網址（精讀和快訊一起算）、`index.json` 和實際檔案對不上
-- [ ] 錯誤訊息指出是哪個檔案、哪個欄位
+- [x] 符合格式的範例資料通過驗證，exit code 0
+- [x] `topics.json`：每個領域都要有 `name` 和 `tier`，`tier` 只能是 `heavy` 或 `light`，名稱不能重複
+- [x] 以下情況會報錯：缺欄位、重領域精讀不在 1～5 則或快訊超過 5 則、輕領域精讀不在 1～4 則或有快訊、精讀少於 3 則卻沒有 `note`、網址不是 https、日期不是 `YYYY-MM-DD`、同一天有重複網址（精讀和快訊一起算）、`index.json` 和實際檔案對不上
+- [x] 錯誤訊息指出是哪個檔案、哪個欄位
 
 **Verification:**
-- [ ] `node --test tests/` 通過
-- [ ] `node scripts/validate.mjs` 對範例資料回報 OK
+- [x] `node --test tests/` 通過
+- [x] `node scripts/validate.mjs` 對範例資料回報 OK
 
 **Dependencies:** None（可以和 Phase 0 同時做）
 **Files:** `scripts/validate.mjs`、`tests/validate.test.mjs`、`data/topics.json`、`data/index.json`、`data/digests/2026-11-22.json`（範例）

@@ -46,7 +46,7 @@ Source spec: `SPEC.md`（2026-11-22 核准）
 - [ ] 不通的話先停下來，和你討論替代方案
 
 ### Phase 1：資料核心
-- [ ] T3：定義 JSON 格式和 `validate.mjs`，加上範例資料和測試
+- [x] T3：定義 JSON 格式和 `validate.mjs`，加上範例資料和測試
 - [ ] T4：`prune.mjs`，只保留 7 天並更新 `index.json`，加上測試
 - [ ] T4b：`routine/sources.json` 來源清單（查證 RSS 網址）和 `fetch-feeds.mjs` 候選腳本，加上測試
 
@@ -119,7 +119,8 @@ Phase 4 只依賴 Phase 1，可以和 Phase 3 同時進行。但 Phase 3 要等�
 ## 目前狀態
 
 - **已完成：** 需求訪談 → `SPEC.md` 已核准 → 本計畫已寫好。
-- **還沒開始：** 沒有任何程式碼、沒有 git repo、沒有 GitHub repo。
+- **已完成（2026-11-28）：** 本機 `git init`（`main` 分支，還沒有 remote）；T3 完成。
+- **還沒開始：** GitHub repo、T1 的 gh 安裝和 push。
 - **下一步：** T1（建立 repo）。同一時間也可以先做 T3（不需要網路）。
 
 ## 使用者偏好（訪談時確認的）
@@ -145,7 +146,8 @@ Phase 4 只依賴 Phase 1，可以和 Phase 3 同時進行。但 Phase 3 要等�
 | 工具 | 狀態 |
 |---|---|
 | git | 2.55.0（Git for Windows，內含 Git Credential Manager） |
-| node | v24.21.0（腳本設計成 Node 20 以上就能跑；雲端是 Node 22） |
+| node | 2026-11-28 發現沒裝，用 winget 裝了 LTS v26.13.1（`C:Program Files
+odejs`，新開的終端機才會在 PATH 裡）。腳本設計成 Node 20 以上就能跑；雲端是 Node 22 |
 | gh（GitHub CLI） | **沒有安裝** |
 | 作業系統 | Windows 11，預設 shell 是 PowerShell 5.1 |
 

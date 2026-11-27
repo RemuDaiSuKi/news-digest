@@ -1,0 +1,33 @@
+{
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light"
+    },
+    {
+      "name": "F1",
+      "tier": "light"
+    },
+    {
+      "name": "遊戲",
+      "tier": "light"
+    },
+    {
+      "name": "AI",
+      "tier": "heavy"
+    },
+    {
+      "name": "科技",
+      "tier": "heavy"
+    },
+    {
+      "name": "國際",
+      "tier": "heavy"
+    },
+    {
+      "name": "股市",
+      "tier": "heavy"
+    }
+  ],
+  "updated_at": "2026-11-28T08:30:00+08:00"
+}
