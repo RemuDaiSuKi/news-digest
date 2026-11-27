@@ -1,0 +1,258 @@
+# Tasks: 個人新聞日報 V1
+
+Source: `SPEC.md`、`tasks/plan.md`
+大小：S = 1～2 個檔案，M = 3～5 個檔案
+
+---
+
+## Phase 0：先排除最大風險
+
+### T1：建立 repo、啟用 Pages、放佔位頁（S，Claude 用 gh 做，使用者只需登入 gh）
+
+**Description:** 由 Claude 用 `gh` 建立公開 repo `news-digest`，放一個最簡單的 `index.html` 和 `README.md`，開啟 GitHub Pages（從 `main` 分支的根目錄發布），確認手機打得開。這台電腦還沒裝 gh，詳細步驟見 `tasks/plan.md` 的「T1 的具體做法」。安裝 gh、建立公開 repo、第一次 push 之前，都要先問使用者。
+
+**Acceptance criteria:**
+- [ ] `https://<帳號>.github.io/news-digest/` 顯示佔位頁
+- [ ] repo 是公開的，`main` 沒有分支保護
+
+**Verification:**
+- [ ] 手動：手機和電腦都打得開網址
+
+**Dependencies:** None
+**Files:** `index.html`、`README.md`、`.gitignore`
+
+### T2：實測雲端排程任務（S，需要你操作）
+
+**Description:** 建立網路權限為 Full 的雲端環境，再建一個一次性的排程任務，提示詞是：搜尋 1 則台灣 NBA 新聞和 1 則國際 AI 新聞，打開原文，把標題、網址和前 100 字寫進 `spike/test.json`，push 到 `main`。用「Run now」執行。
+
+**Acceptance criteria:**
+- [ ] `main` 上出現 `spike/test.json`，網址打得開而且內容相符
+- [ ] 記錄這次 run 用了多少額度（到 usage 頁面看）
+- [ ] 確認用了哪些工具：網路搜尋、讀取網頁，還是 `curl`
+- [ ] 在雲端用 `curl` 抓一個台灣和一個國際媒體的 RSS，確認 Full 網路下抓得到（T4b 的腳本要在雲端跑）
+
+**Verification:**
+- [ ] 手動：檢查 GitHub 上的 commit，並打開 JSON 裡的網址
+
+**Dependencies:** T1
+**Files:** `spike/test.json`（排程任務產生，驗證完刪除）
+
+### Checkpoint 0
+- [ ] T1、T2 都通過
+- [ ] 不通的話先停下來，討論 RSS 等替代方案再繼續
+
+---
+
+## Phase 1：資料核心
+
+### T3：JSON 格式和驗證腳本（M）
+
+**Description:** 實作 `scripts/validate.mjs`，檢查 `data/topics.json`、`data/index.json`、`data/digests/*.json` 是否符合 SPEC 的格式，再放一份 7 個領域（4 重 3 輕）的範例日報給後面的頁面開發用。
+
+**Acceptance criteria:**
+- [ ] 符合格式的範例資料通過驗證，exit code 0
+- [ ] `topics.json`：每個領域都要有 `name` 和 `tier`，`tier` 只能是 `heavy` 或 `light`，名稱不能重複
+- [ ] 以下情況會報錯：缺欄位、重領域精讀不在 1～5 則或快訊超過 5 則、輕領域精讀不在 1～4 則或有快訊、精讀少於 3 則卻沒有 `note`、網址不是 https、日期不是 `YYYY-MM-DD`、同一天有重複網址（精讀和快訊一起算）、`index.json` 和實際檔案對不上
+- [ ] 錯誤訊息指出是哪個檔案、哪個欄位
+
+**Verification:**
+- [ ] `node --test tests/` 通過
+- [ ] `node scripts/validate.mjs` 對範例資料回報 OK
+
+**Dependencies:** None（可以和 Phase 0 同時做）
+**Files:** `scripts/validate.mjs`、`tests/validate.test.mjs`、`data/topics.json`、`data/index.json`、`data/digests/2026-11-22.json`（範例）
+
+### T4：只保留 7 天的清理腳本（S）
+
+**Description:** 實作 `scripts/prune.mjs --today YYYY-MM-DD --keep 7`，刪掉超過範圍的日報，並重寫 `index.json`（日期新的在前）。沒帶 `--today` 時用台北時間的今天。
+
+**Acceptance criteria:**
+- [ ] today=2026-11-22 時，保留 11/16～11/22，11/15 以前的刪除
+- [ ] 跨月、跨年也正確（例如 2027-01-03 保留 2026-12-28～2027-01-03）
+- [ ] 不足 7 天時不刪任何檔案
+
+**Verification:**
+- [ ] `node --test tests/` 通過（用暫存資料夾測試）
+
+**Dependencies:** T3
+**Files:** `scripts/prune.mjs`、`tests/prune.test.mjs`
+
+### T4b：來源清單和 RSS 候選腳本（M）
+
+**Description:** 建立 `routine/sources.json`，每個初始領域列出台灣和國際的優先媒體（草稿見下方），逐一查證 RSS 網址：實際抓一次，確認是 RSS 2.0 或 Atom、有發布時間、網址是 https。查不到或抓不到的，`feeds` 留空陣列；有付費牆的標 `brief_only: true`。實作 `scripts/fetch-feeds.mjs --hours 24`：讀 `sources.json`，用 Node 內建的 `fetch` 同時抓所有 feed（每個 10 秒逾時），解析 `<item>`／`<entry>`，只留時間範圍內的，依 SPEC 的格式輸出到 stdout。不使用任何套件。
+
+來源清單草稿（2026-11-28 討論，可以再改）：
+
+| 領域 | 台灣 | 國際 | 只放快訊 |
+|---|---|---|---|
+| AI | iThome、數位時代、科技新報 | The Verge、TechCrunch、MIT Technology Review、Reuters、OpenAI／Anthropic／Google DeepMind 官方部落格 | |
+| 科技 | iThome、科技新報、數位時代 | The Verge、Ars Technica、Engadget、Reuters | |
+| 國際 | 中央社、公視新聞、聯合新聞網 | Reuters、AP、BBC、The Guardian、Al Jazeera | NYT、FT |
+| 股市 | 鉅亨網、經濟日報、工商時報、MoneyDJ | Reuters、CNBC、MarketWatch | Bloomberg、WSJ |
+| NBA | 運動視界 | ESPN、NBA.com | The Athletic |
+| F1 | | Formula1.com、The Race、Motorsport.com | |
+| 遊戲 | 巴哈姆特 GNN、4Gamers | IGN、GameSpot、Eurogamer | |
+
+**Acceptance criteria:**
+- [ ] 每個重領域台灣和國際都至少有 2 個可用的 feed
+- [ ] 腳本輸出符合 SPEC 的格式，`published` 換成台北時間
+- [ ] 某個 feed 逾時、404 或格式錯誤時，記在 `failed_feeds`，其他照常輸出，exit code 0
+- [ ] 每個 feed 最多取 30 則，輸出不含摘要內文（只要標題、網址、時間），控制 token 數
+- [ ] 同一網址出現在多個 feed 時只留一筆
+
+**Verification:**
+- [ ] `node --test tests/` 通過（`tests/fetch-feeds.test.mjs`，用 `tests/fixtures/` 的 RSS 2.0、Atom、CDATA、HTML 實體範例和假的 `fetch`）
+- [ ] 手動：本機實跑一次，看每個領域的候選數量，以及總輸出大約幾 KB
+
+**Dependencies:** None（可以和 T3、T4 同時做）
+**Files:** `routine/sources.json`、`scripts/fetch-feeds.mjs`、`tests/fetch-feeds.test.mjs`、`tests/fixtures/*.xml`
+
+### Checkpoint 1
+- [ ] `node --test tests/` 全部通過
+
+---
+
+## Phase 2：閱讀頁面
+
+### T5：顯示最新日報（M）
+
+**Description:** `index.html` 讀 `data/index.json`，再讀最新的日報 JSON，依領域顯示總結和新聞列表，最下方顯示延伸推薦（這一步先不放「+」按鈕）。渲染邏輯寫成純函式，方便在 Node 裡測試。
+
+**Acceptance criteria:**
+- [ ] 7 個領域依 `topics` 順序顯示，每區有總結、每則精讀有標題連結、一句話說明、來源和日期
+- [ ] 重領域的精讀下面有「快訊・未精讀」區塊，每則只有標題連結、來源和日期，預設收合，點一下展開；`briefs` 是空陣列時不顯示這個區塊
+- [ ] 標題（精讀和快訊）含 `<script>` 時顯示成純文字；`javascript:` 開頭的網址不會變成可點的連結
+- [ ] 連結在新分頁開啟，加上 `rel="noopener noreferrer"`
+
+**Verification:**
+- [ ] `node --test tests/` 通過（`tests/render.test.mjs`）
+- [ ] 手動：本機預覽，在瀏覽器 375px 寬下沒有水平捲動
+
+**Dependencies:** T3
+**Files:** `index.html`、`assets/app.js`、`assets/render.js`、`assets/style.css`、`tests/render.test.mjs`
+
+### T6：切換日期和未更新提示（S）
+
+**Description:** 頁面上方列出最近 7 天的日期，點擊就切換。如果最新一份不是台北時間的今天，顯示「今天的日報還沒更新，以下是 MM/DD 的內容」。
+
+**Acceptance criteria:**
+- [ ] 7 個日期都能切換，網址帶 `?d=YYYY-MM-DD`，重新整理或分享後仍停在同一天
+- [ ] 最新日期不是今天時才顯示提示
+
+**Verification:**
+- [ ] `node --test tests/` 通過（日期判斷函式）
+- [ ] 手動：用 3 份範例資料切換日期
+
+**Dependencies:** T5
+**Files:** `assets/app.js`、`assets/dates.js`、`tests/dates.test.mjs`
+
+### T7：主畫面圖示、manifest、noindex、深色模式（S）
+
+**Description:** 加上 `manifest.webmanifest` 和 192px、512px 圖示，`<meta name="robots" content="noindex">`，以及跟隨系統設定的深色模式。
+
+**Acceptance criteria:**
+- [ ] iOS Safari 和 Android Chrome 都能「加入主畫面」，圖示和名稱正確
+- [ ] 深色模式下文字清楚可讀
+
+**Verification:**
+- [ ] 手動：你的手機實際加入主畫面一次
+
+**Dependencies:** T5
+**Files:** `manifest.webmanifest`、`assets/icons/icon-192.png`、`assets/icons/icon-512.png`、`index.html`、`assets/style.css`
+
+### Checkpoint 2
+- [ ] 用範例資料部署到 Pages
+- [ ] 你在手機上看過版面並同意，再進入 Phase 3
+
+---
+
+## Phase 3：每日產生
+
+### T8：撰寫排程任務的提示詞，手動執行一次（M）
+
+**Description:** 撰寫 `routine/PROMPT.md`，把 SPEC 的內容規則、資料格式和執行步驟寫成排程任務照著做的完整指示：
+
+1. `git pull --rebase`
+2. 讀取領域清單和過去 7 天的網址，執行 `node scripts/fetch-feeds.mjs --hours 24` 取得候選新聞
+3. 從候選挑選，不夠的用網路搜尋補，打開要精讀的新聞
+4. 撰寫內容
+5. 寫入 JSON
+6. 執行 `prune` 和 `validate`
+7. 驗證失敗就修正，最多重試 2 次，還是失敗就不 push
+8. commit 並 push 到 `main`
+
+排程任務本身的提示詞只寫「依照 routine/PROMPT.md 執行」。
+
+**Acceptance criteria:**
+- [ ] 手動執行一次後，`main` 上出現當天的日報，`validate` 通過
+- [ ] 每個領域都有繁中總結。重領域 5 則精讀加最多 5 則快訊，輕領域 3～4 則精讀（不足時有 `note`），台灣和國際來源都有
+- [ ] 總結只提到精讀過的新聞；快訊的標題和搜尋結果的原標題意思相符
+- [ ] 國際專有名詞有括號原文；7 天內和同一天都沒有重複網址
+- [ ] 抽查 5 則精讀和 5 則快訊的連結，都打得開而且內容相符
+- [ ] 大部分新聞來自 `sources.json` 的媒體；`brief_only` 的媒體沒有出現在精讀
+
+**Verification:**
+- [ ] 手動：打開 Pages 看當天日報，並記錄這次的用量（預估 10～14%，上限 25%）
+
+**Dependencies:** T2、T4、T4b、T5
+**Files:** `routine/PROMPT.md`、`README.md`（加上排程設定步驟）
+
+### T9：設定每天 05:37 的排程，觀察第一週（XS，需要你操作）
+
+**Description:** 把排程任務改成 cron `CRON_TZ=Asia/Taipei 37 5 * * *`，模型選 Sonnet。第一週每天記錄完成時間和用量。
+
+**Acceptance criteria:**
+- [ ] 連續 3 天自動產生日報，06:30 前出現在網頁上
+- [ ] 每次用量低於 5 小時額度的 25%，超過就調整提示詞
+
+**Verification:**
+- [ ] 手動：`tasks/usage-log.md` 記錄每天的完成時間和用量
+
+**Dependencies:** T8
+**Files:** `tasks/usage-log.md`
+
+### Checkpoint 3
+- [ ] 連續 3 天自動產生，`validate` 都通過
+- [ ] 抽查 10 則連結都正確
+
+---
+
+## Phase 4：領域管理
+
+### T10：設定頁，設定權杖、列出和刪除領域、切換重／輕（M）
+
+**Description:** `settings.html` 第一次打開時請你貼上 fine-grained 權杖，存在 localStorage，並提供「清除權杖」按鈕。用 GitHub Contents API 讀取 `data/topics.json`，列出所有領域，每個都可以刪除，也可以用「重／輕」切換鈕改 `tier`。寫入時帶 `sha`；遇到衝突（409）就重新讀取再試一次。頁面上附建立權杖的步驟說明，並說明重領域和輕領域差在哪（則數、快訊、用量）。
+
+**Acceptance criteria:**
+- [ ] 刪除一個領域後，幾秒內 GitHub 上的 `topics.json` 就更新了，commit 訊息清楚
+- [ ] 把一個領域從輕切成重（或反過來）後，`topics.json` 的 `tier` 幾秒內更新，隔天的日報照新設定產生
+- [ ] 頁面顯示目前有幾個重領域，提醒重領域越多用量越高
+- [ ] 權杖錯誤或過期時，顯示清楚的錯誤訊息，不會讓頁面壞掉
+- [ ] 權杖不會出現在網址、console 或任何檔案裡
+
+**Verification:**
+- [ ] `node --test tests/` 通過（用假的 `fetch` 測試 `topics.js` 的請求格式、切換 `tier` 和衝突重試）
+- [ ] 手動：你在手機上貼權杖、刪除一個測試領域再加回來，並把一個領域切成重再切回輕
+
+**Dependencies:** T3
+**Files:** `settings.html`、`assets/topics.js`、`tests/topics.test.mjs`、`assets/style.css`
+
+### T11：推薦的「+」按鈕，以及自己打字新增（S）
+
+**Description:** 日報底部每個延伸推薦旁加「+」按鈕。設定頁加一個輸入框，可以自己打字新增領域。兩者都呼叫 `topics.js` 的同一個新增函式。沒有權杖時，點「+」會帶你到設定頁。
+
+**Acceptance criteria:**
+- [ ] 點「+」後按鈕變成「已加入，明天生效」，`topics.json` 已更新，新領域的 `tier` 是 `light`
+- [ ] 自己打字新增時，空白和重複的名稱會被擋下，並顯示原因
+- [ ] 隔天的日報出現新領域
+
+**Verification:**
+- [ ] `node --test tests/` 通過（新增時去除空白、重複檢查）
+- [ ] 手動：加一個推薦領域、自己打一個領域，隔天確認兩個都出現
+
+**Dependencies:** T10
+**Files:** `assets/app.js`、`assets/render.js`、`settings.html`、`assets/topics.js`、`tests/topics.test.mjs`
+
+### Checkpoint 4（完成）
+- [ ] SPEC.md 的 10 條成功標準逐條打勾
+- [ ] 你確認 V1 完成
