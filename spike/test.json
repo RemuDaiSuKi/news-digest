@@ -1,0 +1,35 @@
+{
+  "articles": [
+    {
+      "topic": "NBA",
+      "title": "NBA 11/26戰報》勇士129：110國王奪2連勝！首節爆轟44分險被逆轉",
+      "url": "https://www.nownews.com/news/6895719",
+      "source": "NOWnews 今日新聞",
+      "published": "2026-11-26",
+      "summary": "勇士在柯瑞缺陣下於NBA盃擊敗國王，拿下本季第二連勝。首節狂進44分、命中9記三分球，刷新本季單節紀錄。國王靠沙波尼斯在內線猛攻，第三節一度追到個位數分差，但勇士第四節打出攻勢拉開，終場領先約20分。"
+    },
+    {
+      "topic": "AI",
+      "title": "Character.AI's plan to auction off users' private chats challenged by state AGs",
+      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+      "source": "TechCrunch",
+      "published": "2026-11-25",
+      "summary": "42個州的檢察長介入Character.AI的破產程序，反對拍賣超過2100萬個美國帳號的聊天紀錄，其中約210萬屬於未成年人。他們認為買家可轉售資料且不受原隱私政策約束，拍賣預定12月1日舉行。"
+    }
+  ],
+  "failed_urls": [],
+  "rss": [
+    {
+      "url": "https://www.ithome.com.tw/rss",
+      "http_status": 200,
+      "first_title": "日本摩斯漢堡不到一個月揭露5起資安事件，皆涉及第三方服務"
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "http_status": 200,
+      "first_title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview"
+    }
+  ],
+  "tools_used": ["WebSearch", "WebFetch", "Bash(curl)"],
+  "node_version": "v22.23.5"
+}
