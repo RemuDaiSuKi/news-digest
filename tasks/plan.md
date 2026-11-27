@@ -37,7 +37,7 @@ Source spec: `SPEC.md`（2026-11-22 核准）
 ## Task List
 
 ### Phase 0：先排除最大風險
-- [ ] T1：建立 repo、啟用 GitHub Pages，放一個佔位頁 *（需要你操作）*
+- [x] T1：建立 repo、啟用 GitHub Pages，放一個佔位頁 *（需要你操作）*
 - [ ] T2：實測雲端排程任務能不能搜尋、打開新聞網站，並 push 到 `main` *（需要你操作）*
 
 ### Checkpoint 0
@@ -119,8 +119,12 @@ Phase 4 只依賴 Phase 1，可以和 Phase 3 同時進行。但 Phase 3 要等�
 ## 目前狀態
 
 - **已完成：** 需求訪談 → `SPEC.md` 已核准 → 本計畫已寫好。
-- **已完成（2026-11-28）：** 本機 `git init`（`main` 分支，還沒有 remote）；T3 完成。
-- **還沒開始：** GitHub repo、T1 的 gh 安裝和 push。
+- **已完成（2026-11-28）：** T1、T3。
+  - repo：https://github.com/RemuDaiSuKi/news-digest（公開，`main` 沒有分支保護）
+  - 網頁：https://remudaisuki.github.io/news-digest/
+  - gh 2.106.0 已安裝並登入（`C:Program FilesGitHub CLIgh.exe`）
+  - 這個 repo 的 commit email 設成 GitHub noreply（只設在 repo 的 local config，全域設定不動），避免公開個人 email。之後在這個 repo commit 都會用它。
+- **下一步：** T2（需要使用者在 claude.ai 操作）；不需要使用者的 T4、T4b 可以先做。
 - **下一步：** T1（建立 repo）。同一時間也可以先做 T3（不需要網路）。
 
 ## 使用者偏好（訪談時確認的）
