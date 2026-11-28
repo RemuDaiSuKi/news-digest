@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { renderDigest, renderDateNav, renderNotice, toDom, isSafeUrl, formatDateLine } from "../assets/render.js";
 
-const SAMPLE = JSON.parse(readFileSync(new URL("../data/digests/2026-11-22.json", import.meta.url), "utf8"));
+const SAMPLE = JSON.parse(readFileSync(new URL("./fixtures/sample-digest.json", import.meta.url), "utf8"));
 
 function digest(overrides = {}) {
   return {
