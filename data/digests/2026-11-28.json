@@ -1,0 +1,455 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T12:05:46+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "勇士明星後衛柯瑞（Stephen Curry）因腹斜肌撕裂缺陣，球團宣布他再休三場，11 月 11 日受傷後勇士客場 0 勝 5 敗，近期靠主場兩勝稍作喘息。灰狼方面，球星拉梅洛·鮑爾（LaMelo Ball）腳踝扭傷，無法出戰 NBA 盃對灰熊的比賽，而灰狼在艾德華茲（Anthony Edwards）仍缺陣下取得 14 勝 5 敗。兩支球隊都在主力傷缺下撐場面，傷勢進度會影響接下來的戰績。",
+      "note": "今日相關新聞較少",
+      "items": [
+        {
+          "title": "勇士宣布柯瑞再缺三場",
+          "one_liner": "柯瑞腹斜肌撕裂，球團說他恢復順利並進入個別場上訓練，下週三再評估；他本季出賽 10 場平均 27.8 分。",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50616740/golden-state-warriors-rule-steph-curry-next-3-games",
+          "published": "2026-11-28",
+          "region": "intl"
+        },
+        {
+          "title": "灰狼確定鮑爾因腳踝扭傷缺席 NBA 盃",
+          "one_liner": "鮑爾週三對雷霆時左腳踝受傷，原列出疑似出賽，後改為確定缺陣；灰狼此戰若贏可晉級八強。",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50613102/timberwolves-downgrade-lamelo-ball-ankle-sprain",
+          "published": "2026-11-28",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "卡達大獎賽首日練習由梅賽德斯（Mercedes）主導，安東內利（Kimi Antonelli）單圈和長距離模擬都最快，長程平均比第二快的維斯塔潘（Max Verstappen）每圈快約 0.83 秒。不過盧賽爾賽道輪胎磨損比預期嚴重，普利司通對手倍耐力（Pirelli）正評估是否追加防護措施。賽場外，國際汽聯（FIA）確認現行動力單元將在 2028 年中凍結開發，Audi 對角田裕毅的上訴也被駁回。",
+      "note": null,
+      "items": [
+        {
+          "title": "卡達大獎賽長距離模擬：安東內利領先維斯塔潘近一秒",
+          "one_liner": "安東內利在首日練習的單圈和賽車模擬都居冠，長程模擬平均比維斯塔潘快 0.83 秒，被視為本站頭號熱門。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/f1-qatar-gp-practice-analysis-antonelli-nearly-a-second-clear-of-verstappen-on-long-runs/10878464/",
+          "published": "2026-11-28",
+          "region": "intl"
+        },
+        {
+          "title": "卡達賽道輪胎問題惡化，15 圈就磨損 100%",
+          "one_liner": "倍耐力指出盧賽爾賽道出現高於預期的顆粒化與磨損，部分前輪局部磨耗 15 圈即達 100%，正評估是否再加限制。",
+          "source": "The Race",
+          "url": "https://www.the-race.com/formula-1/100-wear-in-15-laps-qatar-tyre-issue-has-got-even-worse/",
+          "published": "2026-11-28",
+          "region": "intl"
+        },
+        {
+          "title": "FIA 確認現行 F1 引擎 2028 年中凍結",
+          "one_liner": "FIA 單座賽車總監宣布，現行 V6 動力單元自 2028 賽季第 13 站起只能做可靠性更新，並限制 2030 年 V8 的測試時程。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/fia-confirms-f1-engine-freeze-and-imposes-testing-restrictions-ahead-of-v8-return/10878333/",
+          "published": "2026-11-28",
+          "region": "intl"
+        },
+        {
+          "title": "Audi 對角田裕毅的上訴遭駁回",
+          "one_liner": "蒙薩賽事結果事隔兩個多月才確定：Audi 主張角田在重啟時站錯起跑位應受罰，上訴最後被駁回。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/audi-appeal-against-yuki-tsunoda-dismissed-heres-why/10878357/",
+          "published": "2026-11-28",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "《空洞騎士：絲之歌》開發團隊 Team Cherry 在 11 月 27 日的線上發表會宣布，首個大型免費更新「悲傷之海」將於 12 月 11 日上線，並同時公開自己擔任發行的兩款新作，包括《植物學家與譯者》和《雨聲電台》。另一方面，國產 18 禁遊戲《Lost Life》的兩名創作者被台北地檢署起訴，檢方並建請沒收逾 1800 萬元犯罪所得。",
+      "note": null,
+      "items": [
+        {
+          "title": "《絲之歌》首個大型更新「悲傷之海」12 月 11 日免費上線",
+          "one_liner": "Team Cherry 在線上發表會宣布這次擴充對所有玩家免費，是遊戲推出後的第一個大型更新。",
+          "source": "巴哈姆特 GNN",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=315773",
+          "published": "2026-11-27",
+          "region": "tw"
+        },
+        {
+          "title": "Team Cherry 公開新作《植物學家與譯者》",
+          "one_liner": "由獨立開發者 Makoto Koji 製作、Team Cherry 發行的動作冒險遊戲，玩家扮演星際植物學家與她的譯者探索星球。",
+          "source": "巴哈姆特 GNN",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=315775",
+          "published": "2026-11-27",
+          "region": "tw"
+        },
+        {
+          "title": "Team Cherry 發行《雨聲電台》首度亮相",
+          "one_liner": "Studio Stobie 開發的冒險遊戲，以暴雨籠罩的荒廢世界為背景，預定登陸 PC Steam 平台。",
+          "source": "巴哈姆特 GNN",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=315776",
+          "published": "2026-11-27",
+          "region": "tw"
+        },
+        {
+          "title": "國產 18 禁遊戲《Lost Life》兩名開發者遭起訴",
+          "one_liner": "台北地檢署起訴兩名創作者，並建請法院沒收犯罪所得 1800 萬餘元。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/83564/taiwanese-adult-game-lost-life-developers-charged",
+          "published": "2026-11-27",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "AI 產業今天的焦點圍繞輝達（Nvidia）。野村證券指出新一代 Rubin 晶片量產不如預期，部分機櫃延到 2027 年初出貨，但仍看好 2027 年 AI 伺服器需求。黃仁勳辭任 11 天後重返執行長位置，報導指川普政府居中向董事會施壓；彭博則追查到一座上海資料中心裝有受管制的 GB300 機櫃，並與黃仁勳相關人士有關聯。另一邊，OpenAI 對蘋果（Apple）提出反訴，指控其竊取商業機密，顯示 AI 硬體競爭已進入法庭。",
+      "note": null,
+      "items": [
+        {
+          "title": "OpenAI 反告蘋果，控竊取商業機密",
+          "one_liner": "OpenAI 向加州聯邦法院提出反訴，指蘋果用僱用手段困住員工，並施壓供應商不與 OpenAI 合作開發裝置。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202611280014.aspx",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "野村：Rubin 量產進度低於預期",
+          "one_liner": "野村把 2026 年 Rubin 晶片供給預測下修 19% 至 163 萬顆，但將 2027 年 NVL72 機櫃出貨預測上調到 7.5 萬座。",
+          "source": "科技新報",
+          "url": "https://finance.technews.tw/2026/11/28/rubin-mass-production-progress-falls-short-of-expectations/",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "黃仁勳回鍋輝達，川普政府居中施壓",
+          "one_liner": "報導指川普親自致電輝達董事會，並由副總統范斯協調，最終促成黃仁勳在辭職 11 天後復任執行長。",
+          "source": "科技新報",
+          "url": "https://finance.technews.tw/2026/11/28/jensen-huang-nvidia-return-trump-behind-scenes-key-figure-board-nod/",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "彭博：受管制的輝達晶片出現在中國資料中心",
+          "one_liner": "彭博從監管文件追查到上海一處資料中心裝有 GB300 與 GB200 機櫃，其中一座機櫃序號可回溯到台灣的技嘉（Gigabyte）。",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/",
+          "published": "2026-11-28",
+          "region": "intl"
+        },
+        {
+          "title": "研究指聊天機器人的同理心是刻意設計",
+          "one_liner": "分析指出 AI 會安慰人並非大型語言模型的天性，而是開發者調校時為了提高互動而刻意加入。",
+          "source": "科技新報",
+          "url": "https://technews.tw/2026/11/28/ai-empathy-not-innate-research-chatbot-compassion-deliberate-design/",
+          "published": "2026-11-28",
+          "region": "tw"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "中企以輝達 GB300 機櫃抵押貸款現身上海",
+          "source": "科技新報",
+          "url": "https://finance.technews.tw/2026/11/28/chinese-enterprises-use-nvidia-gb300-racks-as-collateral-for-loans/",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "黃仁勳回來了，AI 狂飆時代卻回不去了！2027 年三大隱憂浮現",
+          "source": "科技新報",
+          "url": "https://finance.technews.tw/2026/11/28/jensen-huang-11-day-return-what-changed-one-person-rule-ends-2027-ai-slowdown-experts-3-concerns/",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "傳三星相機 App 將加入 AI 模式",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2329765/samsung-is-reportedly-giving-its-camera-app-an-ai-mode/",
+          "published": "2026-11-28",
+          "region": "intl"
+        },
+        {
+          "title": "AI 深偽威脅媒體公信力與生計，芬蘭尋解方",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611270286.aspx",
+          "published": "2026-11-27",
+          "region": "tw"
+        },
+        {
+          "title": "主動標示 AI、手寫 POP 留給店員：唐吉訶德如何用 AI 員工加速行銷",
+          "source": "科技新報",
+          "url": "https://technews.tw/2026/11/28/don-don-donki-launches-ai-employee-but-keeps-posters-handwritten/",
+          "published": "2026-11-28",
+          "region": "tw"
+        }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "科技面今天有硬體和資安兩條線。台積電（TSMC）宣布 1.4 奈米級（A14）製程已能讓客戶導入設計，0.9 版製程設計套件就緒；史丹佛團隊則發現磷化鈮奈米帶越細導電越好，可能為晶片互連材料帶來新方向。另一方面，路透報導美國空軍的雲端平台 Cloud One 遭駭，部分專案因此暫停；洛杉磯聯合學區則停用學生裝置上的 Google AI 搜尋摘要，反映 AI 進入校園的爭議。",
+      "note": "今日相關新聞較少",
+      "items": [
+        {
+          "title": "台積電宣布 A14 製程生態系就緒",
+          "one_liner": "A14 已具備客戶導入設計條件，0.9 版 PDK 就緒，益華（Cadence）與新思（Synopsys）完成 Arm 核心全流程驗證。",
+          "source": "科技新報",
+          "url": "https://finance.technews.tw/2026/11/28/tsmc-announces-a14-process-ecosystem-is-ready/",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "史丹佛研發磷化鈮奈米帶，越細反而越導電",
+          "one_liner": "發表於《自然》（Nature）的研究顯示，磷化鈮奈米帶在奈米尺度的電阻率比同截面的銅還低，為晶片互連提供新材料。",
+          "source": "科技新報",
+          "url": "https://technews.tw/2026/11/28/unique-new-materials-redefining-future-chips/",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "路透：美國空軍雲端系統遭駭",
+          "one_liner": "駭客利用漏洞進入 Cloud One 的控制層，一個月內升級作業時被發現，部分專案暫停、管理權限被收回，來源與外洩內容仍不明。",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2329586/hackers-reportedly-infiltrated-the-air-force-cloud-systems/",
+          "published": "2026-11-28",
+          "region": "intl"
+        },
+        {
+          "title": "洛杉磯學區停用 Google 的 AI 搜尋摘要",
+          "one_liner": "約 50 萬名學生的洛杉磯聯合學區悄悄在校發裝置關閉 AI 摘要，稱是暫時措施，目的是維持適齡與安全。",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
+          "published": "2026-11-28",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "WhatsApp 新增旅遊 eSIM 支援",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2329553/whatsapp-adds-support-for-travel-esims/",
+          "published": "2026-11-28",
+          "region": "intl"
+        },
+        {
+          "title": "正面撞擊腦傷風險最高降 83%，複合金屬泡沫成汽車防撞新解方",
+          "source": "科技新報",
+          "url": "https://technews.tw/2026/11/28/composite-foam-metal-enhances-vehicle-safety/",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "阿茲海默症有望降級為慢性病？藥廠押注預防性試驗",
+          "source": "科技新報",
+          "url": "https://technews.tw/2026/11/28/alzheimers-disease-prevention-treatment-glimmer-hope/",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "確保主機不拖累 GTA 6 效能的 5 個方法",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2329878/gta-6-performance-ways-make-sure-console-not-holding-back/",
+          "published": "2026-11-28",
+          "region": "intl"
+        },
+        {
+          "title": "穿孔素能單獨引發癌細胞「鐵死症」，改寫免疫療法認知",
+          "source": "科技新報",
+          "url": "https://technews.tw/2026/11/28/new-discovery-perforin-anti-cancer-mechanism/",
+          "published": "2026-11-28",
+          "region": "tw"
+        }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "中東局勢仍是今天國際新聞主軸。無國界醫生（MSF）表示加薩一間診所遭以色列空襲，兩名守衛身亡；美軍則癱瘓一艘試圖突破對伊朗封鎖的商船，伊朗誓言不會重新開放荷莫茲海峽。台灣九合一選舉今天投票，台北市長選情被外媒視為指標。澳洲維多利亞州選舉民調顯示保守派可能擊敗執政 12 年的工黨，美東則在感恩節風暴後復原停電與交通。",
+      "note": null,
+      "items": [
+        {
+          "title": "以色列空襲加薩無國界醫生診所，兩名員工死亡",
+          "one_liner": "MSF 稱診所標示清楚且位置已通報，死者為守衛，累計 17 名員工在加薩喪生；以軍未提證據稱兩人是哈瑪斯成員。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff",
+          "published": "2026-11-28",
+          "region": "intl"
+        },
+        {
+          "title": "美軍擊癱試圖駛離伊朗的商船，德黑蘭誓言突破封鎖",
+          "one_liner": "懸掛帛琉旗的商船「太平洋射手號」遭精準彈藥擊中船尾失去動力，伊朗顧問稱荷莫茲海峽不會重新開放。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611280013.aspx",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "台灣九合一選舉投票，北市選情成焦點",
+          "one_liner": "約 1.1 萬個職位開票，外媒指台北市長蔣萬安與民進黨沈伯洋的選情緊繃，結果將在傍晚陸續揭曉。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders",
+          "published": "2026-11-28",
+          "region": "intl"
+        },
+        {
+          "title": "澳洲維多利亞州選舉，保守派可望擊敗工黨",
+          "one_liner": "民調預測自由黨 36 歲領袖威爾森將終結工黨 12 年執政，可能衝擊總理艾班尼斯所屬的工黨。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611280034.aspx",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "感恩節風暴後美東開始復原",
+          "one_liner": "豪雨與淹水趨緩、數十萬戶停電逐步恢復，原本延期的梅西感恩節遊行改在週六舉行。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast",
+          "published": "2026-11-28",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "無人機襲科威特釀 2 名義大利人死亡，聯合國秘書長籲各方克制",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611280004.aspx",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "烏克蘭雷射防空武器首傳戰果，擊落俄羅斯噴射無人機",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611280008.aspx",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "美國大使挺川發言頻惹議，加拿大近 30 萬人連署要求撤換",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611270284.aspx",
+          "published": "2026-11-27",
+          "region": "tw"
+        },
+        {
+          "title": "不堪燃料價格大漲，挪威北歐大西洋航空聲請破產",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611270285.aspx",
+          "published": "2026-11-27",
+          "region": "tw"
+        },
+        {
+          "title": "肯亞邪教領袖就逾 123 人餓死案被判過失殺人罪",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths",
+          "published": "2026-11-28",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "美股週五由 AI 與半導體股帶頭反彈，費城半導體指數大漲 4.69%，四大指數全數收高。台股在選前最後交易日，國安基金大舉買進台積電，尾盤翻紅收 39,308 點，單週反彈 9.09%。網通大廠智邦則宣布現增募資約 121 億元擴產。歐洲方面，標普把法國 A+ 評等的展望降為負面，理由是預算赤字龐大且政治共識不足。",
+      "note": "今日相關新聞較少",
+      "items": [
+        {
+          "title": "AI 股帶領科技股反彈，美股收紅",
+          "one_liner": "道瓊漲 1.18%、標普 500 漲 1.60%、那斯達克漲 2.31%，費半暴漲 4.69%，美光、超微、晟碟股價勁揚。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202611280006.aspx",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "國安基金狂敲台積電，台股尾盤翻紅",
+          "one_liner": "國安基金買進逾 300 億元台積電，加權指數終場漲 156 點收 39,308 點，單週反彈 3,274 點，法人預期下週有望回到 40,000 點。",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9906793",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "智邦現增募資 121 億元，加速擴產",
+          "one_liner": "每股現增價 1,217 元，今明兩年將投入 320 億元在台灣、越南等地擴產，時隔近 30 年再度大額募資。",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5710/9906499",
+          "published": "2026-11-27",
+          "region": "tw"
+        },
+        {
+          "title": "標普把法國主權信評展望降為負面",
+          "one_liner": "維持 A+ 評等不變，但因赤字龐大、缺乏政治共識且成長疲弱，將展望由穩定調降為負面。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202611280012.aspx",
+          "published": "2026-11-28",
+          "region": "tw"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "投顧喊明年台股上 57K，超前部署五族群",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9906800",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "法人喊台股跌深是王道，16 檔買盤力捧二低一高股",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9906794",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "科技股續漲帶動，歐股收紅結束震盪一週",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202611280003.aspx",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "市場交投清淡，油價震盪收低",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202611280007.aspx",
+          "published": "2026-11-28",
+          "region": "tw"
+        },
+        {
+          "title": "本週美股反彈背後的警訊",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/the-warnings-behind-this-weeks-stock-market-rally-86e5319c",
+          "published": "2026-11-28",
+          "region": "intl"
+        }
+      ]
+    }
+  ],
+  "suggestions": [
+    {
+      "name": "半導體",
+      "reason": "台積電 A14 製程就緒、費半單日大漲 4.69%，都顯示半導體是今天的核心。"
+    },
+    {
+      "name": "資安",
+      "reason": "美國空軍 Cloud One 雲端平台遭駭，是今天的重大資安事件。"
+    },
+    {
+      "name": "中東局勢",
+      "reason": "加薩診所遭空襲、美軍封鎖伊朗商船，相關新聞持續發展。"
+    },
+    {
+      "name": "台灣選舉",
+      "reason": "九合一選舉今天投票，台北市長選情受國際媒體關注。"
+    }
+  ]
+}
