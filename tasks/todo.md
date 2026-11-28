@@ -281,7 +281,7 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Description:** `settings.html` 第一次打開時請你貼上 fine-grained 權杖，存在 localStorage，並提供「清除權杖」按鈕。用 GitHub Contents API 讀取 `data/topics.json`，列出所有領域，每個都可以刪除，也可以用「重／輕」切換鈕改 `tier`。寫入時帶 `sha`；遇到衝突（409）就重新讀取再試一次。頁面上附建立權杖的步驟說明，並說明重領域和輕領域差在哪（則數、快訊、用量）。
 
 **Acceptance criteria:**
-- [x] 刪除一個領域後，幾秒內 GitHub 上的 `topics.json` 就更新了，commit 訊息清楚（刪除用假的 GitHub API 測過；實機只測了切換，避免刪掉後沒辦法加回來，T11 做完再測刪除）
+- [x] 刪除一個領域後，幾秒內 GitHub 上的 `topics.json` 就更新了，commit 訊息清楚（2026-11-28 使用者在手機和電腦實測新增、刪除）
 - [x] 把一個領域從輕切成重（或反過來）後，`topics.json` 的 `tier` 幾秒內更新（2026-11-28 使用者在電腦和手機實測，另一台裝置重新整理就看得到），隔天的日報照新設定產生
 - [x] 頁面顯示目前有幾個重領域，提醒重領域越多用量越高
 - [x] 權杖錯誤或過期時，顯示清楚的錯誤訊息，不會讓頁面壞掉
@@ -289,12 +289,12 @@ Source: `SPEC.md`、`tasks/plan.md`
 
 **Verification:**
 - [x] `node --test tests/` 通過（用假的 `fetch` 測試 `topics.js` 的請求格式、切換 `tier` 和衝突重試）
-- [x] 手動：你在手機上貼權杖，並把一個領域切成重再切回輕（刪除再加回來留到 T11）
+- [x] 手動：你在手機上貼權杖，把一個領域切成重再切回輕，並刪除、新增測試領域（2026-11-28）
 
 **Dependencies:** T3
 **Files:** `settings.html`、`assets/topics.js`、`tests/topics.test.mjs`、`assets/style.css`
 
-### T11：推薦的「+」按鈕，以及自己打字新增（S）（程式完成 2026-11-28，用假的 GitHub API 在瀏覽器測過；實機和隔天日報待確認）
+### T11：推薦的「+」按鈕，以及自己打字新增（S）（程式和實機測試完成 2026-11-28；隔天日報待確認）
 
 **Description:** 日報底部每個延伸推薦旁加「+」按鈕。設定頁加一個輸入框，可以自己打字新增領域。兩者都呼叫 `topics.js` 的同一個新增函式。沒有權杖時，點「+」會帶你到設定頁。
 
@@ -305,7 +305,7 @@ Source: `SPEC.md`、`tasks/plan.md`
 
 **Verification:**
 - [x] `node --test tests/` 通過（新增時去除空白、重複檢查）
-- [ ] 手動：加一個推薦領域、自己打一個領域，隔天確認兩個都出現
+- [ ] 手動：加一個推薦領域、自己打一個領域，隔天確認兩個都出現（2026-11-28 手機和電腦都能用「+」和手打新增、刪除；保留「台灣選舉」（輕領域，不在 sources.json，要靠網路搜尋），等 11/29 的日報確認）
 
 **Dependencies:** T10
 **Files:** `assets/app.js`、`assets/render.js`、`settings.html`、`assets/topics.js`、`tests/topics.test.mjs`
