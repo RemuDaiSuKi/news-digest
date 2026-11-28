@@ -2,7 +2,8 @@
 
 個人用的繁中新聞日報：排程任務每天產生 `data/digests/*.json`，GitHub Pages 上的靜態網頁負責顯示。
 
-- 開始工作前先讀 `SPEC.md`（規格）和 `tasks/plan.md`（目前狀態、決定事項），任務清單在 `tasks/todo.md`。做完一個任務就在 todo 和 plan 勾掉。
+- **每日排程任務：** 只照 `routine/PROMPT.md` 做，不要讀 `SPEC.md` 或 `tasks/`（浪費額度）。
+- **開發 session：** 開始工作前先讀 `SPEC.md`（規格）和 `tasks/plan.md`（目前狀態、決定事項），任務清單在 `tasks/todo.md`。做完一個任務就在 todo 和 plan 勾掉。
 - 每天產生日報的步驟寫在 `routine/PROMPT.md`，不要寫在這裡。
 
 ## 指令
