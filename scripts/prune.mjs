@@ -8,13 +8,11 @@ import { readdirSync, unlinkSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { isValidDate } from "./validate.mjs";
+import { taipeiToday } from "../assets/dates.js";
+
+export { taipeiToday };
 
 const DIGEST_RE = /^(\d{4}-\d{2}-\d{2})\.json$/;
-
-export function taipeiToday(now = new Date()) {
-  // en-CA 的日期格式剛好是 YYYY-MM-DD
-  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei" }).format(now);
-}
 
 export function prune(dataDir, today, keep) {
   if (!isValidDate(today)) throw new Error(`--today 必須是 YYYY-MM-DD 的有效日期，目前是 ${JSON.stringify(today)}`);

@@ -1,7 +1,7 @@
 import { test, describe } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { renderDigest, toDom, isSafeUrl, formatDateLine } from "../assets/render.js";
+import { renderDigest, renderDateNav, renderNotice, toDom, isSafeUrl, formatDateLine } from "../assets/render.js";
 
 const SAMPLE = JSON.parse(readFileSync(new URL("../data/digests/2026-11-22.json", import.meta.url), "utf8"));
 
@@ -111,6 +111,24 @@ describe("renderDigest", () => {
   });
 });
 
+describe("renderDateNav", () => {
+  test("links each date with ?d= and marks the one shown", () => {
+    const nav = renderDateNav(["2026-11-22", "2026-11-21"], "2026-11-21");
+    const links = all(nav, (n) => n.tag === "a");
+    assert.deepEqual(links.map((a) => [a.attrs.href, textOf(a)]), [["?d=2026-11-22", "11/22"], ["?d=2026-11-21", "11/21"]]);
+    assert.equal(links[1].attrs["aria-current"], "page");
+    assert.equal(links[0].attrs["aria-current"], undefined);
+  });
+});
+
+describe("renderNotice", () => {
+  test("renders the text as a notice paragraph", () => {
+    const n = renderNotice("今天的日報還沒更新");
+    assert.equal(n.attrs.class, "notice");
+    assert.equal(textOf(n), "今天的日報還沒更新");
+  });
+});
+
 describe("formatDateLine", () => {
   test("shows the date with the weekday and the update time", () => {
     assert.equal(formatDateLine(digest()), "2026/11/22（日）・06:04 更新");
@@ -151,6 +169,12 @@ describe("toDom", () => {
   test("drops attributes outside the allow list and unsafe hrefs", () => {
     const el = toDom({ tag: "a", attrs: { href: "javascript:alert(1)", onclick: "alert(1)", class: "x" }, children: [] }, fakeDoc);
     assert.deepEqual(el.attrs, { class: "x" });
+  });
+
+  test("keeps a ?d=YYYY-MM-DD date link but drops other relative hrefs", () => {
+    assert.equal(toDom({ tag: "a", attrs: { href: "?d=2026-11-22" }, children: [] }, fakeDoc).attrs.href, "?d=2026-11-22");
+    assert.equal(toDom({ tag: "a", attrs: { href: "?d=x&y=javascript:1" }, children: [] }, fakeDoc).attrs.href, undefined);
+    assert.equal(toDom({ tag: "a", attrs: { href: "/evil" }, children: [] }, fakeDoc).attrs.href, undefined);
   });
 
   test("refuses tags outside the allow list", () => {

@@ -1,4 +1,5 @@
-import { renderDigest, renderMessage, toDom } from "./render.js";
+import { renderDigest, renderDateNav, renderNotice, renderMessage, toDom } from "./render.js";
+import { taipeiToday, pickDate, staleNotice } from "./dates.js";
 
 const app = document.getElementById("app");
 
@@ -12,8 +13,14 @@ async function getJson(path) {
 try {
   const { dates } = await getJson("data/index.json");
   if (!dates?.length) throw new Error("還沒有任何日報");
-  const digest = await getJson(`data/digests/${dates[0]}.json`);
-  app.replaceChildren(toDom(renderDigest(digest)));
+  const shown = pickDate(dates, new URLSearchParams(location.search).get("d"));
+  const digest = await getJson(`data/digests/${shown}.json`);
+  const notice = staleNotice(shown, dates[0], taipeiToday());
+  app.replaceChildren(
+    toDom(renderDateNav(dates, shown)),
+    ...(notice ? [toDom(renderNotice(notice))] : []),
+    toDom(renderDigest(digest)),
+  );
 } catch (e) {
   app.replaceChildren(toDom(renderMessage(`讀不到日報：${e.message}`)));
 }

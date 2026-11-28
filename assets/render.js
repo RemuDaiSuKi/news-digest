@@ -1,8 +1,9 @@
 // 把日報 JSON 轉成畫面。renderDigest 只產生普通物件 { tag, attrs, children }，可以在 Node 裡測試；
 // toDom 才轉成真正的元素，而且只用 createElement／createTextNode 和白名單屬性，AI 的文字永遠是純文字。
 
-const TAGS = new Set(["div", "section", "h2", "p", "ul", "li", "a", "span", "details", "summary"]);
-const ATTRS = new Set(["class", "href", "target", "rel"]);
+const TAGS = new Set(["div", "section", "nav", "h2", "p", "ul", "li", "a", "span", "details", "summary"]);
+const ATTRS = new Set(["class", "href", "target", "rel", "aria-current", "aria-label"]);
+const DATE_LINK = /^\?d=\d{4}-\d{2}-\d{2}$/; // 切換日期的站內連結，唯一允許的非 https href
 const WEEKDAYS = "日一二三四五六";
 
 export function isSafeUrl(url) {
@@ -79,12 +80,24 @@ export function renderMessage(text) {
   return h("p", { class: "message" }, text);
 }
 
+export function renderNotice(text) {
+  return h("p", { class: "notice" }, text);
+}
+
+export function renderDateNav(dates, shown) {
+  return h(
+    "nav",
+    { class: "date-nav", "aria-label": "切換日期" },
+    dates.map((d) => h("a", d === shown ? { href: `?d=${d}`, "aria-current": "page" } : { href: `?d=${d}` }, shortDate(d))),
+  );
+}
+
 export function toDom(node, doc = document) {
   if (typeof node === "string") return doc.createTextNode(node);
   if (!TAGS.has(node.tag)) throw new Error(`不允許的標籤：${node.tag}`);
   const el = doc.createElement(node.tag);
   for (const [key, value] of Object.entries(node.attrs)) {
-    if (!ATTRS.has(key) || (key === "href" && !isSafeUrl(value))) continue;
+    if (!ATTRS.has(key) || (key === "href" && !isSafeUrl(value) && !DATE_LINK.test(value))) continue;
     el.setAttribute(key, value);
   }
   el.append(...node.children.map((c) => toDom(c, doc)));

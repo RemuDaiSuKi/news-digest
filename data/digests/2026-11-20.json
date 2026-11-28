@@ -1,0 +1,438 @@
+{
+  "date": "2026-11-20",
+  "generated_at": "2026-11-20T06:05:31+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "（範例 11/20）這裡是NBA領域的總結，大約 100～200 字，會把當天幾則精讀新聞串起來，說明發生了什麼、為什麼重要。這份是開發頁面用的範例資料，不是真實新聞。",
+      "note": null,
+      "items": [
+        {
+          "title": "（範例）NBA精讀新聞第 1 則的標題",
+          "one_liner": "（範例）這是NBA第 1 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/nba/item-1",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）NBA精讀新聞第 2 則的標題",
+          "one_liner": "（範例）這是NBA第 2 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/nba/item-2",
+          "published": "2026-11-19",
+          "region": "tw"
+        },
+        {
+          "title": "（範例）NBA精讀新聞第 3 則的標題",
+          "one_liner": "（範例）這是NBA第 3 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/nba/item-3",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）NBA精讀新聞第 4 則的標題",
+          "one_liner": "（範例）這是NBA第 4 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/nba/item-4",
+          "published": "2026-11-19",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "（範例 11/20）這裡是F1領域的總結，大約 100～200 字，會把當天幾則精讀新聞串起來，說明發生了什麼、為什麼重要。這份是開發頁面用的範例資料，不是真實新聞。",
+      "note": "今日相關新聞較少",
+      "items": [
+        {
+          "title": "（範例）F1精讀新聞第 1 則的標題",
+          "one_liner": "（範例）這是F1第 1 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/f1/item-1",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）F1精讀新聞第 2 則的標題",
+          "one_liner": "（範例）這是F1第 2 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/f1/item-2",
+          "published": "2026-11-19",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "（範例 11/20）這裡是遊戲領域的總結，大約 100～200 字，會把當天幾則精讀新聞串起來，說明發生了什麼、為什麼重要。這份是開發頁面用的範例資料，不是真實新聞。",
+      "note": null,
+      "items": [
+        {
+          "title": "（範例）遊戲精讀新聞第 1 則的標題",
+          "one_liner": "（範例）這是遊戲第 1 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/games/item-1",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）遊戲精讀新聞第 2 則的標題",
+          "one_liner": "（範例）這是遊戲第 2 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/games/item-2",
+          "published": "2026-11-19",
+          "region": "tw"
+        },
+        {
+          "title": "（範例）遊戲精讀新聞第 3 則的標題",
+          "one_liner": "（範例）這是遊戲第 3 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/games/item-3",
+          "published": "2026-11-19",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "（範例 11/20）這裡是AI領域的總結，大約 100～200 字，會把當天幾則精讀新聞串起來，說明發生了什麼、為什麼重要。這份是開發頁面用的範例資料，不是真實新聞。",
+      "note": null,
+      "items": [
+        {
+          "title": "（範例）某公司發表新一代大型語言模型（LLM）",
+          "one_liner": "（範例）這是AI第 1 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/ai/item-1",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）AI精讀新聞第 2 則的標題",
+          "one_liner": "（範例）這是AI第 2 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/ai/item-2",
+          "published": "2026-11-19",
+          "region": "tw"
+        },
+        {
+          "title": "（範例）AI精讀新聞第 3 則的標題",
+          "one_liner": "（範例）這是AI第 3 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/ai/item-3",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）AI精讀新聞第 4 則的標題",
+          "one_liner": "（範例）這是AI第 4 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/ai/item-4",
+          "published": "2026-11-19",
+          "region": "tw"
+        },
+        {
+          "title": "（範例）AI精讀新聞第 5 則的標題",
+          "one_liner": "（範例）這是AI第 5 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/ai/item-5",
+          "published": "2026-11-19",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "（範例）AI快訊第 1 則的標題",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/ai/brief-1",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）AI快訊第 2 則的標題",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/ai/brief-2",
+          "published": "2026-11-19",
+          "region": "tw"
+        },
+        {
+          "title": "（範例）AI快訊第 3 則的標題",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/ai/brief-3",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）AI快訊第 4 則的標題",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/ai/brief-4",
+          "published": "2026-11-19",
+          "region": "tw"
+        },
+        {
+          "title": "（範例）AI快訊第 5 則的標題",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/ai/brief-5",
+          "published": "2026-11-19",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "（範例 11/20）這裡是科技領域的總結，大約 100～200 字，會把當天幾則精讀新聞串起來，說明發生了什麼、為什麼重要。這份是開發頁面用的範例資料，不是真實新聞。",
+      "note": null,
+      "items": [
+        {
+          "title": "（範例）科技精讀新聞第 1 則的標題",
+          "one_liner": "（範例）這是科技第 1 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/tech/item-1",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）科技精讀新聞第 2 則的標題",
+          "one_liner": "（範例）這是科技第 2 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/tech/item-2",
+          "published": "2026-11-19",
+          "region": "tw"
+        },
+        {
+          "title": "（範例）科技精讀新聞第 3 則的標題",
+          "one_liner": "（範例）這是科技第 3 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/tech/item-3",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）科技精讀新聞第 4 則的標題",
+          "one_liner": "（範例）這是科技第 4 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/tech/item-4",
+          "published": "2026-11-19",
+          "region": "tw"
+        },
+        {
+          "title": "（範例）科技精讀新聞第 5 則的標題",
+          "one_liner": "（範例）這是科技第 5 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/tech/item-5",
+          "published": "2026-11-19",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "（範例）科技快訊第 1 則的標題",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/tech/brief-1",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）科技快訊第 2 則的標題",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/tech/brief-2",
+          "published": "2026-11-19",
+          "region": "tw"
+        },
+        {
+          "title": "（範例）科技快訊第 3 則的標題",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/tech/brief-3",
+          "published": "2026-11-19",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "（範例 11/20）這裡是國際領域的總結，大約 100～200 字，會把當天幾則精讀新聞串起來，說明發生了什麼、為什麼重要。這份是開發頁面用的範例資料，不是真實新聞。",
+      "note": null,
+      "items": [
+        {
+          "title": "（範例）國際精讀新聞第 1 則的標題",
+          "one_liner": "（範例）這是國際第 1 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/world/item-1",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）國際精讀新聞第 2 則的標題",
+          "one_liner": "（範例）這是國際第 2 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/world/item-2",
+          "published": "2026-11-19",
+          "region": "tw"
+        },
+        {
+          "title": "（範例）國際精讀新聞第 3 則的標題",
+          "one_liner": "（範例）這是國際第 3 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/world/item-3",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）國際精讀新聞第 4 則的標題",
+          "one_liner": "（範例）這是國際第 4 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/world/item-4",
+          "published": "2026-11-19",
+          "region": "tw"
+        },
+        {
+          "title": "（範例）國際精讀新聞第 5 則的標題",
+          "one_liner": "（範例）這是國際第 5 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/world/item-5",
+          "published": "2026-11-19",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "（範例）國際快訊第 1 則的標題",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/world/brief-1",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）國際快訊第 2 則的標題",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/world/brief-2",
+          "published": "2026-11-19",
+          "region": "tw"
+        },
+        {
+          "title": "（範例）國際快訊第 3 則的標題",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/world/brief-3",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）國際快訊第 4 則的標題",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/world/brief-4",
+          "published": "2026-11-19",
+          "region": "tw"
+        },
+        {
+          "title": "（範例）國際快訊第 5 則的標題",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/world/brief-5",
+          "published": "2026-11-19",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "（範例 11/20）這裡是股市領域的總結，大約 100～200 字，會把當天幾則精讀新聞串起來，說明發生了什麼、為什麼重要。這份是開發頁面用的範例資料，不是真實新聞。",
+      "note": null,
+      "items": [
+        {
+          "title": "（範例）股市精讀新聞第 1 則的標題",
+          "one_liner": "（範例）這是股市第 1 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/markets/item-1",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）股市精讀新聞第 2 則的標題",
+          "one_liner": "（範例）這是股市第 2 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/markets/item-2",
+          "published": "2026-11-19",
+          "region": "tw"
+        },
+        {
+          "title": "（範例）股市精讀新聞第 3 則的標題",
+          "one_liner": "（範例）這是股市第 3 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/markets/item-3",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）股市精讀新聞第 4 則的標題",
+          "one_liner": "（範例）這是股市第 4 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/markets/item-4",
+          "published": "2026-11-19",
+          "region": "tw"
+        },
+        {
+          "title": "（範例）股市精讀新聞第 5 則的標題",
+          "one_liner": "（範例）這是股市第 5 則新聞的一句話說明，實際內容由每天的排程任務產生。",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/markets/item-5",
+          "published": "2026-11-19",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "（範例）股市快訊第 1 則的標題",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/markets/brief-1",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）股市快訊第 2 則的標題",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/markets/brief-2",
+          "published": "2026-11-19",
+          "region": "tw"
+        },
+        {
+          "title": "（範例）股市快訊第 3 則的標題",
+          "source": "範例國際媒體",
+          "url": "https://example.com/2026-11-20/markets/brief-3",
+          "published": "2026-11-19",
+          "region": "intl"
+        },
+        {
+          "title": "（範例）股市快訊第 4 則的標題",
+          "source": "範例台灣媒體",
+          "url": "https://example.com/2026-11-20/markets/brief-4",
+          "published": "2026-11-19",
+          "region": "tw"
+        }
+      ]
+    }
+  ],
+  "suggestions": [
+    {
+      "name": "半導體",
+      "reason": "（範例）AI 晶片需求是今天多則新聞的共同背景。"
+    },
+    {
+      "name": "電動車",
+      "reason": "（範例）科技與股市都有電動車相關的消息。"
+    },
+    {
+      "name": "太空產業",
+      "reason": "（範例）國際新聞提到多個國家的太空計畫。"
+    }
+  ]
+}

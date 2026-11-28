@@ -171,17 +171,17 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Dependencies:** T3
 **Files:** `index.html`、`assets/app.js`、`assets/render.js`、`assets/style.css`、`tests/render.test.mjs`
 
-### T6：切換日期和未更新提示（S）
+### T6：切換日期和未更新提示（S）✅ 2026-11-28 完成
 
 **Description:** 頁面上方列出最近 7 天的日期，點擊就切換。如果最新一份不是台北時間的今天，顯示「今天的日報還沒更新，以下是 MM/DD 的內容」。
 
 **Acceptance criteria:**
-- [ ] 7 個日期都能切換，網址帶 `?d=YYYY-MM-DD`，重新整理或分享後仍停在同一天
-- [ ] 最新日期不是今天時才顯示提示
+- [x] 7 個日期都能切換，網址帶 `?d=YYYY-MM-DD`，重新整理或分享後仍停在同一天
+- [x] 最新日期不是今天時才顯示提示
 
 **Verification:**
-- [ ] `node --test tests/` 通過（日期判斷函式）
-- [ ] 手動：用 3 份範例資料切換日期
+- [x] `node --test tests/` 通過（日期判斷函式）
+- [x] 手動：用 3 份範例資料切換日期
 
 **Dependencies:** T5
 **Files:** `assets/app.js`、`assets/dates.js`、`tests/dates.test.mjs`
