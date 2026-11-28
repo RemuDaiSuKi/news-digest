@@ -107,7 +107,6 @@ scripts/prune.mjs        → 刪除超過 7 天的日報並更新 index.json
 scripts/fetch-feeds.mjs  → 抓 sources.json 的 RSS，輸出時間範圍內的候選新聞
 scripts/read-article.mjs → WebFetch 被擋時，抓網頁並只輸出標題、發布時間和內文
 tests/                   → validate、prune、fetch-feeds、渲染邏輯的測試
-usage_prediction/        → Pro 額度用量預測模型（USAGE-MODEL.md、usage_model.py）
 CLAUDE.md                → 給 Claude 的精簡工作規則（指令、硬規則）
 SPEC.md                  → 本文件
 ```
@@ -301,7 +300,7 @@ function isSafeUrl(url) {
 7. 在網頁點「+」或自己打字新增領域後，`data/topics.json` 幾秒內更新，隔天的日報就有這個領域。刪除、切換重／輕也一樣。
 8. 手機（iOS Safari、Android Chrome）和電腦瀏覽器都能正常看，手機沒有水平捲動，可以加入主畫面。
 9. Routine 某天失敗時，頁面顯示最近一份日報，並標示「今天的日報還沒更新」。
-10. 單次執行用量：第一週實測，每次不超過 5 小時額度的約 25%。用 `usage_prediction/` 的模型估算，4 重 3 輕約 10～14%，但這個模型沒有算到 thinking 和讀網頁時用的 Haiku，實際可能多一倍。超過上限時改 `data/limits.json`：先把 `heavy.briefs` 減到 3，再把 `heavy.items` 降到 3。
+10. 單次執行用量：第一週實測，每次不超過 5 小時額度的約 25%。用本機的用量預測模型估算（只留在本機，不進 repo），4 重 3 輕約 10～14%，但這個模型沒有算到 thinking 和讀網頁時用的 Haiku，實際可能多一倍。超過上限時改 `data/limits.json`：先把 `heavy.briefs` 減到 3，再把 `heavy.items` 降到 3。
 
 ## Out of Scope (Deferred)
 
