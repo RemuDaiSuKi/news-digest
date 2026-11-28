@@ -72,17 +72,17 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Dependencies:** None（可以和 Phase 0 同時做）
 **Files:** `scripts/validate.mjs`、`tests/validate.test.mjs`、`data/topics.json`、`data/index.json`、`data/digests/2026-11-22.json`（範例）
 
-### T4：只保留 7 天的清理腳本（S）
+### T4：只保留 7 天的清理腳本（S）✅ 2026-11-28 完成
 
 **Description:** 實作 `scripts/prune.mjs --today YYYY-MM-DD --keep 7`，刪掉超過範圍的日報，並重寫 `index.json`（日期新的在前）。沒帶 `--today` 時用台北時間的今天。
 
 **Acceptance criteria:**
-- [ ] today=2026-11-22 時，保留 11/16～11/22，11/15 以前的刪除
-- [ ] 跨月、跨年也正確（例如 2027-01-03 保留 2026-12-28～2027-01-03）
-- [ ] 不足 7 天時不刪任何檔案
+- [x] today=2026-11-22 時，保留 11/16～11/22，11/15 以前的刪除
+- [x] 跨月、跨年也正確（例如 2027-01-03 保留 2026-12-28～2027-01-03）
+- [x] 不足 7 天時不刪任何檔案
 
 **Verification:**
-- [ ] `node --test tests/` 通過（用暫存資料夾測試）
+- [x] `node --test tests/` 通過（用暫存資料夾測試）
 
 **Dependencies:** T3
 **Files:** `scripts/prune.mjs`、`tests/prune.test.mjs`
