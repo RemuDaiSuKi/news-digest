@@ -27,6 +27,6 @@
    依照 repo 裡的 routine/PROMPT.md 執行，完成後 push 到 main。
    ```
 
-4. 排程用 cron `CRON_TZ=Asia/Taipei 37 5 * * *`（台北時間每天 05:37）。
+4. 排程設在台北時間每天 05:37。網頁介面可以用 `CRON_TZ=Asia/Taipei 37 5 * * *`；用 API 設定時 cron 一律是 UTC，要寫 `37 21 * * *`。
 
 要調整每個領域讀幾則，改 `data/limits.json`；要調整新聞來源，改 `routine/sources.json`。

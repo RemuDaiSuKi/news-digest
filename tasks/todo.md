@@ -246,7 +246,7 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Dependencies:** T2、T4、T4b、T4c、T5
 **Files:** `routine/PROMPT.md`、`README.md`（加上排程設定步驟）
 
-### T9：設定每天 05:37 的排程，觀察第一週（XS，需要你操作）
+### T9：設定每天 05:37 的排程，觀察第一週（XS，需要你操作）（排程已設定 2026-11-28，觀察中）
 
 **Description:** 把排程任務改成 cron `CRON_TZ=Asia/Taipei 37 5 * * *`，模型選 Sonnet。第一週每天記錄完成時間和用量。
 
@@ -256,6 +256,8 @@ Source: `SPEC.md`、`tasks/plan.md`
 
 **Verification:**
 - [ ] 手動：`tasks/usage-log.md` 記錄每天的完成時間和用量
+
+**設定（2026-11-28）：** `news-digest daily`（`trig_01J3FY3vF4okpLmtgtZYKGCY`）改成 cron `37 21 * * *`（API 用 UTC，等於台北 05:37），第一次執行是 2026-11-29 05:37。
 
 **Dependencies:** T8
 **Files:** `tasks/usage-log.md`
