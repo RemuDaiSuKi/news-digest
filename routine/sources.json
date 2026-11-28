@@ -5,11 +5,13 @@
       { "name": "科技新報", "region": "tw", "feeds": ["https://technews.tw/feed/"] },
       { "name": "中央社", "region": "tw", "feeds": ["https://feeds.feedburner.com/rsscna/technology"] },
       { "name": "數位時代", "region": "tw", "feeds": [] },
-      { "name": "The Verge", "region": "intl", "feeds": ["https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"] },
+      { "name": "The Verge", "region": "intl", "feeds": [] },
       { "name": "TechCrunch", "region": "intl", "feeds": ["https://techcrunch.com/category/artificial-intelligence/feed/"] },
       { "name": "MIT Technology Review", "region": "intl", "feeds": ["https://www.technologyreview.com/feed/"] },
       { "name": "OpenAI", "region": "intl", "feeds": ["https://openai.com/news/rss.xml"] },
       { "name": "Google DeepMind", "region": "intl", "feeds": ["https://deepmind.google/blog/rss.xml"] },
+      { "name": "The Decoder", "region": "intl", "feeds": ["https://the-decoder.com/feed/"] },
+      { "name": "Google AI Blog", "region": "intl", "feeds": ["https://blog.google/technology/ai/rss/"] },
       { "name": "Reuters", "region": "intl", "feeds": [] }
     ],
     "科技": [
@@ -17,19 +19,24 @@
       { "name": "科技新報", "region": "tw", "feeds": ["https://technews.tw/feed/"] },
       { "name": "中央社", "region": "tw", "feeds": ["https://feeds.feedburner.com/rsscna/technology"] },
       { "name": "數位時代", "region": "tw", "feeds": [] },
-      { "name": "The Verge", "region": "intl", "feeds": ["https://www.theverge.com/rss/index.xml"] },
-      { "name": "Ars Technica", "region": "intl", "feeds": ["https://feeds.arstechnica.com/arstechnica/index"] },
+      { "name": "The Verge", "region": "intl", "feeds": [] },
+      { "name": "Ars Technica", "region": "intl", "feeds": [] },
       { "name": "Engadget", "region": "intl", "feeds": ["https://www.engadget.com/rss.xml"] },
       { "name": "TechCrunch", "region": "intl", "feeds": ["https://techcrunch.com/feed/"] },
-      { "name": "BBC", "region": "intl", "feeds": ["https://feeds.bbci.co.uk/news/technology/rss.xml"] },
+      { "name": "BBC", "region": "intl", "feeds": [] },
+      { "name": "The Register", "region": "intl", "feeds": ["https://www.theregister.com/headlines.atom"] },
+      { "name": "TechRadar", "region": "intl", "feeds": ["https://www.techradar.com/rss"] },
       { "name": "Reuters", "region": "intl", "feeds": [] }
     ],
     "國際": [
       { "name": "中央社", "region": "tw", "feeds": ["https://feeds.feedburner.com/rsscna/intworld"] },
       { "name": "公視新聞", "region": "tw", "feeds": ["https://news.pts.org.tw/xml/newsfeed.xml"] },
       { "name": "聯合新聞網", "region": "tw", "feeds": [] },
-      { "name": "BBC", "region": "intl", "feeds": ["https://feeds.bbci.co.uk/news/world/rss.xml"] },
+      { "name": "BBC", "region": "intl", "feeds": [] },
       { "name": "Al Jazeera", "region": "intl", "feeds": ["https://www.aljazeera.com/xml/rss/all.xml"] },
+      { "name": "NPR", "region": "intl", "feeds": ["https://feeds.npr.org/1004/rss.xml"] },
+      { "name": "France 24", "region": "intl", "feeds": ["https://www.france24.com/en/rss"] },
+      { "name": "South China Morning Post", "region": "intl", "feeds": ["https://www.scmp.com/rss/91/feed"], "brief_only": true },
       { "name": "The Guardian", "region": "intl", "feeds": [] },
       { "name": "Reuters", "region": "intl", "feeds": [] },
       { "name": "AP", "region": "intl", "feeds": [] },
@@ -43,8 +50,8 @@
       { "name": "鉅亨網", "region": "tw", "feeds": [] },
       { "name": "工商時報", "region": "tw", "feeds": [] },
       { "name": "CNBC", "region": "intl", "feeds": ["https://www.cnbc.com/id/20910258/device/rss/rss.html"] },
-      { "name": "MarketWatch", "region": "intl", "feeds": ["https://feeds.content.dowjones.io/public/rss/mw_topstories"] },
-      { "name": "BBC", "region": "intl", "feeds": ["https://feeds.bbci.co.uk/news/business/rss.xml"] },
+      { "name": "MarketWatch", "region": "intl", "feeds": ["https://feeds.content.dowjones.io/public/rss/mw_topstories"], "brief_only": true },
+      { "name": "BBC", "region": "intl", "feeds": [] },
       { "name": "Reuters", "region": "intl", "feeds": [] },
       { "name": "Bloomberg", "region": "intl", "feeds": [], "brief_only": true },
       { "name": "The Wall Street Journal", "region": "intl", "feeds": [], "brief_only": true }
@@ -53,6 +60,7 @@
       { "name": "中央社", "region": "tw", "feeds": ["https://feeds.feedburner.com/rsscna/sport"] },
       { "name": "運動視界", "region": "tw", "feeds": ["https://www.sportsv.net/feed"] },
       { "name": "ESPN", "region": "intl", "feeds": ["https://www.espn.com/espn/rss/nba/news"] },
+      { "name": "CBS Sports", "region": "intl", "feeds": ["https://www.cbssports.com/rss/headlines/nba/"] },
       { "name": "NBA.com", "region": "intl", "feeds": [] },
       { "name": "The Athletic", "region": "intl", "feeds": [], "brief_only": true }
     ],
@@ -64,9 +72,12 @@
     "遊戲": [
       { "name": "巴哈姆特 GNN", "region": "tw", "feeds": ["https://gnn.gamer.com.tw/rss.xml"] },
       { "name": "4Gamers", "region": "tw", "feeds": ["https://www.4gamers.com.tw/rss/latest-news"] },
-      { "name": "IGN", "region": "intl", "feeds": ["https://feeds.feedburner.com/ign/all"] },
-      { "name": "GameSpot", "region": "intl", "feeds": ["https://www.gamespot.com/feeds/mashup/"] },
-      { "name": "Eurogamer", "region": "intl", "feeds": ["https://www.eurogamer.net/feed"] }
+      { "name": "PC Gamer", "region": "intl", "feeds": ["https://www.pcgamer.com/rss/"] },
+      { "name": "Kotaku", "region": "intl", "feeds": ["https://kotaku.com/rss"] },
+      { "name": "Video Games Chronicle", "region": "intl", "feeds": ["https://www.videogameschronicle.com/feed/"] },
+      { "name": "IGN", "region": "intl", "feeds": [] },
+      { "name": "GameSpot", "region": "intl", "feeds": [] },
+      { "name": "Eurogamer", "region": "intl", "feeds": [] }
     ]
   }
 }

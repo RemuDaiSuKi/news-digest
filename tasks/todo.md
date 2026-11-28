@@ -120,6 +120,12 @@ Source: `SPEC.md`、`tasks/plan.md`
 - 重領域台灣和國際都至少有 2 個 feed：AI（台灣 3／國際 5）、科技（3／5）、國際（2／2）、股市（3／3）。
 - 輸出還是約 3 萬 token。如果 T8 實測用量太高，可以再調降每個 feed 的則數，或刪掉重疊的 feed。
 
+**雲端探測後調整（2026-11-28）：** 本機和雲端被擋的網站不同，用 `scripts/probe-feeds.mjs` 在雲端檢查（一次性任務 `news-digest feed probe`）。
+- 雲端 403：The Verge、Ars Technica、BBC、Eurogamer、DW、NYT、Wired、ZDNet、CNET、Polygon（本機都正常）。前四個在 `sources.json` 的 `feeds` 清空。
+- 新增（雲端 feed 和文章都讀得到）：The Decoder、Google AI Blog（AI）；The Register、TechRadar（科技）；NPR、France 24（國際）；CBS Sports（NBA）；PC Gamer、Kotaku、Video Games Chronicle（遊戲）。
+- 只能當快訊：South China Morning Post、MarketWatch（雲端讀不到文章），標 `brief_only`。IGN、GameSpot 文章讀不到，遊戲又沒有快訊，`feeds` 清空。
+- 之後 feed 壞掉時，在雲端跑 `node scripts/probe-feeds.mjs` 檢查。
+
 
 **Dependencies:** None（可以和 T3、T4 同時做）
 **Files:** `routine/sources.json`、`scripts/fetch-feeds.mjs`、`tests/fetch-feeds.test.mjs`、`tests/fixtures/*.xml`

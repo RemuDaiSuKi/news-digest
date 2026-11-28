@@ -130,7 +130,8 @@ Phase 4 只依賴 Phase 1，可以和 Phase 3 同時進行。但 Phase 3 要等�
 - **已完成：** Phase 1、Phase 2（T4～T7），Checkpoint 2 使用者已在手機確認（2026-11-28）。
 - **T8 完成（2026-11-28）：** 第一份真實日報已上線，排程任務 `news-digest daily`（`trig_01J3FY3vF4okpLmtgtZYKGCY`）目前是一次性的。
 - **T9 排程已設定（2026-11-28）：** `news-digest daily` 每天台北 05:37 執行（API cron `37 21 * * *`，UTC），第一次是 11/29。要連續 3 天成功、每天記錄用量到 `tasks/usage-log.md`。
-- **下一步：** 替換雲端抓不到的 feed（The Verge、Ars Technica、BBC、Eurogamer），以及 Phase 4（T10、T11）。
+- **雲端被擋的 feed 已替換（2026-11-28）**，細節見 `tasks/todo.md` 的 T4b。
+- **下一步：** Phase 4（T10、T11），同時觀察每天的日報。
 
 ## 使用者偏好（訪談時確認的）
 
