@@ -12,7 +12,9 @@ import { decodeEntities, toText } from "./fetch-feeds.mjs";
 const TIMEOUT_MS = 15_000;
 const MAX_CHARS = 6000;
 const USER_AGENT = "Mozilla/5.0 (compatible; news-digest/1.0)";
-const NOISE = /<(script|style|noscript|template|nav|header|footer|aside|form|svg|figure)\b[\s\S]*?<\/\1>/gi;
+// 不刪 <noscript>：有些網站（例如 4Gamers）把伺服器端產生的內文放在裡面
+const NOISE = /<(head|title|script|style|template|nav|header|footer|aside|form|svg|figure)\b[\s\S]*?<\/\1>/gi;
+const MIN_LINE = 20; // 沒有 <article> 時，短於這個字數的段落視為選單或按鈕
 
 function* jsonLdNodes(value) {
   if (Array.isArray(value)) for (const v of value) yield* jsonLdNodes(v);
@@ -77,7 +79,11 @@ export function extractArticle(html) {
     const best = [...clean.matchAll(/<article\b[^>]*>([\s\S]*?)<\/article>/gi)]
       .map((m) => articleLines(m[1]))
       .sort((a, b) => b.join("").length - a.join("").length)[0];
-    text = (best?.length ? best : paragraphs(clean)).join("\n\n");
+    // 沒有 <article> 時（例如巴哈姆特 GNN），<p> 和 <br> 兩種切法都試，去掉短行後取字數多的
+    const fallback = [paragraphs(clean), blockLines(clean)]
+      .map((lines) => lines.filter((l) => l.length >= MIN_LINE))
+      .sort((a, b) => b.join("").length - a.join("").length)[0];
+    text = (best?.length ? best : fallback).join("\n\n");
   }
 
   const truncated = text.length > MAX_CHARS;

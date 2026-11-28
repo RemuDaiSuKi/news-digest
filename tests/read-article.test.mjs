@@ -55,11 +55,28 @@ describe("extractArticle", () => {
   });
 
   test("falls back to every <p> on the page when there is no <article>", () => {
-    const html = "<html><head><title>T</title></head><body><nav><p>選單</p></nav><div><p>第一段</p><p>第二段</p></div></body></html>";
+    const html =
+      "<html><head><title>T</title></head><body><nav><p>選單</p></nav><div><p>這是第一段內文，長度超過二十個字的句子。</p><p>這是第二段內文，同樣超過二十個字的句子。</p></div></body></html>";
     const a = extractArticle(html);
-    assert.equal(a.text, "第一段\n\n第二段");
+    assert.equal(a.text, "這是第一段內文，長度超過二十個字的句子。\n\n這是第二段內文，同樣超過二十個字的句子。");
     assert.equal(a.title, "T");
     assert.equal(a.published, null);
+  });
+
+  test("reads <br>-separated body in a plain div when the only <p> are short menu items (GNN)", () => {
+    const html = `<body><p>首頁</p><p>追蹤內容</p><p>GNN新聞</p><p>哈啦區</p>
+      <div class="gnn-detail-cont"><h1>標題</h1>
+        研發團隊 Team Cherry 於今日稍早的線上發表會中宣布首個大型更新的上線日期。<br><br>
+        在影片中，玩家將跟著主角來到新場景，面對各種新敵人並體驗新地圖機制。<br>
+      </div></body>`;
+    const text = extractArticle(html).text;
+    assert.equal(text, "研發團隊 Team Cherry 於今日稍早的線上發表會中宣布首個大型更新的上線日期。\n\n在影片中，玩家將跟著主角來到新場景，面對各種新敵人並體驗新地圖機制。");
+  });
+
+  test("keeps article text that a site puts inside <noscript> (4Gamers)", () => {
+    const html = `<body><div id="app"></div><noscript><main><article class="render-content">
+      <p>國產遊戲的兩名創作者遭檢方起訴，並建請法院沒收犯罪所得。</p></article></main></noscript></body>`;
+    assert.equal(extractArticle(html).text, "國產遊戲的兩名創作者遭檢方起訴，並建請法院沒收犯罪所得。");
   });
 
   test("cuts the text at 6000 characters and marks it truncated", () => {
