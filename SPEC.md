@@ -91,7 +91,9 @@ Routine 每次執行的步驟（寫在 `routine/PROMPT.md`，Routine 的提示�
 ```
 index.html               → 日報頁面（讀 JSON 後渲染）
 settings.html            → 領域管理：新增、刪除、切換重／輕、設定權杖
-assets/app.js            → 渲染日報、切換日期
+assets/app.js            → 讀取日報 JSON、切換日期
+assets/render.js         → 日報 JSON 轉成畫面的純函式（可在 Node 測試）與只用 textContent 的 toDom
+package.json             → 只有 "type": "module"，讓 Node 把 assets/*.js 當 ES module；沒有任何套件
 assets/topics.js         → 透過 GitHub API 讀寫 topics.json
 assets/style.css         → 樣式（手機優先，支援深色模式）
 manifest.webmanifest     → 主畫面圖示設定

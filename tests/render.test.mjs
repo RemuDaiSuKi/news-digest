@@ -1,0 +1,159 @@
+import { test, describe } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { renderDigest, toDom, isSafeUrl, formatDateLine } from "../assets/render.js";
+
+const SAMPLE = JSON.parse(readFileSync(new URL("../data/digests/2026-11-22.json", import.meta.url), "utf8"));
+
+function digest(overrides = {}) {
+  return {
+    date: "2026-11-22",
+    generated_at: "2026-11-22T06:04:12+08:00",
+    topics: [
+      {
+        name: "AI",
+        tier: "heavy",
+        summary: "AI 總結",
+        note: null,
+        items: [{ title: "精讀一", one_liner: "說明一", source: "Reuters", url: "https://example.com/1", published: "2026-11-21", region: "intl" }],
+        briefs: [
+          { title: "快訊一", source: "BBC", url: "https://example.com/b1", published: "2026-11-21", region: "intl" },
+          { title: "快訊二", source: "中央社", url: "https://example.com/b2", published: "2026-11-22", region: "tw" },
+        ],
+      },
+      {
+        name: "NBA",
+        tier: "light",
+        summary: "NBA 總結",
+        note: "今日相關新聞較少",
+        items: [{ title: "精讀二", one_liner: "說明二", source: "ESPN", url: "https://example.com/2", published: "2026-11-22", region: "intl" }],
+        briefs: [],
+      },
+    ],
+    suggestions: [{ name: "半導體", reason: "推薦理由" }],
+    ...overrides,
+  };
+}
+
+function all(node, pred, out = []) {
+  if (typeof node === "string") return out;
+  if (pred(node)) out.push(node);
+  for (const c of node.children) all(c, pred, out);
+  return out;
+}
+
+function textOf(node) {
+  return typeof node === "string" ? node : node.children.map(textOf).join("");
+}
+
+const byClass = (cls) => (n) => (n.attrs.class ?? "").split(" ").includes(cls);
+
+describe("renderDigest", () => {
+  test("renders one section per topic in digest order with its name and summary", () => {
+    const sections = all(renderDigest(digest()), byClass("topic"));
+    assert.deepEqual(sections.map((s) => textOf(all(s, (n) => n.tag === "h2")[0])), ["AI", "NBA"]);
+    assert.equal(textOf(all(sections[0], byClass("summary"))[0]), "AI 總結");
+  });
+
+  test("renders an item as a title link opening in a new tab, a one-liner and source · date", () => {
+    const [item] = all(renderDigest(digest()), byClass("item"));
+    const [link] = all(item, (n) => n.tag === "a");
+    assert.deepEqual(link.attrs, { href: "https://example.com/1", target: "_blank", rel: "noopener noreferrer" });
+    assert.equal(textOf(link), "精讀一");
+    assert.equal(textOf(all(item, byClass("one-liner"))[0]), "說明一");
+    assert.equal(textOf(all(item, byClass("meta"))[0]), "Reuters · 11/21");
+  });
+
+  test("puts briefs in a collapsed 快訊・未精讀 block with a count", () => {
+    const [details] = all(renderDigest(digest()), (n) => n.tag === "details");
+    assert.equal(details.attrs.open, undefined);
+    assert.equal(textOf(all(details, (n) => n.tag === "summary")[0]), "快訊・未精讀（2）");
+    const briefs = all(details, byClass("brief"));
+    assert.deepEqual(briefs.map((b) => textOf(all(b, (n) => n.tag === "a")[0])), ["快訊一", "快訊二"]);
+    assert.equal(textOf(all(briefs[1], byClass("meta"))[0]), "中央社 · 11/22");
+  });
+
+  test("shows no brief block when briefs is empty", () => {
+    const nba = all(renderDigest(digest()), byClass("topic"))[1];
+    assert.equal(all(nba, (n) => n.tag === "details").length, 0);
+  });
+
+  test("shows the note when a topic has one", () => {
+    const nba = all(renderDigest(digest()), byClass("topic"))[1];
+    assert.equal(textOf(all(nba, byClass("note"))[0]), "今日相關新聞較少");
+  });
+
+  test("lists suggestions with their reasons", () => {
+    const [box] = all(renderDigest(digest()), byClass("suggestions"));
+    assert.match(textOf(box), /半導體/);
+    assert.match(textOf(box), /推薦理由/);
+  });
+
+  test("keeps a title with <script> as plain text", () => {
+    const d = digest();
+    d.topics[0].items[0].title = '<script>alert("x")</script>';
+    const tree = renderDigest(d);
+    assert.equal(all(tree, (n) => n.tag === "script").length, 0);
+    assert.equal(textOf(all(tree, byClass("item"))[0].children[0]), '<script>alert("x")</script>');
+  });
+
+  test("does not make a javascript: url clickable", () => {
+    const d = digest();
+    d.topics[0].items[0].url = "javascript:alert(1)";
+    d.topics[0].briefs[0].url = "JAVASCRIPT:alert(1)";
+    const links = all(renderDigest(d), (n) => n.tag === "a");
+    assert.equal(links[0].attrs.href, undefined);
+    assert.equal(all(renderDigest(d), byClass("brief"))[0].children[0].attrs.href, undefined);
+  });
+
+  test("renders the sample digest with all 7 topics", () => {
+    assert.equal(all(renderDigest(SAMPLE), byClass("topic")).length, 7);
+  });
+});
+
+describe("formatDateLine", () => {
+  test("shows the date with the weekday and the update time", () => {
+    assert.equal(formatDateLine(digest()), "2026/11/22（日）・06:04 更新");
+  });
+});
+
+describe("isSafeUrl", () => {
+  test("accepts https only", () => {
+    assert.equal(isSafeUrl("https://example.com"), true);
+    assert.equal(isSafeUrl("http://example.com"), false);
+    assert.equal(isSafeUrl("javascript:alert(1)"), false);
+    assert.equal(isSafeUrl("not a url"), false);
+  });
+});
+
+describe("toDom", () => {
+  // 只記錄呼叫的假 document：確認 toDom 只用 createElement／createTextNode／setAttribute，不碰 innerHTML
+  const fakeDoc = {
+    createElement: (tag) => ({
+      tag,
+      attrs: {},
+      kids: [],
+      setAttribute(k, v) {
+        this.attrs[k] = v;
+      },
+      append(...c) {
+        this.kids.push(...c);
+      },
+    }),
+    createTextNode: (text) => ({ text }),
+  };
+
+  test("turns strings into text nodes, so HTML in AI text stays text", () => {
+    const el = toDom({ tag: "p", attrs: {}, children: ["<img src=x onerror=alert(1)>"] }, fakeDoc);
+    assert.deepEqual(el.kids, [{ text: "<img src=x onerror=alert(1)>" }]);
+  });
+
+  test("drops attributes outside the allow list and unsafe hrefs", () => {
+    const el = toDom({ tag: "a", attrs: { href: "javascript:alert(1)", onclick: "alert(1)", class: "x" }, children: [] }, fakeDoc);
+    assert.deepEqual(el.attrs, { class: "x" });
+  });
+
+  test("refuses tags outside the allow list", () => {
+    assert.throws(() => toDom({ tag: "script", attrs: {}, children: [] }, fakeDoc), /script/);
+  });
+});

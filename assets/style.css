@@ -1,0 +1,140 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f6f5f2;
+  --card: #ffffff;
+  --text: #1c1c1e;
+  --muted: #6b6b70;
+  --line: #e4e2dd;
+  --link: #0b57a3;
+  --accent: #b4561c;
+  --note-bg: #fdf3e7;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121214;
+    --card: #1c1c1f;
+    --text: #ececee;
+    --muted: #a0a0a8;
+    --line: #2e2e33;
+    --link: #8ab8ff;
+    --accent: #f0a36b;
+    --note-bg: #2b2219;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-text-size-adjust: 100%;
+}
+
+.site-header,
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.site-header h1 {
+  margin: 24px 0 0;
+  font-size: 1.5rem;
+}
+
+.date-line,
+.message {
+  margin: 4px 0 20px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.topic,
+.suggestions {
+  margin: 0 0 16px;
+  padding: 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.topic h2,
+.suggestions h2 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  color: var(--accent);
+}
+
+.summary { margin: 0 0 12px; }
+
+.note {
+  margin: 0 0 12px;
+  padding: 6px 10px;
+  background: var(--note-bg);
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item,
+.brief {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
+a {
+  color: var(--link);
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+a[href]:hover { text-decoration: underline; }
+a:not([href]) { color: var(--text); }
+
+.one-liner { margin: 4px 0; }
+
+.meta {
+  display: block;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.briefs {
+  margin-top: 4px;
+  border-top: 1px solid var(--line);
+}
+
+.briefs summary {
+  padding: 12px 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.briefs .brief a { font-weight: 500; }
+
+.suggestions li {
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+}
+
+.suggestion-name {
+  display: block;
+  font-weight: 600;
+}
+
+.reason {
+  color: var(--muted);
+  font-size: 0.9rem;
+}

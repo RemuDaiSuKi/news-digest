@@ -154,19 +154,19 @@ Source: `SPEC.md`、`tasks/plan.md`
 
 ## Phase 2：閱讀頁面
 
-### T5：顯示最新日報（M）
+### T5：顯示最新日報（M）✅ 2026-11-28 完成
 
 **Description:** `index.html` 讀 `data/index.json`，再讀最新的日報 JSON，依領域顯示總結和新聞列表，最下方顯示延伸推薦（這一步先不放「+」按鈕）。渲染邏輯寫成純函式，方便在 Node 裡測試。
 
 **Acceptance criteria:**
-- [ ] 7 個領域依 `topics` 順序顯示，每區有總結、每則精讀有標題連結、一句話說明、來源和日期
-- [ ] 重領域的精讀下面有「快訊・未精讀」區塊，每則只有標題連結、來源和日期，預設收合，點一下展開；`briefs` 是空陣列時不顯示這個區塊
-- [ ] 標題（精讀和快訊）含 `<script>` 時顯示成純文字；`javascript:` 開頭的網址不會變成可點的連結
-- [ ] 連結在新分頁開啟，加上 `rel="noopener noreferrer"`
+- [x] 7 個領域依 `topics` 順序顯示，每區有總結、每則精讀有標題連結、一句話說明、來源和日期
+- [x] 重領域的精讀下面有「快訊・未精讀」區塊，每則只有標題連結、來源和日期，預設收合，點一下展開；`briefs` 是空陣列時不顯示這個區塊
+- [x] 標題（精讀和快訊）含 `<script>` 時顯示成純文字；`javascript:` 開頭的網址不會變成可點的連結
+- [x] 連結在新分頁開啟，加上 `rel="noopener noreferrer"`
 
 **Verification:**
-- [ ] `node --test tests/` 通過（`tests/render.test.mjs`）
-- [ ] 手動：本機預覽，在瀏覽器 375px 寬下沒有水平捲動
+- [x] `node --test tests/` 通過（`tests/render.test.mjs`）
+- [x] 手動：本機預覽，在瀏覽器 375px 寬下沒有水平捲動
 
 **Dependencies:** T3
 **Files:** `index.html`、`assets/app.js`、`assets/render.js`、`assets/style.css`、`tests/render.test.mjs`
