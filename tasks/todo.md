@@ -200,7 +200,7 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Description:** 撰寫 `routine/PROMPT.md`，把 SPEC 的內容規則、資料格式和執行步驟寫成排程任務照著做的完整指示：
 
 1. `git pull --rebase`
-2. 讀取領域清單和過去 7 天的網址，執行 `node scripts/fetch-feeds.mjs --hours 24` 取得候選新聞
+2. 讀取領域清單、`data/limits.json`（各讀幾則，PROMPT.md 不要寫死數字）和過去 7 天的網址，執行 `node scripts/fetch-feeds.mjs --hours 24` 取得候選新聞
 3. 從候選挑選，不夠的用網路搜尋補，打開要精讀的新聞
 4. 撰寫內容
 5. 寫入 JSON

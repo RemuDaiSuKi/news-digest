@@ -47,8 +47,8 @@
 | 領域總結 | 繁體中文一段（約 100～200 字），把當天幾則精讀新聞串起來，講發生了什麼、為什麼重要。只根據精讀過的新聞寫，不引用快訊 |
 | 精讀新聞 | 實際打開讀過。標題、一句話說明（繁中）、來源媒體名稱、原文連結、發布日期 |
 | 快訊 | 沒有打開讀過，只有標題、來源媒體名稱、原文連結、發布日期，沒有說明。標題根據搜尋結果的原標題翻成繁中，不加入原標題沒有的資訊。頁面上標示「快訊・未精讀」 |
-| 重領域則數 | 精讀 5 則（不夠時最少 3 則）＋快訊 0～5 則 |
-| 輕領域則數 | 精讀 3～4 則，沒有快訊 |
+| 重領域則數 | 預設精讀 5 則（不夠時最少 3 則）＋快訊 0～5 則。數字在 `data/limits.json`，改那個檔案就好 |
+| 輕領域則數 | 預設精讀 3～4 則，沒有快訊。數字同樣在 `data/limits.json` |
 | 重／輕的設定 | 每個領域在 `topics.json` 記一個 `tier`，設定頁可以切換。新領域預設輕領域 |
 | 來源 | 台灣與國際都要，國際多為英文媒體。優先用 `routine/sources.json` 裡該領域的媒體；清單外的來源只用在清單內找不到的消息 |
 | 選哪幾則 | 同一件事有 2 家以上媒體報導的優先。重領域最重要的 5 則精讀，其餘放快訊 |
@@ -97,6 +97,7 @@ assets/style.css         → 樣式（手機優先，支援深色模式）
 manifest.webmanifest     → 主畫面圖示設定
 assets/icons/            → 192px、512px 圖示
 data/topics.json         → 你的領域清單
+data/limits.json         → 重／輕領域各讀幾則精讀和快訊
 data/index.json          → 目前保留的日報日期列表
 data/digests/            → 每天一個 YYYY-MM-DD.json
 routine/PROMPT.md        → Routine 每天要照著做的完整指示
@@ -130,6 +131,19 @@ SPEC.md                  → 本文件
 ```
 
 `tier` 只能是 `"heavy"`（重領域）或 `"light"`（輕領域）。
+
+`data/limits.json`（2026-11-28 新增：每個領域最多讀幾則，要調整數量只改這裡）
+
+```json
+{
+  "heavy": { "items": 5, "briefs": 5 },
+  "light": { "items": 4, "briefs": 0 }
+}
+```
+
+- `items` 是精讀上限（1～10），`briefs` 是快訊上限（0～10）。上限 10 是為了擋掉打錯的數字，避免一次用光額度。
+- Routine 照這個檔案決定要讀幾則；`validate.mjs` 用它檢查**最新一份**日報。舊日報只檢查格式，所以調低數字不會讓前幾天的日報驗證失敗。
+- 精讀少於 3 則（或少於 `items`，取比較小的）時要寫 `note`。
 
 `data/digests/2026-11-22.json`
 
@@ -246,7 +260,7 @@ function isSafeUrl(url) {
 
 | 層級 | 測什麼 | 怎麼測 |
 |---|---|---|
-| 單元 | `validate.mjs`：缺欄位、精讀則數不符合重／輕領域的規則、重領域快訊超過 5 則、輕領域有快訊、`tier` 不是 heavy／light、非 https 網址、日期錯誤、精讀和快訊之間網址重複，都要報錯 | `node --test tests/` |
+| 單元 | `validate.mjs`：`limits.json` 不是 1～10（快訊 0～10）的整數、缺欄位、最新日報的精讀或快訊超過 `limits.json` 的上限、調低上限後舊日報仍通過、`tier` 不是 heavy／light、非 https 網址、日期錯誤、精讀和快訊之間網址重複，都要報錯 | `node --test tests/` |
 | 單元 | `prune.mjs`：today=11/22、keep=7 時，留下 11/16～11/22，刪掉 11/15 以前，`index.json` 同步更新 | `node --test tests/` |
 | 單元 | 渲染：含 `<script>` 的標題（精讀和快訊都要測）顯示成純文字，`javascript:` 連結不會變成可點的連結 | `node --test tests/`（不靠瀏覽器的純函式測試） |
 | 單元 | `topics.js`：切換重／輕會送出正確的 `topics.json`，新增的領域預設 `light` | `node --test tests/`（用假的 `fetch`） |
@@ -284,7 +298,7 @@ function isSafeUrl(url) {
 7. 在網頁點「+」或自己打字新增領域後，`data/topics.json` 幾秒內更新，隔天的日報就有這個領域。刪除、切換重／輕也一樣。
 8. 手機（iOS Safari、Android Chrome）和電腦瀏覽器都能正常看，手機沒有水平捲動，可以加入主畫面。
 9. Routine 某天失敗時，頁面顯示最近一份日報，並標示「今天的日報還沒更新」。
-10. 單次執行用量：第一週實測，每次不超過 5 小時額度的約 25%。用 `usage_prediction/` 的模型估算，4 重 3 輕約 10～14%，但這個模型沒有算到 thinking 和讀網頁時用的 Haiku，實際可能多一倍。超過上限時，先把快訊減到 3 則，再把重領域的精讀降到 3 則。
+10. 單次執行用量：第一週實測，每次不超過 5 小時額度的約 25%。用 `usage_prediction/` 的模型估算，4 重 3 輕約 10～14%，但這個模型沒有算到 thinking 和讀網頁時用的 Haiku，實際可能多一倍。超過上限時改 `data/limits.json`：先把 `heavy.briefs` 減到 3，再把 `heavy.items` 降到 3。
 
 ## Out of Scope (Deferred)
 

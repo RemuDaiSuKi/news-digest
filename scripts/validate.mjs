@@ -1,4 +1,5 @@
-// 檢查 data/ 底下的 topics.json、index.json、digests/*.json 是否符合 SPEC.md 的格式。
+// 檢查 data/ 底下的 topics.json、limits.json、index.json、digests/*.json 是否符合 SPEC.md 的格式。
+// 則數上限來自 limits.json，只套用在最新一份日報；舊日報只檢查格式，所以調低上限不會讓舊日報驗證失敗。
 //
 //   node scripts/validate.mjs              檢查 ./data
 //   node scripts/validate.mjs --data DIR   檢查其他資料夾
@@ -11,10 +12,7 @@ import { pathToFileURL } from "node:url";
 
 const TIERS = ["heavy", "light"];
 const REGIONS = ["tw", "intl"];
-const LIMITS = {
-  heavy: { maxItems: 5, maxBriefs: 5 },
-  light: { maxItems: 4, maxBriefs: 0 },
-};
+const MAX_PER_TOPIC = 10; // 擋掉 limits.json 打錯成 50 這種會吃光額度的值
 const MIN_ITEMS_WITHOUT_NOTE = 3;
 const SUGGESTIONS = { min: 3, max: 5 };
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
@@ -81,6 +79,19 @@ export function validateTopics(data, file = "topics.json") {
   return errors;
 }
 
+export function validateLimits(data, file = "limits.json") {
+  const errors = [];
+  for (const tier of TIERS) {
+    for (const [key, min] of [["items", 1], ["briefs", 0]]) {
+      const value = data?.[tier]?.[key];
+      if (!Number.isInteger(value) || value < min || value > MAX_PER_TOPIC) {
+        errors.push(`${file}: ${tier}.${key}: 必須是 ${min}～${MAX_PER_TOPIC} 的整數，目前是 ${JSON.stringify(value)}`);
+      }
+    }
+  }
+  return errors;
+}
+
 function validateArticle(article, path, kind, digestDate, err) {
   if (!article || typeof article !== "object") {
     err(path, "必須是物件");
@@ -103,7 +114,7 @@ function validateArticle(article, path, kind, digestDate, err) {
   }
 }
 
-function validateTopicSection(topic, i, digestDate, err) {
+function validateTopicSection(topic, i, digestDate, limits, err) {
   const path = `topics[${i}]`;
   if (!topic || typeof topic !== "object") {
     err(path, "必須是物件");
@@ -117,32 +128,27 @@ function validateTopicSection(topic, i, digestDate, err) {
 
   const tierOk = TIERS.includes(topic.tier);
   if (!tierOk) err(`${path}.tier`, `必須是 ${TIERS.join(" 或 ")}，目前是 ${JSON.stringify(topic.tier)}`);
-  const limits = LIMITS[tierOk ? topic.tier : "heavy"];
+  const limit = limits && tierOk ? limits[topic.tier] : null; // null：舊日報，不檢查則數
   const tierName = topic.tier === "light" ? "輕領域" : "重領域";
 
   if (!Array.isArray(topic.items)) {
     err(`${path}.items`, "必須是陣列");
   } else {
     const n = topic.items.length;
-    if (n < 1 || n > limits.maxItems) {
-      err(`${path}.items`, `${tierName}精讀要 1～${limits.maxItems} 則，目前 ${n} 則`);
-    }
-    if (n < MIN_ITEMS_WITHOUT_NOTE && !isNonEmptyString(topic.note)) {
-      err(`${path}.note`, `精讀少於 ${MIN_ITEMS_WITHOUT_NOTE} 則時必須註明原因`);
+    if (n < 1) err(`${path}.items`, "至少要有 1 則精讀");
+    if (limit && n > limit.items) err(`${path}.items`, `${tierName}精讀最多 ${limit.items} 則，目前 ${n} 則`);
+    const minWithoutNote = limit ? Math.min(MIN_ITEMS_WITHOUT_NOTE, limit.items) : 0;
+    if (n < minWithoutNote && !isNonEmptyString(topic.note)) {
+      err(`${path}.note`, `精讀少於 ${minWithoutNote} 則時必須註明原因`);
     }
     topic.items.forEach((item, j) => validateArticle(item, `${path}.items[${j}]`, "item", digestDate, err));
   }
 
   if (!Array.isArray(topic.briefs)) {
-    err(`${path}.briefs`, "必須是陣列（輕領域用 []）");
+    err(`${path}.briefs`, "必須是陣列（沒有快訊時用 []）");
   } else {
-    if (topic.briefs.length > limits.maxBriefs) {
-      err(
-        `${path}.briefs`,
-        limits.maxBriefs === 0
-          ? `輕領域不能有快訊，目前 ${topic.briefs.length} 則`
-          : `${tierName}快訊最多 ${limits.maxBriefs} 則，目前 ${topic.briefs.length} 則`,
-      );
+    if (limit && topic.briefs.length > limit.briefs) {
+      err(`${path}.briefs`, `${tierName}快訊最多 ${limit.briefs} 則，目前 ${topic.briefs.length} 則`);
     }
     topic.briefs.forEach((b, j) => validateArticle(b, `${path}.briefs[${j}]`, "brief", digestDate, err));
   }
@@ -163,7 +169,8 @@ export function digestUrls(data) {
   return urls;
 }
 
-export function validateDigest(data, file) {
+// limits 是 limits.json 的內容；傳 null 代表舊日報，只檢查格式、不檢查則數。
+export function validateDigest(data, file, limits) {
   const errors = [];
   const err = (path, msg) => errors.push(`${file}: ${path}: ${msg}`);
 
@@ -186,7 +193,7 @@ export function validateDigest(data, file) {
   } else {
     const names = new Set();
     data.topics.forEach((topic, i) => {
-      validateTopicSection(topic, i, data.date, err);
+      validateTopicSection(topic, i, data.date, limits, err);
       if (isNonEmptyString(topic?.name)) {
         if (names.has(topic.name)) err(`topics[${i}].name`, `領域「${topic.name}」重複`);
         names.add(topic.name);
@@ -266,8 +273,16 @@ export function validateDataDir(dataDir) {
   const topics = readJson(join(dataDir, "topics.json"), "topics.json", errors);
   if (topics !== undefined) errors.push(...validateTopics(topics));
 
+  let limits = readJson(join(dataDir, "limits.json"), "limits.json", errors);
+  if (limits !== undefined) {
+    const limitErrors = validateLimits(limits);
+    errors.push(...limitErrors);
+    if (limitErrors.length) limits = undefined;
+  }
+
   const digestDir = join(dataDir, "digests");
   const files = existsSync(digestDir) ? readdirSync(digestDir).filter((f) => f.endsWith(".json")).sort() : [];
+  const newest = files.filter((f) => isValidDate(f.replace(/\.json$/, ""))).at(-1);
   const fileDates = [];
   const seenAcrossDays = new Map();
 
@@ -281,7 +296,7 @@ export function validateDataDir(dataDir) {
     fileDates.push(date);
     const digest = readJson(join(digestDir, name), label, errors);
     if (digest === undefined) continue;
-    errors.push(...validateDigest(digest, label));
+    errors.push(...validateDigest(digest, label, name === newest ? (limits ?? null) : null));
 
     for (const [path, url] of digestUrls(digest)) {
       const earlier = seenAcrossDays.get(url);
