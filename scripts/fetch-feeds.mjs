@@ -16,7 +16,7 @@ const REGIONS = ["tw", "intl"];
 const USER_AGENT = "Mozilla/5.0 (compatible; news-digest/1.0)";
 const NAMED_ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
 
-function decodeEntities(s) {
+export function decodeEntities(s) {
   return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (match, e) => {
     if (e[0] !== "#") return NAMED_ENTITIES[e.toLowerCase()] ?? match;
     const code = e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
@@ -25,7 +25,7 @@ function decodeEntities(s) {
 }
 
 // 標籤內容轉成純文字：去掉 CDATA、解碼實體、去掉 HTML 標籤、合併空白。
-function toText(raw) {
+export function toText(raw) {
   if (!raw) return "";
   const unwrapped = raw.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1");
   return decodeEntities(unwrapped).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();

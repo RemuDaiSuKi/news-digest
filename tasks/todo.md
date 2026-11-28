@@ -124,19 +124,25 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Dependencies:** None（可以和 T3、T4 同時做）
 **Files:** `routine/sources.json`、`scripts/fetch-feeds.mjs`、`tests/fetch-feeds.test.mjs`、`tests/fixtures/*.xml`
 
-### T4c：讀文章內文的腳本（S）
+### T4c：讀文章內文的腳本（S）✅ 2026-11-28 完成
 
 **Description:** T2 發現 WebFetch 會擋部分網域（例如 `bbc.co.uk`），但 curl 抓得到。可是直接讀原始 HTML 太花 token，只讀描述又不算精讀。所以實作 `scripts/read-article.mjs <url>`：用 Node 內建的 `fetch` 抓網頁，取出標題、發布時間和內文，輸出精簡的 JSON。內文依序找：JSON-LD 的 `articleBody`、`<article>` 裡的 `<p>`，最後才用整頁的 `<p>`。去掉 script、style、nav、footer 等雜訊，內文上限約 6,000 字。不使用任何套件。Routine 在 WebFetch 失敗時才改用這支腳本。
 
 **Acceptance criteria:**
-- [ ] 輸出 `{ url, final_url, status, title, published, text, truncated }`；抓不到或不是 HTML 時，輸出 `error` 並以 exit code 1 結束
-- [ ] 內文不含 HTML 標籤，HTML 實體已解碼，連續空白已合併
-- [ ] 有 JSON-LD `articleBody` 時優先用它；`published` 從 `datePublished` 或 `article:published_time` 取得
-- [ ] 只接受 `https://` 網址，逾時 15 秒
+- [x] 輸出 `{ url, final_url, status, title, published, text, truncated }`；抓不到或不是 HTML 時，輸出 `error` 並以 exit code 1 結束
+- [x] 內文不含 HTML 標籤，HTML 實體已解碼，連續空白已合併
+- [x] 有 JSON-LD `articleBody` 時優先用它；`published` 從 `datePublished` 或 `article:published_time` 取得
+- [x] 只接受 `https://` 網址，逾時 15 秒
 
 **Verification:**
-- [ ] `node --test tests/` 通過（`tests/read-article.test.mjs`，用 `tests/fixtures/` 的 HTML 範例和假的 `fetch`）
-- [ ] 手動：對一篇 BBC 和一篇台灣媒體的文章實跑，內文和網頁上看到的一致
+- [x] `node --test tests/` 通過（`tests/read-article.test.mjs`，用 `tests/fixtures/` 的 HTML 範例和假的 `fetch`）
+- [x] 手動：對一篇 BBC 和一篇台灣媒體的文章實跑，內文和網頁上看到的一致
+
+**實測結果（2026-11-28，本機）：**
+- BBC（T2 時 WebFetch 被擋的那篇）：從 JSON-LD 以外的 `<article>` 段落讀到全文，超過 6,000 字截斷。
+- 中央社：從 JSON-LD 的 `articleBody` 讀到全文（659 字）。iThome：`<article>` 裡 8 段內文；iThome 頁面沒有標準的發布時間欄位，`published` 是 null，日期改看 RSS。
+- NOWnews：內文用 `<br>` 分段、沒有 `<p>`，第一版只抓到記者簡介。已改成「`<p>` 字數不到區塊一半時改用 `<br>`／區塊結尾切段」，現在讀得到全文，但會混入廣告字樣、相關新聞標題、記者名等短行，Routine 寫摘要時忽略即可。
+- HTML 註解裡有 `>` 時會殘留 `-->`，已修正並加測試。
 
 **Dependencies:** None
 **Files:** `scripts/read-article.mjs`、`tests/read-article.test.mjs`、`tests/fixtures/*.html`
