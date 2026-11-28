@@ -65,7 +65,7 @@ Source spec: `SPEC.md`（2026-11-22 核准）
 - [x] 請你看過一次版面，再進入產生日報的階段
 
 ### Phase 3：每日產生
-- [ ] T8：撰寫 `routine/PROMPT.md`，手動執行一次，產出真實日報
+- [x] T8：撰寫 `routine/PROMPT.md`，手動執行一次，產出真實日報
 - [ ] T9：設定每天 05:37 的排程，觀察第一週
 
 ### Checkpoint 3
@@ -128,7 +128,8 @@ Phase 4 只依賴 Phase 1，可以和 Phase 3 同時進行。但 Phase 3 要等�
   - 這個 repo 的 commit email 設成 GitHub noreply（只設在 repo 的 local config，全域設定不動），避免公開個人 email。之後在這個 repo commit 都會用它。
   - 雲端環境 `news-digest`（Full 網路）已建立。T2 的一次性測試任務已經跑完，不會再執行；要刪除的話到 https://claude.ai/code/routines 。
 - **已完成：** Phase 1、Phase 2（T4～T7），Checkpoint 2 使用者已在手機確認（2026-11-28）。
-- **下一步：** T8（撰寫 routine/PROMPT.md 並手動執行一次），或可同時進行的 Phase 4（T10、T11）。
+- **T8 完成（2026-11-28）：** 第一份真實日報已上線，排程任務 `news-digest daily`（`trig_01J3FY3vF4okpLmtgtZYKGCY`）目前是一次性的。
+- **下一步：** T9（把 `news-digest daily` 改成每天 05:37 的排程，需使用者同意），以及替換雲端抓不到的 feed；Phase 4（T10、T11）可同時進行。
 
 ## 使用者偏好（訪談時確認的）
 

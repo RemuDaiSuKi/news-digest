@@ -208,7 +208,7 @@ Source: `SPEC.md`、`tasks/plan.md`
 
 ## Phase 3：每日產生
 
-### T8：撰寫排程任務的提示詞，手動執行一次（M）
+### T8：撰寫排程任務的提示詞，手動執行一次（M） ✅ 2026-11-28 完成
 
 **Description:** 撰寫 `routine/PROMPT.md`，把 SPEC 的內容規則、資料格式和執行步驟寫成排程任務照著做的完整指示：
 
@@ -224,15 +224,24 @@ Source: `SPEC.md`、`tasks/plan.md`
 排程任務本身的提示詞只寫「依照 routine/PROMPT.md 執行」。
 
 **Acceptance criteria:**
-- [ ] 手動執行一次後，`main` 上出現當天的日報，`validate` 通過
-- [ ] 每個領域都有繁中總結。重領域 5 則精讀加最多 5 則快訊，輕領域 3～4 則精讀（不足時有 `note`），台灣和國際來源都有
-- [ ] 總結只提到精讀過的新聞；快訊的標題和搜尋結果的原標題意思相符
-- [ ] 國際專有名詞有括號原文；7 天內和同一天都沒有重複網址
-- [ ] 抽查 5 則精讀和 5 則快訊的連結，都打得開而且內容相符
-- [ ] 大部分新聞來自 `sources.json` 的媒體；`brief_only` 的媒體沒有出現在精讀
+- [x] 手動執行一次後，`main` 上出現當天的日報，`validate` 通過
+- [x] 每個領域都有繁中總結。重領域 5 則精讀加最多 5 則快訊，輕領域 3～4 則精讀（不足時有 `note`），台灣和國際來源都有
+- [x] 總結只提到精讀過的新聞；快訊的標題和搜尋結果的原標題意思相符
+- [x] 國際專有名詞有括號原文；7 天內和同一天都沒有重複網址
+- [x] 抽查 5 則精讀和 5 則快訊的連結，都打得開而且內容相符
+- [x] 大部分新聞來自 `sources.json` 的媒體；`brief_only` 的媒體沒有出現在精讀
 
 **Verification:**
-- [ ] 手動：打開 Pages 看當天日報，並記錄這次的用量（預估 10～14%，上限 25%）
+- [x] 手動：打開 Pages 看當天日報，並記錄這次的用量（預估 10～14%，上限 25%）
+
+**實測結果（2026-11-28，第一次實跑）：**
+- 排程任務 `news-digest daily`（`trig_01J3FY3vF4okpLmtgtZYKGCY`），一次性，Sonnet，不附加 connector。T9 直接把它改成每天的排程。
+- 143 秒完成，validate 通過。精讀／快訊：NBA 2/0、F1 4/0、遊戲 4/0、AI 5/5、科技 4/5、國際 5/5、股市 4/5。用量見 `tasks/usage-log.md`（5 小時 +11 以內）。
+- 抽查 10 則精讀和 5 則快訊：連結都存在、內容相符（Motorsport.com 只擋本機 curl）。
+- 發現並修正：F1 總結有一處原文沒有的字詞（已刪除，PROMPT 加規則）；科技、股市 4 則卻寫了 note（規則改寫，已更正）；任務先讀了 `tasks/plan.md`（CLAUDE.md 和 PROMPT 已排除）；科技快訊混進醫學和遊戲新聞（PROMPT 要求快訊切題）。
+- `read-article.mjs` 讀不到巴哈姆特和 4Gamers 的內文，遊戲 4 則只靠頁面簡述寫。已修正（4Gamers 內文在 `<noscript>`；巴哈姆特沒有 `<article>`）並加測試。
+- **雲端抓不到的 feed（HTTP 403，本機正常）：** The Verge ×2、Ars Technica、BBC ×3、Eurogamer。國際的國際來源只剩 Al Jazeera，遊戲幾乎沒有國際媒體。待找雲端可用的替代 feed。
+- 台灣／國際來源：遊戲全是台灣媒體、F1 全是國際媒體（沒有台灣 F1 feed），其餘都有兩邊。
 
 **Dependencies:** T2、T4、T4b、T4c、T5
 **Files:** `routine/PROMPT.md`、`README.md`（加上排程設定步驟）
