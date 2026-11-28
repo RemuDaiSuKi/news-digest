@@ -89,6 +89,13 @@ describe("renderDigest", () => {
     assert.match(textOf(box), /推薦理由/);
   });
 
+  test("gives each suggestion a + button that carries the topic name", () => {
+    const [button] = all(renderDigest(digest()), byClass("add-topic"));
+    assert.equal(button.tag, "button");
+    assert.deepEqual(button.attrs, { type: "button", class: "add-topic", "data-topic": "半導體", "aria-label": "加入「半導體」" });
+    assert.equal(textOf(button), "+");
+  });
+
   test("keeps a title with <script> as plain text", () => {
     const d = digest();
     d.topics[0].items[0].title = '<script>alert("x")</script>';

@@ -2,6 +2,27 @@
 
 const API = "https://api.github.com/repos/RemuDaiSuKi/news-digest/contents/data/topics.json";
 const TIERS = ["heavy", "light"];
+const MAX_NAME = 20;
+const TOKEN_KEY = "news-digest.github-token";
+
+// localStorage 在私密瀏覽或被封鎖時會丟例外
+export function loadToken() {
+  try {
+    return localStorage.getItem(TOKEN_KEY);
+  } catch {
+    return null;
+  }
+}
+
+export function storeToken(token) {
+  try {
+    if (token) localStorage.setItem(TOKEN_KEY, token);
+    else localStorage.removeItem(TOKEN_KEY);
+    return true;
+  } catch {
+    return false;
+  }
+}
 
 export function encodeContent(text) {
   return btoa(String.fromCharCode(...new TextEncoder().encode(text)));
@@ -26,6 +47,14 @@ export function setTier(data, name, tier) {
   const i = findIndex(data, name);
   const topics = data.topics.map((t, j) => (j === i ? { ...t, tier } : t));
   return { ...data, topics, updated_at: taipeiNow() };
+}
+
+export function addTopic(data, rawName) {
+  const name = String(rawName ?? "").trim();
+  if (!name) throw new Error("請輸入領域名稱");
+  if (name.length > MAX_NAME) throw new Error(`領域名稱最多 ${MAX_NAME} 個字`);
+  if (data.topics.some((t) => t.name.trim().toLowerCase() === name.toLowerCase())) throw new Error(`已經有「${name}」這個領域了`);
+  return { ...data, topics: [...data.topics, { name, tier: "light" }], updated_at: taipeiNow() };
 }
 
 export function removeTopic(data, name) {

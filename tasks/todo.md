@@ -294,17 +294,17 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Dependencies:** T3
 **Files:** `settings.html`、`assets/topics.js`、`tests/topics.test.mjs`、`assets/style.css`
 
-### T11：推薦的「+」按鈕，以及自己打字新增（S）
+### T11：推薦的「+」按鈕，以及自己打字新增（S）（程式完成 2026-11-28，用假的 GitHub API 在瀏覽器測過；實機和隔天日報待確認）
 
 **Description:** 日報底部每個延伸推薦旁加「+」按鈕。設定頁加一個輸入框，可以自己打字新增領域。兩者都呼叫 `topics.js` 的同一個新增函式。沒有權杖時，點「+」會帶你到設定頁。
 
 **Acceptance criteria:**
-- [ ] 點「+」後按鈕變成「已加入，明天生效」，`topics.json` 已更新，新領域的 `tier` 是 `light`
-- [ ] 自己打字新增時，空白和重複的名稱會被擋下，並顯示原因
+- [x] 點「+」後按鈕變成「已加入，明天生效」，`topics.json` 已更新，新領域的 `tier` 是 `light`
+- [x] 自己打字新增時，空白和重複的名稱會被擋下，並顯示原因
 - [ ] 隔天的日報出現新領域
 
 **Verification:**
-- [ ] `node --test tests/` 通過（新增時去除空白、重複檢查）
+- [x] `node --test tests/` 通過（新增時去除空白、重複檢查）
 - [ ] 手動：加一個推薦領域、自己打一個領域，隔天確認兩個都出現
 
 **Dependencies:** T10

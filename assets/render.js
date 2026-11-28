@@ -1,8 +1,8 @@
 // 把日報 JSON 轉成畫面。renderDigest 只產生普通物件 { tag, attrs, children }，可以在 Node 裡測試；
 // toDom 才轉成真正的元素，而且只用 createElement／createTextNode 和白名單屬性，AI 的文字永遠是純文字。
 
-const TAGS = new Set(["div", "section", "nav", "h2", "p", "ul", "li", "a", "span", "details", "summary"]);
-const ATTRS = new Set(["class", "href", "target", "rel", "aria-current", "aria-label"]);
+const TAGS = new Set(["div", "section", "nav", "h2", "p", "ul", "li", "a", "span", "details", "summary", "button"]);
+const ATTRS = new Set(["class", "href", "target", "rel", "aria-current", "aria-label", "type", "data-topic"]);
 const DATE_LINK = /^\?d=\d{4}-\d{2}-\d{2}$/; // 切換日期的站內連結，唯一允許的非 https href
 const WEEKDAYS = "日一二三四五六";
 
@@ -70,7 +70,19 @@ export function renderDigest(digest) {
           "section",
           { class: "suggestions" },
           h("h2", {}, "延伸推薦"),
-          h("ul", {}, suggestions.map((s) => h("li", {}, h("span", { class: "suggestion-name" }, s.name), h("span", { class: "reason" }, s.reason)))),
+          h(
+            "ul",
+            {},
+            suggestions.map((s) =>
+              h(
+                "li",
+                {},
+                h("span", { class: "suggestion-name" }, s.name),
+                h("span", { class: "reason" }, s.reason),
+                h("button", { type: "button", class: "add-topic", "data-topic": s.name, "aria-label": `加入「${s.name}」` }, "+"),
+              ),
+            ),
+          ),
         )
       : null,
   );

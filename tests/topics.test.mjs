@@ -1,6 +1,6 @@
 import { test, describe } from "node:test";
 import assert from "node:assert/strict";
-import { createClient, setTier, removeTopic, encodeContent, decodeContent } from "../assets/topics.js";
+import { createClient, setTier, removeTopic, addTopic, encodeContent, decodeContent } from "../assets/topics.js";
 
 const TOKEN = "github_pat_TESTTOKEN";
 const API = "https://api.github.com/repos/RemuDaiSuKi/news-digest/contents/data/topics.json";
@@ -67,6 +67,25 @@ describe("mutators", () => {
 
   test("removeTopic rejects a topic that is already gone", () => {
     assert.throws(() => removeTopic(data, "F1"), /F1/);
+  });
+
+  test("addTopic trims the name and adds it as a light topic at the end", () => {
+    const next = addTopic(data, "  半導體 ");
+    assert.deepEqual(next.topics.at(-1), { name: "半導體", tier: "light" });
+    assert.equal(next.topics.length, 3);
+    assert.equal(data.topics.length, 2, "does not mutate the input");
+  });
+
+  test("addTopic rejects an empty name", () => {
+    assert.throws(() => addTopic(data, "   "), /名稱/);
+  });
+
+  test("addTopic rejects a name that already exists, ignoring case and spaces", () => {
+    assert.throws(() => addTopic(data, " ai "), /已經有/);
+  });
+
+  test("addTopic rejects a name longer than 20 characters", () => {
+    assert.throws(() => addTopic(data, "字".repeat(21)), /20/);
   });
 });
 

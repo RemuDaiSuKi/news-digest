@@ -25,7 +25,14 @@
       <h2>領域</h2>
       <p id="heavy-count" class="hint"></p>
       <ul id="topic-list" class="topic-list"></ul>
-      <p class="hint">修改後，明天早上的日報才會生效。</p>
+      <form id="add-form" class="add-form">
+        <label for="add-input">新增領域</label>
+        <div class="add-row">
+          <input id="add-input" type="text" maxlength="20" placeholder="例如：半導體" required>
+          <button type="submit">新增</button>
+        </div>
+      </form>
+      <p class="hint">新增的領域預設是輕領域。修改後，明天早上的日報才會生效。</p>
     </section>
 
     <section id="token-section" class="panel" hidden>

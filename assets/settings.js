@@ -1,26 +1,7 @@
-import { createClient, setTier, removeTopic } from "./topics.js";
+import { createClient, setTier, removeTopic, addTopic, loadToken, storeToken } from "./topics.js";
 
-const TOKEN_KEY = "news-digest.github-token";
 const $ = (id) => document.getElementById(id);
-
-// localStorage 在私密瀏覽或被封鎖時會丟例外
-function loadToken() {
-  try {
-    return localStorage.getItem(TOKEN_KEY);
-  } catch {
-    return null;
-  }
-}
-
-function storeToken(token) {
-  try {
-    if (token) localStorage.setItem(TOKEN_KEY, token);
-    else localStorage.removeItem(TOKEN_KEY);
-    return true;
-  } catch {
-    return false;
-  }
-}
+let client = null;
 
 function showStatus(text, isError = false) {
   $("status").textContent = text;
@@ -41,24 +22,28 @@ function showTokenForm() {
 }
 
 function setBusy(busy) {
-  for (const b of document.querySelectorAll("#topic-list button")) b.disabled = busy;
+  for (const b of document.querySelectorAll("#topics-section button")) b.disabled = busy;
 }
 
-function renderTopics(client, data) {
+// 修改成功回傳 true；失敗時顯示錯誤訊息
+async function change(mutate, message, done) {
+  setBusy(true);
+  showStatus("儲存中…");
+  try {
+    renderTopics(await client.update(mutate, message));
+    showStatus(done);
+    return true;
+  } catch (e) {
+    showStatus(e.message, true);
+    return false;
+  } finally {
+    setBusy(false);
+  }
+}
+
+function renderTopics(data) {
   const heavy = data.topics.filter((t) => t.tier === "heavy").length;
   $("heavy-count").textContent = `目前有 ${heavy} 個重領域、${data.topics.length - heavy} 個輕領域。重領域會多讀新聞、多放快訊，重領域越多，每天用掉的額度越多。`;
-
-  const change = async (mutate, message, done) => {
-    setBusy(true);
-    showStatus("儲存中…");
-    try {
-      renderTopics(client, await client.update(mutate, message));
-      showStatus(done);
-    } catch (e) {
-      showStatus(e.message, true);
-      setBusy(false);
-    }
-  };
 
   $("topic-list").replaceChildren(
     ...data.topics.map((t) => {
@@ -91,15 +76,24 @@ function renderTopics(client, data) {
 }
 
 async function start(token) {
-  const client = createClient({ token });
+  const next = createClient({ token });
   showStatus("讀取領域中…");
-  const { data } = await client.read();
+  const { data } = await next.read();
+  client = next;
   $("token-section").hidden = true;
   $("token-set-section").hidden = false;
   $("topics-section").hidden = false;
-  renderTopics(client, data);
+  renderTopics(data);
   showStatus("");
 }
+
+$("add-form").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const name = $("add-input").value.trim();
+  if (await change((d) => addTopic(d, name), `topics: 新增「${name}」`, `已新增「${name}」（輕領域），明天生效。`)) {
+    $("add-input").value = "";
+  }
+});
 
 $("token-form").addEventListener("submit", async (event) => {
   event.preventDefault();
@@ -115,6 +109,7 @@ $("token-form").addEventListener("submit", async (event) => {
 
 $("clear-token").addEventListener("click", () => {
   storeToken(null);
+  client = null;
   showTokenForm();
   showStatus("已清除這台裝置上的權杖。");
 });
