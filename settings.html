@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>設定｜新聞日報</title>
+  <meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="module" src="assets/settings.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="back-link" href="./">← 回日報</a>
+    <h1>設定</h1>
+  </header>
+  <main>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <section id="topics-section" class="panel" hidden>
+      <h2>領域</h2>
+      <p id="heavy-count" class="hint"></p>
+      <ul id="topic-list" class="topic-list"></ul>
+      <p class="hint">修改後，明天早上的日報才會生效。</p>
+    </section>
+
+    <section id="token-section" class="panel" hidden>
+      <h2>GitHub 權杖</h2>
+      <p class="hint">修改領域要用一個只限這個 repo 的權杖。權杖只存在這台裝置的瀏覽器裡，每台裝置都要設定一次。</p>
+      <ol class="steps">
+        <li>到 GitHub → Settings → Developer settings → Personal access tokens → <strong>Fine-grained tokens</strong> → Generate new token。</li>
+        <li>Repository access 選 <strong>Only select repositories</strong>，只選 <strong>news-digest</strong>。</li>
+        <li>Permissions → Repository permissions → <strong>Contents</strong> 選 <strong>Read and write</strong>，其他都不用開。</li>
+        <li>期限建議 1 年。建立後複製權杖，貼到下面。</li>
+      </ol>
+      <form id="token-form">
+        <label for="token-input">權杖</label>
+        <input id="token-input" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" required>
+        <button type="submit">儲存</button>
+      </form>
+    </section>
+
+    <section id="token-set-section" class="panel" hidden>
+      <h2>GitHub 權杖</h2>
+      <p class="hint">這台裝置已經設定權杖。</p>
+      <button id="clear-token" type="button" class="secondary">清除權杖</button>
+    </section>
+  </main>
+</body>
+</html>

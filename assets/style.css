@@ -169,3 +169,108 @@ a:not([href]) { color: var(--text); }
   color: var(--muted);
   font-size: 0.9rem;
 }
+
+/* 設定頁 */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.site-header h1 { flex: 1 0 auto; }
+
+.back-link,
+.settings-link {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.back-link { flex-basis: 100%; margin-top: 16px; }
+
+.panel {
+  margin: 16px 0;
+  padding: 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.panel h2 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.hint {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.steps {
+  margin: 0 0 16px;
+  padding-left: 1.25em;
+  font-size: 0.95rem;
+}
+
+.steps li { margin-bottom: 6px; overflow-wrap: anywhere; }
+
+.status { min-height: 1.5em; margin: 12px 0 0; }
+.status.error { color: #c62828; }
+
+@media (prefers-color-scheme: dark) {
+  .status.error { color: #ff8a80; }
+}
+
+label { display: block; margin-bottom: 4px; font-weight: 600; }
+
+input {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+}
+
+button {
+  padding: 8px 14px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--bg);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+button.secondary { background: transparent; color: var(--accent); }
+button.danger { background: transparent; border-color: #c62828; color: #c62828; }
+button:disabled { opacity: 0.5; cursor: wait; }
+
+@media (prefers-color-scheme: dark) {
+  button.danger { border-color: #ff8a80; color: #ff8a80; }
+}
+
+.topic-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+
+.topic-name { flex: 1 1 6em; font-weight: 600; }
+
+.tier-badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  border: 1px solid var(--line);
+}
+
+.tier-badge.heavy { background: var(--accent); border-color: var(--accent); color: var(--bg); }
