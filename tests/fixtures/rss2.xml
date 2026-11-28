@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Example Feed</title>
+<link>https://example.com/</link>
+<atom:link href="https://example.com/feed" rel="self" type="application/rss+xml"/>
+<item>
+  <title><![CDATA[AI 晶片 <b>需求</b> 大增]]></title>
+  <link>https://example.com/news/1?utm=rss&amp;a=1</link>
+  <description><![CDATA[<p>這段摘要不應該出現在輸出裡。</p>]]></description>
+  <pubDate>Fri, 27 Nov 2026 21:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Apple &amp; Google 簽約 &#8212; &quot;合作&quot;</title>
+  <link><![CDATA[https://example.com/news/2]]></link>
+  <dc:date>2026-11-28T03:00:00+08:00</dc:date>
+</item>
+<item>
+  <title>舊新聞</title>
+  <link>https://example.com/news/old</link>
+  <pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>不安全連結</title>
+  <link>http://example.com/news/http</link>
+  <pubDate>Fri, 27 Nov 2026 22:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>沒有日期</title>
+  <link>https://example.com/news/nodate</link>
+</item>
+</channel>
+</rss>

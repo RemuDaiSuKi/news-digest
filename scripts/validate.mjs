@@ -33,7 +33,7 @@ function isNonEmptyString(value) {
   return typeof value === "string" && value.trim() !== "";
 }
 
-function isHttpsUrl(value) {
+export function isHttpsUrl(value) {
   try {
     return new URL(value).protocol === "https:";
   } catch {

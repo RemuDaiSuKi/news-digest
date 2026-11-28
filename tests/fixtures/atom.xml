@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Atom Example</title>
+  <link href="https://atom.example.com/" rel="alternate"/>
+  <entry>
+    <title type="html">Model launch &lt;i&gt;today&lt;/i&gt;</title>
+    <link rel="replies" href="https://atom.example.com/a/1#comments"/>
+    <link rel="alternate" type="text/html" href="https://atom.example.com/a/1"/>
+    <published>2026-11-27T12:00:00Z</published>
+    <updated>2026-11-27T13:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>Only updated</title>
+    <link href="https://atom.example.com/a/2"/>
+    <updated>2026-11-27T23:30:00Z</updated>
+  </entry>
+</feed>

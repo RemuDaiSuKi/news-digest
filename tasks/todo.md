@@ -87,7 +87,7 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Dependencies:** T3
 **Files:** `scripts/prune.mjs`、`tests/prune.test.mjs`
 
-### T4b：來源清單和 RSS 候選腳本（M）
+### T4b：來源清單和 RSS 候選腳本（M）✅ 2026-11-28 完成
 
 **Description:** 建立 `routine/sources.json`，每個初始領域列出台灣和國際的優先媒體（草稿見下方），逐一查證 RSS 網址：實際抓一次，確認是 RSS 2.0 或 Atom、有發布時間、網址是 https。查不到或抓不到的，`feeds` 留空陣列；有付費牆的標 `brief_only: true`。實作 `scripts/fetch-feeds.mjs --hours 24`：讀 `sources.json`，用 Node 內建的 `fetch` 同時抓所有 feed（每個 10 秒逾時），解析 `<item>`／`<entry>`，只留時間範圍內的，依 SPEC 的格式輸出到 stdout。不使用任何套件。
 
@@ -104,15 +104,22 @@ Source: `SPEC.md`、`tasks/plan.md`
 | 遊戲 | 巴哈姆特 GNN、4Gamers | IGN、GameSpot、Eurogamer | |
 
 **Acceptance criteria:**
-- [ ] 每個重領域台灣和國際都至少有 2 個可用的 feed
-- [ ] 腳本輸出符合 SPEC 的格式，`published` 換成台北時間
-- [ ] 某個 feed 逾時、404 或格式錯誤時，記在 `failed_feeds`，其他照常輸出，exit code 0
-- [ ] 每個 feed 最多取 30 則，輸出不含摘要內文（只要標題、網址、時間），控制 token 數
-- [ ] 同一網址出現在多個 feed 時只留一筆
+- [x] 每個重領域台灣和國際都至少有 2 個可用的 feed
+- [x] 腳本輸出符合 SPEC 的格式，`published` 換成台北時間
+- [x] 某個 feed 逾時、404 或格式錯誤時，記在 `failed_feeds`，其他照常輸出，exit code 0
+- [x] 每個 feed 最多取 15 則（原本 30 則，實測輸出太大後調降），輸出不含摘要內文（只要標題、網址、時間），控制 token 數
+- [x] 同一網址出現在多個 feed 時只留一筆
 
 **Verification:**
-- [ ] `node --test tests/` 通過（`tests/fetch-feeds.test.mjs`，用 `tests/fixtures/` 的 RSS 2.0、Atom、CDATA、HTML 實體範例和假的 `fetch`）
-- [ ] 手動：本機實跑一次，看每個領域的候選數量，以及總輸出大約幾 KB
+- [x] `node --test tests/` 通過（`tests/fetch-feeds.test.mjs`，用 `tests/fixtures/` 的 RSS 2.0、Atom、CDATA、HTML 實體範例和假的 `fetch`）
+- [x] 手動：本機實跑一次，看每個領域的候選數量，以及總輸出大約幾 KB
+
+**實測結果（2026-11-28，本機）：**
+- 41 個候選 feed 中，以下抓不到，`sources.json` 裡 `feeds` 留空：數位時代（404）、鉅亨網（404）、工商時報（403）、The Guardian（本機 403，雲端沒測）、聯合新聞網（每一則都是空的）、Formula1.com（沒有日期）。Reuters 和 AP 沒有公開 RSS。
+- 正式清單 33 個 feed：24 小時內共 293 則候選，輸出 87 KB、297 行，最長一行 481 字。每個領域都有台灣和國際來源（F1 沒有台灣媒體的 feed）。
+- 重領域台灣和國際都至少有 2 個 feed：AI（台灣 3／國際 5）、科技（3／5）、國際（2／2）、股市（3／3）。
+- 輸出還是約 3 萬 token。如果 T8 實測用量太高，可以再調降每個 feed 的則數，或刪掉重疊的 feed。
+
 
 **Dependencies:** None（可以和 T3、T4 同時做）
 **Files:** `routine/sources.json`、`scripts/fetch-feeds.mjs`、`tests/fetch-feeds.test.mjs`、`tests/fixtures/*.xml`
@@ -200,7 +207,7 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Description:** 撰寫 `routine/PROMPT.md`，把 SPEC 的內容規則、資料格式和執行步驟寫成排程任務照著做的完整指示：
 
 1. `git pull --rebase`
-2. 讀取領域清單、`data/limits.json`（各讀幾則，PROMPT.md 不要寫死數字）和過去 7 天的網址，執行 `node scripts/fetch-feeds.mjs --hours 24` 取得候選新聞
+2. 讀取領域清單、`data/limits.json`（各讀幾則，PROMPT.md 不要寫死數字）和過去 7 天的網址，執行 `node scripts/fetch-feeds.mjs --hours 24 > /tmp/candidates.json` 再用 Read 讀（直接看 Bash 輸出會被截斷）
 3. 從候選挑選，不夠的用網路搜尋補，打開要精讀的新聞
 4. 撰寫內容
 5. 寫入 JSON

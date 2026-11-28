@@ -49,7 +49,7 @@ Source spec: `SPEC.md`（2026-11-22 核准）
 ### Phase 1：資料核心
 - [x] T3：定義 JSON 格式和 `validate.mjs`，加上範例資料和測試
 - [x] T4：`prune.mjs`，只保留 7 天並更新 `index.json`，加上測試
-- [ ] T4b：`routine/sources.json` 來源清單（查證 RSS 網址）和 `fetch-feeds.mjs` 候選腳本，加上測試
+- [x] T4b：`routine/sources.json` 來源清單（查證 RSS 網址）和 `fetch-feeds.mjs` 候選腳本，加上測試
 - [ ] T4c：`read-article.mjs`，WebFetch 被擋時用來讀文章內文，加上測試
 
 ### Checkpoint 1

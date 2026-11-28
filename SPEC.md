@@ -206,18 +206,20 @@ SPEC.md                  → 本文件
 - `brief_only: true` 代表有付費牆，只能放快訊。
 - 沒有出現在這裡的領域（例如新加入的），就只用網路搜尋。
 
-`fetch-feeds.mjs` 的輸出（印到 stdout，給 Routine 讀）
+`fetch-feeds.mjs` 的輸出（印到 stdout，一則候選新聞一行）
 
 ```json
-{
-  "since": "2026-11-27T06:00:00+08:00",
-  "candidates": [
-    { "topic": "股市", "source": "鉅亨網", "region": "tw", "brief_only": false,
-      "title": "台股收盤……", "url": "https://...", "published": "2026-11-28T05:12:00+08:00" }
-  ],
-  "failed_feeds": [ { "source": "某媒體", "url": "https://...", "error": "timeout" } ]
-}
+{"since":"2026-11-27T06:00:00+08:00",
+"candidates":[
+{"topics":["AI","科技"],"source":"iThome","region":"tw","brief_only":false,"title":"……","url":"https://...","published":"2026-11-28T05:12:00+08:00"}
+],
+"failed_feeds":[{"source":"某媒體","url":"https://...","error":"timeout"}]}
 ```
+
+- `topics` 是陣列：同一個 feed 被多個領域列出時（例如 iThome 同時在 AI 和科技），只抓一次，並列出所有領域。
+- 每個 feed 最多取時間範圍內最新的 15 則。2026-11-28 實測，41 個 feed 每個取 30 則時輸出約 137 KB，改成 15 則後約 87 KB、不到 300 行。
+- Routine 要先把輸出存成檔案再用 Read 讀（`node scripts/fetch-feeds.mjs --hours 24 > /tmp/candidates.json`），直接看 Bash 輸出會被截斷。
+- 在 `failed_feeds` 記成失敗的情況：HTTP 錯誤、逾時、不是 RSS／Atom，以及每一則都缺標題、https 網址或日期。只是 24 小時內沒有新文章的 feed 不算失敗。
 
 `data/index.json`
 
