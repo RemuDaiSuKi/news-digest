@@ -2,7 +2,7 @@
   "topics": [
     {
       "name": "NBA",
-      "tier": "heavy"
+      "tier": "light"
     },
     {
       "name": "F1",
@@ -29,5 +29,5 @@
       "tier": "heavy"
     }
   ],
-  "updated_at": "2026-11-28T13:00:12+08:00"
+  "updated_at": "2026-11-28T13:00:26+08:00"
 }
