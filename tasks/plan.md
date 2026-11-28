@@ -42,7 +42,7 @@ Source spec: `SPEC.md`（2026-11-22 核准）
 - [x] T2：實測雲端排程任務能不能搜尋、打開新聞網站，並 push 到 `main` *（需要你操作）*，結果見 `tasks/todo.md` 的 T2
 
 ### Checkpoint 0
-- [ ] 手機打得開佔位網址（待你確認）
+- [x] 手機打得開佔位網址
 - [x] 測試 run 有 push 一個檔案到 `main`，而且從台灣和國際新聞網站都抓得到內容
 - [ ] 不通的話先停下來，和你討論替代方案
 
@@ -61,8 +61,8 @@ Source spec: `SPEC.md`（2026-11-22 核准）
 - [x] T7：主畫面圖示、manifest、`noindex`、深色模式
 
 ### Checkpoint 2
-- [ ] 用範例資料部署到 Pages，在你的手機上加入主畫面，看起來正常
-- [ ] 請你看過一次版面，再進入產生日報的階段
+- [x] 用範例資料部署到 Pages，在你的手機上加入主畫面，看起來正常
+- [x] 請你看過一次版面，再進入產生日報的階段
 
 ### Phase 3：每日產生
 - [ ] T8：撰寫 `routine/PROMPT.md`，手動執行一次，產出真實日報
@@ -127,7 +127,8 @@ Phase 4 只依賴 Phase 1，可以和 Phase 3 同時進行。但 Phase 3 要等�
   - gh 2.106.0 已安裝並登入（`C:\Program Files\GitHub CLI\gh.exe`）
   - 這個 repo 的 commit email 設成 GitHub noreply（只設在 repo 的 local config，全域設定不動），避免公開個人 email。之後在這個 repo commit 都會用它。
   - 雲端環境 `news-digest`（Full 網路）已建立。T2 的一次性測試任務已經跑完，不會再執行；要刪除的話到 https://claude.ai/code/routines 。
-- **下一步：** T4、T4b、T4c（都不需要使用者操作），然後是 Phase 2。
+- **已完成：** Phase 1、Phase 2（T4～T7），Checkpoint 2 使用者已在手機確認（2026-11-28）。
+- **下一步：** T8（撰寫 routine/PROMPT.md 並手動執行一次），或可同時進行的 Phase 4（T10、T11）。
 
 ## 使用者偏好（訪談時確認的）
 

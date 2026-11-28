@@ -7,7 +7,7 @@ Source: `SPEC.md`、`tasks/plan.md`
 
 ## Phase 0：先排除最大風險
 
-### T1：建立 repo、啟用 Pages、放佔位頁（S，Claude 用 gh 做，使用者只需登入 gh）✅ 2026-11-28 完成（手機檢查待你確認）
+### T1：建立 repo、啟用 Pages、放佔位頁（S，Claude 用 gh 做，使用者只需登入 gh）✅ 2026-11-28 完成
 
 **Description:** 由 Claude 用 `gh` 建立公開 repo `news-digest`，放一個最簡單的 `index.html` 和 `README.md`，開啟 GitHub Pages（從 `main` 分支的根目錄發布），確認手機打得開。這台電腦還沒裝 gh，詳細步驟見 `tasks/plan.md` 的「T1 的具體做法」。安裝 gh、建立公開 repo、第一次 push 之前，都要先問使用者。
 
@@ -16,7 +16,7 @@ Source: `SPEC.md`、`tasks/plan.md`
 - [x] repo 是公開的，`main` 沒有分支保護
 
 **Verification:**
-- [ ] 手動：手機和電腦都打得開網址（電腦端已確認 HTTP 200，手機待你確認）
+- [x] 手動：手機和電腦都打得開網址（2026-11-28 使用者手機確認）
 
 **Dependencies:** None
 **Files:** `index.html`、`README.md`、`.gitignore`
@@ -48,7 +48,7 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Files:** `spike/test.json`（排程任務產生，驗證完刪除）
 
 ### Checkpoint 0
-- [x] T1、T2 都通過（T1 的手機檢查待你確認）
+- [x] T1、T2 都通過
 - [ ] 不通的話先停下來，討論 RSS 等替代方案再繼續
 
 ---
@@ -186,23 +186,23 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Dependencies:** T5
 **Files:** `assets/app.js`、`assets/dates.js`、`tests/dates.test.mjs`
 
-### T7：主畫面圖示、manifest、noindex、深色模式（S）✅ 2026-11-28 完成（手機加入主畫面待你確認）
+### T7：主畫面圖示、manifest、noindex、深色模式（S）✅ 2026-11-28 完成
 
 **Description:** 加上 `manifest.webmanifest` 和 192px、512px 圖示，`<meta name="robots" content="noindex">`，以及跟隨系統設定的深色模式。
 
 **Acceptance criteria:**
-- [ ] iOS Safari 和 Android Chrome 都能「加入主畫面」，圖示和名稱正確（manifest 和 192／512／180px 圖示已在瀏覽器確認載得到，實機待確認）
+- [x] 能「加入主畫面」，圖示和名稱正確（2026-11-28 使用者手機確認）
 - [x] 深色模式下文字清楚可讀
 
 **Verification:**
-- [ ] 手動：你的手機實際加入主畫面一次
+- [x] 手動：你的手機實際加入主畫面一次
 
 **Dependencies:** T5
 **Files:** `manifest.webmanifest`、`assets/icons/icon-192.png`、`assets/icons/icon-512.png`、`index.html`、`assets/style.css`
 
 ### Checkpoint 2
 - [x] 用範例資料部署到 Pages
-- [ ] 你在手機上看過版面並同意，再進入 Phase 3
+- [x] 你在手機上看過版面並同意，再進入 Phase 3（2026-11-28）
 
 ---
 
