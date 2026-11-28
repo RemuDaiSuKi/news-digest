@@ -108,6 +108,7 @@ scripts/fetch-feeds.mjs  → 抓 sources.json 的 RSS，輸出時間範圍內的
 scripts/read-article.mjs → WebFetch 被擋時，抓網頁並只輸出標題、發布時間和內文
 tests/                   → validate、prune、fetch-feeds、渲染邏輯的測試
 usage_prediction/        → Pro 額度用量預測模型（USAGE-MODEL.md、usage_model.py）
+CLAUDE.md                → 給 Claude 的精簡工作規則（指令、硬規則）
 SPEC.md                  → 本文件
 ```
 
