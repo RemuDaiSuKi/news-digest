@@ -58,7 +58,7 @@ Source spec: `SPEC.md`（2026-11-22 核准）
 ### Phase 2：閱讀頁面
 - [x] T5：`index.html` 顯示最新一份日報（用範例資料），含跳脫處理的測試
 - [x] T6：切換 7 天日期，以及「今天的日報還沒更新」的提示
-- [ ] T7：主畫面圖示、manifest、`noindex`、深色模式
+- [x] T7：主畫面圖示、manifest、`noindex`、深色模式
 
 ### Checkpoint 2
 - [ ] 用範例資料部署到 Pages，在你的手機上加入主畫面，看起來正常

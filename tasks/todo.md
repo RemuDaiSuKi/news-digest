@@ -186,13 +186,13 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Dependencies:** T5
 **Files:** `assets/app.js`、`assets/dates.js`、`tests/dates.test.mjs`
 
-### T7：主畫面圖示、manifest、noindex、深色模式（S）
+### T7：主畫面圖示、manifest、noindex、深色模式（S）✅ 2026-11-28 完成（手機加入主畫面待你確認）
 
 **Description:** 加上 `manifest.webmanifest` 和 192px、512px 圖示，`<meta name="robots" content="noindex">`，以及跟隨系統設定的深色模式。
 
 **Acceptance criteria:**
-- [ ] iOS Safari 和 Android Chrome 都能「加入主畫面」，圖示和名稱正確
-- [ ] 深色模式下文字清楚可讀
+- [ ] iOS Safari 和 Android Chrome 都能「加入主畫面」，圖示和名稱正確（manifest 和 192／512／180px 圖示已在瀏覽器確認載得到，實機待確認）
+- [x] 深色模式下文字清楚可讀
 
 **Verification:**
 - [ ] 手動：你的手機實際加入主畫面一次
@@ -201,7 +201,7 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Files:** `manifest.webmanifest`、`assets/icons/icon-192.png`、`assets/icons/icon-512.png`、`index.html`、`assets/style.css`
 
 ### Checkpoint 2
-- [ ] 用範例資料部署到 Pages
+- [x] 用範例資料部署到 Pages
 - [ ] 你在手機上看過版面並同意，再進入 Phase 3
 
 ---

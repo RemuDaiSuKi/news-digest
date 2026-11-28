@@ -97,7 +97,7 @@ package.json             → 只有 "type": "module"，讓 Node 把 assets/*.js 
 assets/topics.js         → 透過 GitHub API 讀寫 topics.json
 assets/style.css         → 樣式（手機優先，支援深色模式）
 manifest.webmanifest     → 主畫面圖示設定
-assets/icons/            → 192px、512px 圖示
+assets/icons/            → 192px、512px（manifest 用）、180px（iOS apple-touch-icon）圖示
 data/topics.json         → 你的領域清單
 data/limits.json         → 重／輕領域各讀幾則精讀和快訊
 data/index.json          → 目前保留的日報日期列表
