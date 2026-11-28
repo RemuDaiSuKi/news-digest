@@ -14,3 +14,19 @@
 ```
 
 需要 Node.js 20 以上，不需要安裝任何套件。
+
+## 每日排程任務
+
+日報由 Claude Code 雲端排程任務產生，完整步驟寫在 [routine/PROMPT.md](routine/PROMPT.md)。設定方式：
+
+1. 在 claude.ai 連結 GitHub，並在這個 repo 安裝 Claude GitHub App（push 需要）。
+2. 建立雲端環境，網路權限選 **Full**（預設的 Limited 會擋新聞網站）。不需要 setup script。
+3. 建立排程任務：選這個 repo 和上面的環境，模型 Sonnet，不附加 connector。提示詞只寫：
+
+   ```
+   依照 repo 裡的 routine/PROMPT.md 執行，完成後 push 到 main。
+   ```
+
+4. 排程用 cron `CRON_TZ=Asia/Taipei 37 5 * * *`（台北時間每天 05:37）。
+
+要調整每個領域讀幾則，改 `data/limits.json`；要調整新聞來源，改 `routine/sources.json`。
