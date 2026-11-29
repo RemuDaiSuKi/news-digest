@@ -265,6 +265,8 @@ Source: `SPEC.md`、`tasks/plan.md`
 
 **設定（2026-11-28）：** `news-digest daily`（`trig_01J3FY3vF4okpLmtgtZYKGCY`）改成 cron `37 21 * * *`（API 用 UTC，等於台北 05:37），第一次執行是 2026-11-29 05:37。
 
+**第 1 天（2026-11-29）：** 05:37 開始，05:40 push，`validate` 通過，8 個領域都有內容（含只靠搜尋的「台灣選舉」）。用量待記錄。
+
 **Dependencies:** T8
 **Files:** `tasks/usage-log.md`
 
@@ -294,18 +296,18 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Dependencies:** T3
 **Files:** `settings.html`、`assets/topics.js`、`tests/topics.test.mjs`、`assets/style.css`
 
-### T11：推薦的「+」按鈕，以及自己打字新增（S）（程式和實機測試完成 2026-11-28；隔天日報待確認）
+### T11：推薦的「+」按鈕，以及自己打字新增（S） ✅ 2026-11-29 完成
 
 **Description:** 日報底部每個延伸推薦旁加「+」按鈕。設定頁加一個輸入框，可以自己打字新增領域。兩者都呼叫 `topics.js` 的同一個新增函式。沒有權杖時，點「+」會帶你到設定頁。
 
 **Acceptance criteria:**
 - [x] 點「+」後按鈕變成「已加入，明天生效」，`topics.json` 已更新，新領域的 `tier` 是 `light`
 - [x] 自己打字新增時，空白和重複的名稱會被擋下，並顯示原因
-- [ ] 隔天的日報出現新領域
+- [x] 隔天的日報出現新領域（11/29 日報有「台灣選舉」，4 則精讀，延伸推薦沒有重複；只靠網路搜尋也能產生）
 
 **Verification:**
 - [x] `node --test tests/` 通過（新增時去除空白、重複檢查）
-- [ ] 手動：加一個推薦領域、自己打一個領域，隔天確認兩個都出現（2026-11-28 手機和電腦都能用「+」和手打新增、刪除；保留「台灣選舉」（輕領域，不在 sources.json，要靠網路搜尋），等 11/29 的日報確認）
+- [x] 手動：加一個推薦領域、自己打一個領域，隔天確認兩個都出現（2026-11-28 手機和電腦都能用「+」和手打新增、刪除；保留「台灣選舉」（輕領域，不在 sources.json，要靠網路搜尋），11/29 使用者確認通過後刪除「台灣選舉」）
 
 **Dependencies:** T10
 **Files:** `assets/app.js`、`assets/render.js`、`settings.html`、`assets/topics.js`、`tests/topics.test.mjs`
