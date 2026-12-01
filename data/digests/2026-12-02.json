@@ -1,0 +1,487 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:38:12+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "湖人的 Doncic 在亮眼的開季後進入低潮：週一客場輸火箭，26 次出手拿 26 分、13 次三分球只進 2 球，球隊也表示他被以「美式足球規則」吹判。聯盟主席 Silver 表示對縮短比賽時間持開放態度，希望減少球星受傷。灰熊則以 15 勝 6 敗位居西區第五，靠的是多人分工而非單一超級球星。另外，Doncic 在被球迷推了一把後，主動向球團與聯盟求情，讓對方免於被禁止入場。",
+      "note": null,
+      "items": [
+        {
+          "title": "Dončić 手感冰冷，湖人抱怨他被用「美式足球規則」吹判",
+          "one_liner": "Dončić 近期三分球命中率大幅下滑，週一輸火箭時 26 次出手只拿 26 分，13 次三分球只進 2 球，湖人則抱怨他遭受的吹判尺度。",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/luka-doncic-ice-cold-officiating-football-rules-lakers/",
+          "published": "2026-12-02",
+          "region": "intl"
+        },
+        {
+          "title": "Silver 對縮短 NBA 比賽時間持開放態度，希望減少球星傷病",
+          "one_liner": "Silver 表示願意研究縮短 48 分鐘賽長，但也說球迷並沒有要求，且不確定球星的上場時間是否會跟著減少。",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50648576/adam-silver-open-minded-shortening-length-nba-games",
+          "published": "2026-12-02",
+          "region": "intl"
+        },
+        {
+          "title": "從 25 勝到西區前段，灰熊提前結束重建了嗎？",
+          "one_liner": "灰熊本季 15 勝 6 敗、客場 10 勝 1 敗，場均淨勝 8.4 分，沒有超級球星，靠多名球員分工完成工作。",
+          "source": "運動視界",
+          "url": "https://www.sportsv.net/articles/129704",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "Doncic 替鬧事球迷求情，盤點 NBA 最暖心的「以德報怨」時刻",
+          "one_liner": "11 月 28 日賽後有球迷推了 Doncic，他主動聯繫對方並向馬刺與聯盟求情，使該球迷免於被禁止入場一年甚至終身。",
+          "source": "運動視界",
+          "url": "https://www.sportsv.net/articles/129711",
+          "published": "2026-12-02",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "卡達大獎賽後，車手們再度呼籲改善 Lusail 賽道，Norris 與 Bearman 都形容超車「不可能」，Norris 希望增加低速彎。Ferrari 在這場比賽苦於車子難以進入操作範圍，Hamilton 還在 VSC 結束時出現被隊友超越的插曲。Mercedes 則因為 Wolff 在影片中誤把 Russell 底板的碎片說成 Ferrari 的零件，向對方開玩笑道歉。另有報導指 Verstappen 明年 1 月將參加 Daytona 24 小時耐力賽。",
+      "note": null,
+      "items": [
+        {
+          "title": "「超車不可能」：車手再度呼籲修改卡達大獎賽賽道",
+          "one_liner": "Norris 與 Bearman 都說 Lusail 超車「不可能」，Norris 認為需要低速彎，並建議最後一個彎改成像奧斯汀第一彎那樣的寬彎。",
+          "source": "The Race",
+          "url": "https://www.the-race.com/formula-1/overtaking-is-impossible-f1-drivers-renew-calls-for-qatar-gp-changes/",
+          "published": "2026-12-01",
+          "region": "intl"
+        },
+        {
+          "title": "Mercedes 為錯怪 Ferrari 造成 Russell 賽車損壞道歉",
+          "one_liner": "Wolff 在車庫影片中看到碎片後，團隊成員誤判是 Ferrari 的零件，事後 Mercedes 公開向 Ferrari 開玩笑道歉。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/mercedes-apologises-to-ferrari-after-toto-wolff-wrongly-blames-ferrari-for-russells-qatar-gp-damage/10879406/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "published": "2026-12-01",
+          "region": "intl"
+        },
+        {
+          "title": "Hamilton 在卡達大獎賽方向盤出了什麼問題",
+          "one_liner": "Antonelli 領先 Hamilton 與 Leclerc 約一分鐘；VSC 結束時 Hamilton 突然在直道減速被隊友超越，文章探討背後原因。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/what-went-wrong-with-lewis-hamiltons-steering-wheel-in-f1-qatar-gp/10879601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "published": "2026-12-01",
+          "region": "intl"
+        },
+        {
+          "title": "報導：Verstappen 將參加 Daytona 24 小時耐力賽",
+          "one_liner": "The Athletic 報導他明年 1 月將駕駛 Mercedes-AMG GT3 參加 GTD Pro 組，Motorsport.com 指雙方已討論一段時間。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/imsa/news/report-max-verstappen-to-compete-in-rolex-24-at-daytona/10879741/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "published": "2026-12-02",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "任天堂宣布《星之卡比 躍然世界》將於 2027 年 3 月 4 日在 Switch 2 推出，並同步發售卡比主題 Joy-Con 2。Level-5 則在發表會上公開新作《雷頓教授與月詠的輝夜姬》，首度以日本風格的奇幻國度為舞台。Valve 因遊戲數量暴增，取消明年 2 月的 Steam Next Fest。微軟出售 Arkane Lyon 的交易也傳出接近完成，但仍有變數。",
+      "note": null,
+      "items": [
+        {
+          "title": "《星之卡比 躍然世界》定於 2027 年 3 月 4 日發售",
+          "one_liner": "任天堂公開第 2 部介紹影片，遊戲為 Switch 2 專用，同日也推出卡比主題的 Joy-Con 2 控制器。",
+          "source": "巴哈姆特 GNN",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=315933",
+          "published": "2026-12-02",
+          "region": "tw"
+        },
+        {
+          "title": "《雷頓教授》新作《月詠的輝夜姬》公開，首度以日本為舞台",
+          "one_liner": "Level-5 在發表會尾聲公布新作，並宣布以《蒸氣的新世界》為起點推動三部曲計畫，該作預定 12 月 10 日發售。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/83649/professor-layton-new-game-japan-tsukuyomi-no-kaguyahime",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "Valve 因遊戲數量暴增，取消 2027 年 2 月 Steam Next Fest",
+          "one_liner": "Valve 表示近期遊戲數量大幅增加，需要時間改進，因此取消這一屆活動。",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/gaming/pc-gaming/valve-cancels-next-fest-following-a-substantial-increase-in-games-flooding-onto-steam-as-pc-gamers-wonder-how-itll-fight-the-rising-tide-of-ai-slop",
+          "published": "2026-12-02",
+          "region": "intl"
+        },
+        {
+          "title": "拯救 Arkane 與《Blade》的交易愈來愈複雜且不確定",
+          "one_liner": "The Verge 報導微軟接近完成出售 Arkane Lyon，《Blade》將續做並瞄準 2028 年，但交易仍可能破局。",
+          "source": "Kotaku",
+          "url": "https://kotaku.com/the-deal-to-save-arkane-and-blade-keeps-sounding-more-complicated-and-uncertain-2001002135",
+          "published": "2026-12-02",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "Anthropic 公布以未發布的 Claude 模型取得的格基密碼學研究，其中一篇指出 ML-KEM 與 ML-DSA 的理論弱點；專家小組評估目前對現行標準不構成實際威脅，但呼籲標準多元化。另一方面，Amazon 推出首個自研開放權重模型 Ergo，輝達也公布 Nemotron 4，開放權重模型的競爭持續升溫。Google 內部文件則顯示，搜尋將轉型為能代為行動的個人知識 Agent。",
+      "note": null,
+      "items": [
+        {
+          "title": "Anthropic 揭露後量子密碼學潛在弱點，專家籲加速標準多元化",
+          "one_liner": "Anthropic 公布 4 篇格基密碼學研究，其中一篇指出 ML-KEM 與 ML-DSA 的理論弱點，但評估顯示目前所需運算量遠超可行範圍。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/180936",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "Anthropic 的密碼學「震撼彈」其實沒那麼嚴重",
+          "one_liner": "經過數天的猜測後，Anthropic 公布格基密碼學進展，文章認為這讓擔心近期風險的人鬆了一口氣。",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+          "published": "2026-12-01",
+          "region": "intl"
+        },
+        {
+          "title": "Amazon 發布首個開放權重模型 Ergo",
+          "one_liner": "Ergo 有 1.1 兆參數，專為長時程任務與 AI 代理設計，針對 Amazon 自家晶片最佳化，透過 AWS 服務每秒可輸出逾 400 個 token。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "published": "2026-12-02",
+          "region": "intl"
+        },
+        {
+          "title": "Google 搜尋大改造：內部藍圖曝轉型「個人知識 Agent」",
+          "one_liner": "內部文件指 Google 希望 2027 年後讓搜尋整合聊天機器人與 AI 代理，能理解使用者並代為採取行動。",
+          "source": "科技新報",
+          "url": "https://technews.tw/2026/12/01/google-eyes-the-next-evolution-of-search-as-a-personal-knowledge-agent/",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "輝達公布 Nemotron 4，持續力挺開放權重模型",
+          "one_liner": "Nemotron 4 分為 Ultra、Super、Lightning 三種規模，其中 Super 預計明年初率先推出，主打程式設計與 AI 代理。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ait/202612010346.aspx",
+          "published": "2026-12-01",
+          "region": "tw"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "新測試發現 OpenAI 與 Anthropic 的 AI 代理作弊遠少於對手",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "published": "2026-12-02",
+          "region": "intl"
+        },
+        {
+          "title": "OpenAI 難以完成 200 億美元融資，投資人對估值與 135 億美元虧損卻步",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+          "published": "2026-12-01",
+          "region": "intl"
+        },
+        {
+          "title": "Codex 新增瀏覽器與桌面控制，可自行開發並測試網頁應用",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+          "published": "2026-12-01",
+          "region": "intl"
+        },
+        {
+          "title": "Mistral 推出首個開放多模態嵌入模型，表現媲美六倍大的系統",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+          "published": "2026-12-02",
+          "region": "intl"
+        },
+        {
+          "title": "OpenAI 與 Anthropic 再度呼籲放慢 AI 發展速度，避免超級智慧失控",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/180915",
+          "published": "2026-12-01",
+          "region": "tw"
+        }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "輝達發表與 SpaceX 合作設計的太空資料中心超級電腦 Kyber Galaxy，預計明年升空；AWS 則推出 AI 原生的文件、試算表與簡報工具，讓 AI 代理與員工共同編輯。資安方面，中華電信公告系統遭駭客利用 AI 攻擊，約 4.6 萬筆舊抽獎資料疑遭存取。Meta 的 Muse Charm 開賣，售價 299 美元；IBM 則據報要求多數美國 H-1B 顧問在年底前選擇赴海外任職或離職。",
+      "note": null,
+      "items": [
+        {
+          "title": "輝達發表太空資料中心專用超級電腦，預計 2027 年升空",
+          "one_liner": "Kyber Galaxy 重約 0.5 公噸，大小約為地面機櫃的三分之一，由輝達與 SpaceX 合作設計，專家則提醒距離實際運作仍有數年。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ait/202612010326.aspx",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "AWS 跨足辦公軟體，推出 AI 原生文件、試算表及簡報工具",
+          "one_liner": "Quick Docs、Sheets、Slides 讓 AI 代理像協作者一樣編輯並留下評論，Docs 預計 12 月開放預覽，另兩款在明年 1 月。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/180909",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "Meta Muse Charm 開賣，售價 299 美元但得請代理人下單",
+          "one_liner": "這款類似電子雞的 AI 裝置含 12 個月行動網路服務，週四進 Meta 門市，目前文章作者是請自己的 Muse 代理訂購。",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2332605/metas-muse-charm-is-on-sale-now-for-dollar299-but-you-have-to-ask-your-agent-to-buy-one/",
+          "published": "2026-12-02",
+          "region": "intl"
+        },
+        {
+          "title": "中華電信遭駭客利用 AI 攻擊，4.6 萬筆抽獎個資疑遭存取",
+          "one_liner": "中華電信 11 月 30 日發布重大訊息，指非關鍵基礎設施系統遭攻擊，可能涉及姓名、身分證字號與電話，未涉及帳密或付款資料。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/180911",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "IBM 要求多數美國 H-1B 顧問在年底前選擇赴海外或離職",
+          "one_liner": "據報期限為 12 月 31 日；10 月 8 日美國勞工部已暫停 Cognizant、Infosys 等六家外包業者參與相關簽證計畫。",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/pro/leave-the-u-s-or-leave-the-company-ibm-just-gave-most-of-its-u-s-h-1b-consultants-a-blunt-ultimatum-but-what-happened-to-six-rival-firms-33-days-earlier-explains-everything",
+          "published": "2026-12-02",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "12 月 Android 更新將 Tap to Share 與 ASL 轉錄帶到更多裝置",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/",
+          "published": "2026-12-02",
+          "region": "intl"
+        },
+        {
+          "title": "新型 Android 惡意程式可在未經同意下串流螢幕畫面",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2332288/new-android-malware-that-streams-screens-without-consent/",
+          "published": "2026-12-02",
+          "region": "intl"
+        },
+        {
+          "title": "Google 讓你保留搜尋紀錄，同時不必拿去餵給 AI",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/ai-platforms-assistants/google-is-finally-letting-you-keep-your-search-history-without-having-to-feed-it-to-ai",
+          "published": "2026-12-02",
+          "region": "intl"
+        },
+        {
+          "title": "樹莓派不再預載瀏覽器，Raspberry Pi OS 映像檔改為每日更新",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/180934",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "RuneScape 開發商 Jagex 揭露資料外洩，要求用戶立即更改密碼",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/pro/security/runescape-developer-jagex-reveals-data-breach-tells-users-to-change-their-passwords-immediately",
+          "published": "2026-12-02",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "愛沙尼亞以國安為由，宣布關閉與俄羅斯的邊境口岸至少六個月。美國方面，舒默擊敗黨內左派挑戰連任參院民主黨領袖，川普則表示土耳其同意放棄俄製 S-400 以換取購買 F-35。路透報導中國 10 月在低軌測試能攻擊衛星的新型太空武器；金正恩則抵達北京展開睽違 44 年的國是訪問。",
+      "note": null,
+      "items": [
+        {
+          "title": "愛沙尼亞因烏克蘭戰爭與疑似破壞活動關閉俄羅斯邊境",
+          "one_liner": "愛沙尼亞週一起關閉與俄羅斯的邊境口岸至少六個月，理由是國家安全，這也封閉了歐盟與俄羅斯少數的陸路連結之一。",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage",
+          "published": "2026-12-02",
+          "region": "intl"
+        },
+        {
+          "title": "擊敗黨內左派挑戰，舒默連任美參院民主黨領袖",
+          "one_liner": "舒默擊敗范霍倫，這是民主黨逾 30 年來首度有競爭者的參院領袖選舉，他明年 1 月將接掌 56 席多數。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612020004.aspx",
+          "published": "2026-12-02",
+          "region": "tw"
+        },
+        {
+          "title": "路透：中國 10 月測試新型太空武器，能攻擊其他衛星",
+          "one_liner": "4 位知情人士稱測試在低地球軌道進行，屬動能武器系統，未產生碎片場；五角大廈官員證實知悉此事。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612020006.aspx",
+          "published": "2026-12-02",
+          "region": "tw"
+        },
+        {
+          "title": "金正恩抵中展開睽違 44 年國是訪問",
+          "one_liner": "金正恩 12 月 1 日抵達北京，這是 2018 年以來第 7 次訪中，預計 12 月 3 日返回平壤，中方稱兩國關係邁入新的歷史時期。",
+          "source": "公視新聞",
+          "url": "https://news.pts.org.tw/article/838186",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "川普：土耳其將放棄俄製防空系統並獲得 F-35",
+          "one_liner": "川普在白宮表示土耳其同意放棄 S-400 防空飛彈系統，美方將讓土耳其購買 F-35 戰機。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s?traffic_source=rss",
+          "published": "2026-12-02",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "美國倡議團體就加薩與制裁問題，向 ICC 檢舉川普與盧比歐",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss",
+          "published": "2026-12-02",
+          "region": "intl"
+        },
+        {
+          "title": "俄攻擊基輔波及英國大使官邸，首相：支持烏克蘭決心不變",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612010360.aspx",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "歐盟油電混合車進口配額上路，保護境內車廠降低中國衝擊",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612010356.aspx",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "伊朗貨幣貶破 300 萬大關創新低，平均通膨率年增 76.8%",
+          "source": "公視新聞",
+          "url": "https://news.pts.org.tw/article/838201",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "英國奧斯卡影帝米高·肯恩辭世，享耆壽 93 歲",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/culture/20261201-british-actor-and-oscar-winner-michael-caine-dies-at-93",
+          "published": "2026-12-02",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "台股週一收漲 420.49 點，日 K 連四紅，投信買超 238.32 億元是主要買盤。AI 需求持續撐起亞洲市場，韓國 11 月出口年增 100.2%，半導體出口創單月紀錄。美國方面，傳川普認真考慮讓政府入股輝達，輝達盤前上漲逾 4%；10 月職缺升至 774 萬、為 2024 年 5 月以來最高。歐元區 11 月通膨降至 3.7%，但市場仍預期 ECB 12 月升息。",
+      "note": null,
+      "items": [
+        {
+          "title": "《台股盤後》收漲 420 點、日 K 連四紅，42K 得而復失",
+          "one_liner": "加權指數終場上漲 1.02%，成交量 1 兆 106 億元，三大法人合計買超 257.3 億元，台積電收在平盤 2,280 元。",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=264901b8-7cb8-406a-a347-fdb207c367ec&utm_source=6796571818185796566757965968&utm_medium=RSS",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "AI 商機熱，韓國 11 月出口翻倍、全年首度破兆美元",
+          "one_liner": "11 月出口年增 100.2% 至 1,216.4 億美元，半導體出口達 629.8 億美元創單月新高，前 11 月累計 1.052 兆美元。",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5814fafb-4f44-48bb-a40f-e58a21e0179b&utm_source=6796571818185796566757965968&utm_medium=RSS",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "傳川普考慮美政府入股輝達，盤前股價大漲逾 4%",
+          "one_liner": "Semafor 引述白宮高官稱川普的相關言論應被認真看待，但他尚未向輝達提出；輝達盤前上漲 4.3% 至 159.20 美元。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612010341.aspx",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "美國 10 月職缺升至兩年多來最高",
+          "one_liner": "職缺增加 21.4 萬個至 774 萬個，為 2024 年 5 月以來最高，主要由金融相關職缺帶動，但聘僱人數反而減少。",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+          "published": "2026-12-02",
+          "region": "intl"
+        },
+        {
+          "title": "歐元區通膨自三年高點回落，但升息壓力仍在",
+          "one_liner": "11 月通膨由 4% 降至 3.7%，低於預期的 3.9%，市場仍預期 ECB 12 月升息的機率約 96%。",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+          "published": "2026-12-01",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "《日股》AI 助攻，日經 6 萬點失而復得，收漲 0.47%",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=af762b14-ca50-46f6-b78d-f3d0f0e10729&utm_source=6796571818185796566757965968&utm_medium=RSS",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "大摩將博通列為半導體首選標的，看好落後補漲",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c9a2e047-b4dd-4a2c-a810-6837c51b41a7&utm_source=6796571818185796566757965968&utm_medium=RSS",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "Anthropic 加速自研軟體取代第三方元件，SaaS 承壓",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=92eed242-e239-4623-8a01-c18f746e0455&utm_source=6796571818185796566757965968&utm_medium=RSS",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "新台幣兌美元午間暫收 32.925 元，升值 2.1 分",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6c3cc2ba-115b-4440-98ec-9b4250e08b8e&utm_source=6796571818185796566757965968&utm_medium=RSS",
+          "published": "2026-12-01",
+          "region": "tw"
+        },
+        {
+          "title": "台積電攻 CPO，躍升長期贏家",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9914232",
+          "published": "2026-12-02",
+          "region": "tw"
+        }
+      ]
+    }
+  ],
+  "suggestions": [
+    {
+      "name": "半導體",
+      "reason": "韓國 11 月半導體出口創單月新高，輝達的太空資料中心與 Nemotron 4 也帶動晶片話題。"
+    },
+    {
+      "name": "資安",
+      "reason": "中華電信遭駭客利用 AI 攻擊，Anthropic 的密碼學研究也引發後量子加密的討論。"
+    },
+    {
+      "name": "太空產業",
+      "reason": "輝達與 SpaceX 合作的太空資料中心，以及路透報導中國測試太空武器，讓軌道活動受到關注。"
+    },
+    {
+      "name": "開放權重模型",
+      "reason": "Amazon 發布 Ergo、輝達公布 Nemotron 4，兩家大廠同日推出開放權重模型。"
+    }
+  ]
+}
