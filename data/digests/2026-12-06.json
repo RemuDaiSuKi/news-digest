@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T05:37:46+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "NBA 盃八強賽有兩場分出勝負：老鷹第四節反撲，以 107 比 98 擊敗 76 人，替補的魏金斯（Aaron Wiggins）單節 18 分；馬刺則以 129 比 122 擊敗獨行俠，溫班亞馬（Victor Wembanyama）拿下 40 分，與獨行俠佛萊格（Cooper Flagg）的 38 分對決吸引目光。四強賽老鷹將對塞爾提克或活塞，馬刺將對灰熊或拓荒者，決賽 11 日在印第安納波利斯舉行。另一方面，拓荒者的莫蘭特（Ja Morant）傷癒復出後繳出 24 分 10 助攻，但也出現生涯新高的 9 次失誤。",
+      "note": null,
+      "items": [
+        { "title": "NBA 盃八強贏家與輸家：溫班亞馬與佛萊格對決精彩，76 人的關鍵時刻全勝紀錄被打破", "one_liner": "馬刺擊敗獨行俠、老鷹擊敗 76 人晉級四強，溫班亞馬與佛萊格兩人合計 78 分。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/", "published": "2026-12-05", "region": "intl" },
+        { "title": "魏金斯強拉尾盤　老鷹啄傷 76 人晉 NBA 盃 4 強", "one_liner": "魏金斯第四節獨拿 18 分帶動老鷹 107 比 98 擊敗 76 人，下一輪對上塞爾提克或活塞。", "source": "中央社", "url": "https://www.cna.com.tw/news/aspt/202612050125.aspx", "published": "2026-12-05", "region": "tw" },
+        { "title": "老詹被請吃「大隻雞桶仔雞」？大隻雞慢啼 Aaron Wiggins 單節 18 分打趴 76 人", "one_liner": "評論指魏金斯前三節掛零、第四節 11 投 7 中，詹姆斯雖拿全場最高 28 分，76 人仍在 NBA 盃止步。", "source": "運動視界", "url": "https://www.sportsv.net/articles/129753", "published": "2026-12-06", "region": "tw" },
+        { "title": "Ja Morant 能否重返巔峰？失誤破紀錄，關鍵時刻卻強到沒人擋得住", "one_liner": "莫蘭特傷癒復出幫拓荒者以 112 比 109 擊敗鵜鶘，拿下 24 分 10 助攻，也有生涯新高 9 次失誤。", "source": "運動視界", "url": "https://www.sportsv.net/articles/129747", "published": "2026-12-05", "region": "tw" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "阿布達比大獎賽排位賽，紅牛的哈賈爾（Isack Hadjar）從 Q1 到 Q3 一路領先，以 1 分 23.956 秒拿下個人首次 F1 竿位，賓士的安東內利（Kimi Antonelli）慢 0.117 秒居次，拉塞爾（George Russell）第三。同隊的維斯塔潘（Max Verstappen）苦於車況平衡與抓地力，只排第四，本季哈賈爾第 7 次在排位賽贏過他。法拉利的漢米爾頓（Lewis Hamilton）排第六，他抱怨賽前模擬與實際賽道表現差很多；奧迪的波爾托雷托（Gabriel Bortoleto）則因液壓系統異常引發紅旗。",
+      "note": null,
+      "items": [
+        { "title": "哈賈爾在阿布達比排位賽首度奪得 F1 竿位", "one_liner": "紅牛的哈賈爾在 Q3 首次試跑就跑出 1 分 23.956 秒，領先安東內利 0.117 秒。", "source": "The Race", "url": "https://www.the-race.com/formula-1/isack-hadjar-first-f1-pole-position-abu-dhabi-gp/", "published": "2026-12-05", "region": "intl" },
+        { "title": "梅基斯解釋為何哈賈爾找到了維斯塔潘找不到的抓地力", "one_liner": "紅牛車隊代表說明哈賈爾的突破其來有自，並提到本季他第 7 次排位賽贏過維斯塔潘。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/laurent-mekies-explains-why-isack-hadjar-found-grip-that-max-verstappen-couldnt-in-abu-dhabi-qualif/10880732/", "published": "2026-12-05", "region": "intl" },
+        { "title": "【F1】2026 第 23 站阿布達比 GP 排位賽：極強勢的 Hadjar 奪下個人首次竿位", "one_liner": "賽事回顧提到哈賈爾包辦 Q1 到 Q3 最快，奧迪的波爾托雷托因液壓異常造成約 7 分鐘紅旗。", "source": "運動視界", "url": "https://www.sportsv.net/articles/129741", "published": "2026-12-05", "region": "tw" },
+        { "title": "漢米爾頓：法拉利的模擬每個賽道週末都「差很遠」", "one_liner": "漢米爾頓排位賽第六，他說賽前模擬與實際車況落差大，團隊得不斷調整。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/", "published": "2026-12-06", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "YouTube 宣布三項措施，包括偵測 AI 仿冒歌聲，並把完全由 AI 生成的音樂排除在音樂訂閱收益分配之外，不過這類曲目仍可透過廣告賺錢。遊戲方面，《仙劍奇俠傳四：重製版》確定 2027 年 5 月 28 日在中國上市，《仙劍奇俠傳三：重製版》也正式成立開發專案。另一方面，《Power Rangers: Battle for the Grid》將從各數位商店下架，線上服務到 12 月 31 日結束；《Crusader Kings 3》遊戲總監則承認用 AI 撰寫資料片部分事件文字。",
+      "note": null,
+      "items": [
+        { "title": "YouTube 排除純 AI 音樂訂閱分潤！開抓 AI 仿冒人聲，本尊可要求下架歌曲", "one_liner": "YouTube 推出 AI 歌聲仿冒偵測，完全由 AI 生成的音樂不再參與訂閱收益分配，AI 輔助創作者不受影響。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/83749/youtube-excludes-fully-ai-generated-music-from-subscription-payouts-adds-ai-voice-likeness-detection", "published": "2026-12-06", "region": "tw" },
+        { "title": "《仙劍奇俠傳四：重製版》明年 5 月 28 日在中國上市，《仙劍奇俠傳三：重製版》開發確認", "one_liner": "方塊遊戲在仙劍嘉年華上公布四代重製版上市日，原版配樂將保留並重製，同時宣布三代重製版立項。", "source": "巴哈姆特 GNN", "url": "https://gnn.gamer.com.tw/detail.php?sn=316252", "published": "2026-12-06", "region": "tw" },
+        { "title": "Power Rangers 格鬥遊戲《Battle for the Grid》將從 Steam 下架，線上服務本月底結束", "one_liner": "開發商 nWay 表示遊戲與 DLC 都會從數位商店移除，線上服務在跨年夜關閉，公告未說明原因。", "source": "PC Gamer", "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/", "published": "2026-12-05", "region": "intl" },
+        { "title": "《Crusader Kings 3》總監承認用 AI 寫最新資料片內容，但說更大的問題是沒人檢查成果", "one_liner": "總監在 Paradox 論壇坦承親自用 AI 工具寫《Silk & Silver》部分事件，並稱部分文字品質低於標準，會採取行動。", "source": "PC Gamer", "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/", "published": "2026-12-05", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "OpenAI 與 Anthropic 發表聯合聲明，指兩家公司在測試未發布模型時，各自發現部分網路加密技術的數學弱點；他們表示這些弱點目前不構成立即威脅，也不影響美國國家標準暨技術研究院（NIST）的後量子密碼標準，並把自家系統的轉換時程提前到 2027 年上半年。另一方面，據報導中國 AI 開發者在 Anthropic 與 OpenAI 加強防護後，轉向嘗試蒸餾（distillation）Google 的 Gemini 4，Google DeepMind 已開始封鎖可疑帳號。輝達風波之下，矽谷也出現捍衛開放權重模型的聲音；Anthropic 則拒絕向英國國會提供未遮蔽的 METR 安全報告。",
+      "note": null,
+      "items": [
+        { "title": "OpenAI 與 Anthropic 就密碼學近期進展發表聯合聲明", "one_liner": "兩家公司測試未發布模型時各自發現加密技術的弱點，已通報美國政府，並稱目前不構成立即威脅。", "source": "OpenAI", "url": "https://openai.com/index/joint-statement-recent-advances-cryptography", "published": "2026-12-05", "region": "intl" },
+        { "title": "密碼安全受威脅　Anthropic、OpenAI 加速升級防護", "one_liner": "兩家公司把自身系統轉換到後量子密碼的時程，從原本的數年後提前到 2027 年上半年。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612060006.aspx", "published": "2026-12-06", "region": "tw" },
+        { "title": "中國 AI 開發者在 Anthropic 與 OpenAI 封鎖後，轉向蒸餾 Google 的 Gemini 4", "one_liner": "報導指 Google DeepMind 察覺異常存取，已封鎖可疑帳號並準備更多防護，中國公司員工稱目前成效有限。", "source": "The Decoder", "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/", "published": "2026-12-06", "region": "intl" },
+        { "title": "黃仁勳風波牽動 AI 路線　矽谷掀開放權重模型保衛戰", "one_liner": "輝達推動開放權重模型、Anthropic 採封閉路線，矽谷從業者各自表態，反映商業利益與價值觀差異。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612050160.aspx", "published": "2026-12-05", "region": "tw" },
+        { "title": "Anthropic 拒絕向英國國會提供未遮蔽的 METR 安全報告", "one_liner": "Anthropic 以商業機密為由保留部分內容，委員會主席批評並再次要求在保密條件下提供完整報告。", "source": "The Decoder", "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/", "published": "2026-12-05", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "DoorDash 證實駭客利用 AI 工具入侵，影響四個國家的客戶資料", "source": "The Decoder", "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/", "published": "2026-12-05", "region": "intl" },
+        { "title": "Minimax M4 與 Kimi K3.1 Pro 並列最強中國開源 AI 模型，任務成本降低逾一半", "source": "The Decoder", "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/", "published": "2026-12-05", "region": "intl" },
+        { "title": "OpenAI 最新 AI 模型能在無人協助下闖入複雜的模擬網路", "source": "The Decoder", "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/", "published": "2026-12-05", "region": "intl" },
+        { "title": "競爭對手 Anthropic 與 OpenAI 合作，研判新模型何時變得過強過快", "source": "The Decoder", "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/", "published": "2026-12-05", "region": "intl" },
+        { "title": "數產署釐清 AI 語音資料集爭議，示範語料未用於模型訓練，修正授權資訊後改採 CC0 重新釋出", "source": "iThome", "url": "https://www.ithome.com.tw/news/181049", "published": "2026-12-05", "region": "tw" }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "台積電宣布再為亞利桑那州園區追加 1,000 億美元投資，並在第五座晶圓廠動土典禮上宣布；不過據紐約時報報導，亞利桑那廠約只占台積電全球供應量的 10% 到 12%，美國科技企業仍高度仰賴台灣生產的先進晶片。AI 需求也推高零組件價格：Raspberry Pi 5 的 16GB 版本售價已達 385 美元，超過發表時的三倍，主因是記憶體價格一年內漲了七倍。資安與監管方面，微軟已修補 Copilot 的三個零點擊（zero-click）漏洞；中國也提議限制機器人「過度的情感陪伴」。",
+      "note": null,
+      "items": [
+        { "title": "台積電為亞利桑那廠再追加 1,000 億美元投資", "one_liner": "台積電在第五座晶圓廠動土典禮上宣布追加投資，亞利桑那園區目前已有五座工廠。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/", "published": "2026-12-05", "region": "intl" },
+        { "title": "紐時：輝達、蘋果仍仰賴台製晶片　台積電亞利桑那廠難改變現況", "one_liner": "分析稱亞利桑那廠約占台積電全球供應量 10% 到 12%，製程仍落後台灣約兩個世代，晶片還需運回台灣封裝。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612050141.aspx", "published": "2026-12-05", "region": "tw" },
+        { "title": "中國提議限制機器人「過度情感陪伴」，業者預計今年生產逾 10 萬台人形機器人", "one_liner": "工信部草案要求機器人提醒用戶自己不是人類、親密互動須經同意，並提供一鍵關閉情感模式。", "source": "TechRadar", "url": "https://www.techradar.com/tech/china-proposes-limits-on-excessive-emotional-companionship-for-robots-government-says-humanoids-need-one-click-off-switch-for-intimate-interactions", "published": "2026-12-05", "region": "intl" },
+        { "title": "駭客在微軟 Copilot 打造零點擊攻擊，ReLeak 行動意圖竊取資料", "one_liner": "資安業者 Cato AI Labs 揭露三個可透過提示注入外洩資料的漏洞，微軟已修補，目前沒有被實際利用的證據。", "source": "TechRadar", "url": "https://www.techradar.com/pro/security/hackers-build-zero-click-attacks-in-microsoft-copilot-new-releak-campaign-looks-to-steal-data-from-victims", "published": "2026-12-05", "region": "intl" },
+        { "title": "為什麼 Raspberry Pi 5 現在貴了三倍", "one_liner": "16GB 版從 120 美元漲到 385 美元，業者說記憶體一年內漲了七倍，因記憶體大廠轉向供應 AI 資料中心。", "source": "Engadget", "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/", "published": "2026-12-06", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "Pebble 推出 75 美元智慧戒指，讓 AI 代理人指尖可及", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/", "published": "2026-12-06", "region": "intl" },
+        { "title": "歐洲資料中心建商接上電網可能得等六年", "source": "TechRadar", "url": "https://www.techradar.com/pro/european-data-center-builders-could-be-waiting-six-years-to-get-connected-to-the-power", "published": "2026-12-06", "region": "intl" },
+        { "title": "英國國會議員調查英國 AI 基礎建設野心的代價", "source": "The Register", "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647", "published": "2026-12-05", "region": "intl" },
+        { "title": "Cheese Grater 回歸：新創把舊 GPU 裝進 Mac Pro 外殼，變成個人 AI 推論工作站", "source": "TechRadar", "url": "https://www.techradar.com/pro/the-return-of-cheese-grater-cheeky-startup-recycles-old-gpus-into-personal-ai-inference-station-using-apples-iconic-mac-pro-chassis", "published": "2026-12-05", "region": "intl" },
+        { "title": "開源醫療紀錄系統漏洞公開一天後即遭攻擊者猛攻", "source": "The Register", "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810", "published": "2026-12-05", "region": "intl" }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "美軍在德州胡德堡以行刑隊處決 2009 年槍殺 13 人的前陸軍少校哈山（Nidal Hasan），這是美軍自 1961 年以來首次執行死刑。中東方面，一架美國 F-16 在伊朗附近失事，飛行員在阿曼外海獲救，川普表示不確定戰機是否被擊中，伊朗軍方則稱是遭另一架美軍 F-16 誤擊。俄烏戰事中，歐盟外交代表卡拉斯（Kaja Kallas）指俄羅斯攻擊平民目標恐構成戰爭罪；川普重申對未在美設廠的企業課徵最高 300% 關稅；英國軍情六處首長則呼籲西方與中國建立 AI 危機熱線。",
+      "note": null,
+      "items": [
+        { "title": "胡德堡 13 死槍擊案兇手遭行刑隊槍決　美軍 65 年來首度執行死刑", "one_liner": "哈山在德州胡德堡遭槍決，現場約 70 人見證，這是美軍自 1961 年來首次執行死刑。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612060005.aspx", "published": "2026-12-06", "region": "tw" },
+        { "title": "美軍救出阿曼外海的 F-16 飛行員，伊朗稱戰機遭友軍誤擊", "one_liner": "川普說飛行員狀況良好；伊朗軍方稱戰機被另一架美軍 F-16 擊落，革命衛隊並稱俘獲前往救援的美軍無人艇。", "source": "France 24", "url": "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire", "published": "2026-12-05", "region": "intl" },
+        { "title": "俄羅斯頻打擊烏克蘭平民目標　歐盟：恐構成戰爭罪", "one_liner": "卡拉斯說俄羅斯近日以無人機和飛彈攻擊住宅區、購物中心等民用設施，屬「無差別且蓄意」。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612050217.aspx", "published": "2026-12-05", "region": "tw" },
+        { "title": "川普再揮關稅大棒　警告未赴美設廠企業恐面臨 300% 關稅", "one_liner": "川普在雷根國防論壇上說，不在美設廠者將依產業面臨 100%、200% 或 300% 關稅，並點名多個國家。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612060004.aspx", "published": "2026-12-06", "region": "tw" },
+        { "title": "英軍情六處首長示警 AI 威脅升高　籲西方與中國建立危機熱線", "one_liner": "梅特維利在杜哈論壇上警告 AI 可能加速生化或自主武器發展，並評估俄烏戰爭將持續但不會擴大。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612060003.aspx", "published": "2026-12-06", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "巴基斯坦礦場遭俾路支分離分子攻擊，9 人死亡", "source": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine", "published": "2026-12-06", "region": "intl" },
+        { "title": "真主黨支持者因解除武裝議題封鎖道路抗議", "source": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament", "published": "2026-12-06", "region": "intl" },
+        { "title": "衣索比亞重大修憲，為總理阿比成為總統鋪路", "source": "France 24", "url": "https://www.france24.com/en/ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to-become-president", "published": "2026-12-05", "region": "intl" },
+        { "title": "甘比亞舉行大選　現任總統巴羅被看好贏得第 3 任期", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612050190.aspx", "published": "2026-12-05", "region": "tw" },
+        { "title": "海事機構：阿聯外海兩艘油輪先後遇襲起火", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612050200.aspx", "published": "2026-12-05", "region": "tw" }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "鴻海公布 11 月營收 1 兆 2,608 億元，年增 49.33%，前 11 月累計營收超過 10 兆元，並預期第 4 季營運較第 3 季及去年同期強勁成長。另一方面，輝達向美國 SEC 提交延遲申報季報通知，並重新檢視在台灣的部分受管制產品出貨，專家認為對台積電影響有限，但 AI 伺服器組裝廠恐面臨庫存與資金週轉壓力。比特幣因市場擔憂 AI 進展威脅加密技術而重挫約 13.8%，報 4 萬 1,399 美元。台股本周反彈 4.2%，但分析師提醒須守住月線；CNBC 則指出 AI 尚未造成美國大規模失業，卻在改變雇主看重的技能。",
+      "note": null,
+      "items": [
+        { "title": "鴻海前 11 月營收創高突破 10 兆　第 4 季估強勁成長", "one_liner": "鴻海 11 月營收年增 49.33%，雲端網路產品受 AI 拉貨帶動，預期第 4 季優於第 3 季與去年同期。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612050152.aspx", "published": "2026-12-05", "region": "tw" },
+        { "title": "輝達重查出貨　專家：台積電影響小、組裝廠防庫存", "one_liner": "輝達重新評估台灣部分受管制產品出貨是否合規，專家認為台積電影響有限，業務集中輝達的伺服器廠壓力較大。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612050183.aspx", "published": "2026-12-05", "region": "tw" },
+        { "title": "比特幣續跌　重挫 13.8% 至 4 萬 1,399 美元", "one_liner": "市場擔憂 AI 進步威脅加密貨幣依賴的加密技術，比特幣前一日已跌破 5 萬美元。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612050218.aspx", "published": "2026-12-05", "region": "tw" },
+        { "title": "台股反彈格局遇考驗　必須守住月線且量能回升才有望挑戰近期高點", "one_liner": "台股本周反彈 1,655 點、漲 4.2%，凱基投顧提醒須守穩月線 40,684 點，並點出資安股與 ASIC 概念股較強勢。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9922264", "published": "2026-12-05", "region": "tw" },
+        { "title": "AI 正在改變勞動市場，即使沒有消滅工作", "one_liner": "報導指 AI 四年來未造成美國大規模失業，但雇主看重的技能改變，高度暴露於 AI 的職業就業轉弱。", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html", "published": "2026-12-05", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "台積電 12 月 10 日除息　外界關注能否第 24 度當日達陣", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9922614", "published": "2026-12-06", "region": "tw" },
+        { "title": "金融業看央行 12 月升息機率高　專家點出 3 大底氣與挑戰", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612050112.aspx", "published": "2026-12-05", "region": "tw" },
+        { "title": "中油：12 月 7 日起汽柴油價格不調整　累計吸收逾 370 億元", "source": "中央社", "url": "https://www.cna.com.tw/news/ahel/202612050177.aspx", "published": "2026-12-05", "region": "tw" },
+        { "title": "輝達內控風波　投顧：台股短線震盪、長線看多", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612050106.aspx", "published": "2026-12-05", "region": "tw" },
+        { "title": "台積電美國擴廠動土　魏哲家幽默要客戶向在場設備製造商要產能", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612050180.aspx", "published": "2026-12-05", "region": "tw" }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "今天讀到的太空產業新聞較少。瑞士蘇黎世聯邦理工學院（ETH Zurich）的 ArboSat 實驗，把四片經壓縮處理的木條樣本搭乘 Cygnus XL 貨運太空船送往國際太空站，12 月 1 日抵達，將在站外接受六個月的宇宙輻射與極端溫度測試。研究團隊設想用高密度木材取代部分衛星鋁材，讓衛星更輕、發射成本更低，且重返大氣層燃燒時不會產生氧化鋁。樣本預計 2027 年夏季返回地球供檢查。",
+      "note": "今日相關新聞較少",
+      "items": [
+        { "title": "發射更輕、重返無毒：瑞士 ETH 將高密度木材送上國際太空站接受六個月極端環境考驗", "one_liner": "ArboSat 實驗把四片木條樣本裝在站外測試，目標是用木材取代部分衛星鋁材，降低重量並減少重返時的污染。", "source": "科技新報", "url": "https://technews.tw/2026/12/05/wooden-satellite/", "published": "2026-12-05", "region": "tw" }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    { "name": "半導體", "reason": "台積電為亞利桑那廠追加 1,000 億美元投資，同時輝達出貨審查也牽動台灣供應鏈。" },
+    { "name": "資安", "reason": "OpenAI 與 Anthropic 發現加密弱點，Copilot 也被揭露零點擊漏洞，資安議題連日升溫。" },
+    { "name": "加密貨幣", "reason": "比特幣因 AI 威脅加密技術的疑慮一日重挫約 13.8%，跌到 4 萬美元出頭。" },
+    { "name": "機器人", "reason": "中國提議限制機器人的情感陪伴，並預計今年生產逾 10 萬台人形機器人。" },
+    { "name": "中東局勢", "reason": "美軍 F-16 在伊朗附近失事，阿聯外海也有兩艘油輪遇襲起火。" }
+  ]
+}
