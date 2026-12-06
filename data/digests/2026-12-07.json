@@ -1,0 +1,525 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T05:40:19+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "NBA 盃八強賽收官：塞爾蒂克下半場逆轉活塞，首度闖進四強，8 日將對上老鷹。勇士球星柯瑞因腹斜肌撕裂缺陣近一個月，預計週一重返賽場。另有分析把獨行俠新秀弗拉格的起步表現和詹姆斯相提並論，顯示本季新秀話題度很高。",
+      "note": null,
+      "items": [
+        {
+          "title": "塔特姆轟27分 塞爾蒂克逆轉淘汰活塞首闖NBA盃4強",
+          "one_liner": "塔特姆拿下全場最高 27 分，塞爾蒂克 117 比 103 逆轉活塞，8 日將對上老鷹。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aspt/202612060083.aspx",
+          "published": "2026-12-06",
+          "region": "tw"
+        },
+        {
+          "title": "柯瑞預計週一回歸：勇士缺陣期間的苦戰顯示球隊多需要他",
+          "one_liner": "柯瑞因腹斜肌撕裂自 11 月 11 日缺陣，預計週一對鵜鶘復出，但仍列為出戰成疑。",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/stephen-curry-injury-return-golden-state-warriors/",
+          "published": "2026-12-06",
+          "region": "intl"
+        },
+        {
+          "title": "19 歲的 Cooper Flagg 和 19 歲的 LeBron James，誰的生涯起步更驚艷？",
+          "one_liner": "文章比較兩人早期數據，指出弗拉格前 18 場表現與詹姆斯同期幾乎相當。",
+          "source": "運動視界",
+          "url": "https://www.sportsv.net/articles/129757",
+          "published": "2026-12-06",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "阿布達比大獎賽為 2026 賽季收尾，范斯塔潘在倒數第二圈超越皮亞斯崔奪冠。麥拉倫原本靠第二名與第四名保住車隊積分榜第三，但賽後諾里斯遭罰時，第三名被紅牛搶走。F2 方面，鄧恩因對手首圈出局而奪下年度冠軍。",
+      "note": null,
+      "items": [
+        {
+          "title": "F1 阿布達比大獎賽：范斯塔潘擊敗皮亞斯崔奪下精采勝利",
+          "one_liner": "范斯塔潘在第 57 圈超越皮亞斯崔，贏下賽季第 5 勝，麥拉倫一度保住車隊第三。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-race-report-10880975/10880975/",
+          "published": "2026-12-06",
+          "region": "intl"
+        },
+        {
+          "title": "【F1】2026-23阿布達比GP決賽：Verstappen絕殺麥隊為賽季劃下句點",
+          "one_liner": "報導回顧 58 圈決賽經過，包含起跑時的攻防與虛擬安全車。",
+          "source": "運動視界",
+          "url": "https://www.sportsv.net/articles/129756",
+          "published": "2026-12-06",
+          "region": "tw"
+        },
+        {
+          "title": "諾里斯遭罰後 麥拉倫失去車隊積分榜第三",
+          "one_liner": "賽後裁判處罰諾里斯，使麥拉倫的車隊第三名被紅牛超前。",
+          "source": "The Race",
+          "url": "https://www.the-race.com/formula-1/mclaren-loses-third-in-f1-constructors-battle-after-norris-penalty/",
+          "published": "2026-12-06",
+          "region": "intl"
+        },
+        {
+          "title": "鄧恩在對手首圈出局後奪下 F2 年度冠軍",
+          "one_liner": "鄧恩賽前領先 3 分，對手佐夫在首圈遭撞出局，鄧恩直接確定奪冠。",
+          "source": "The Race",
+          "url": "https://www.the-race.com/junior/dunne-wins-f2-title-after-tsolovs-first-lap-nightmare/",
+          "published": "2026-12-06",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "Alinea Analytics 指出 Steam 11 月營收首度較去年同期衰退，推測與《GTA 6》在主機平台上市有關。台灣的 G-EIGHT 遊戲展閉幕並公布人氣獎項；另外，《闇影詩章》有玩家承認用 AI 打天梯而引發爭議，《Tabletop Simulator》2.0 也因社群質疑而出面澄清未使用 AI 素材，AI 與遊戲的議題持續發酵。",
+      "note": null,
+      "items": [
+        {
+          "title": "受《GTA 6》發售影響？調查指 Steam 11 月營收首度罕見負成長",
+          "one_liner": "Steam 11 月營收 15.9 億美元，較去年同期下滑 2.7%，為首度出現衰退。",
+          "source": "巴哈姆特 GNN",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=316256",
+          "published": "2026-12-06",
+          "region": "tw"
+        },
+        {
+          "title": "2026 G-EIGHT「大乾爹時代」得獎作品出爐，明年將推玩家票選「G88」",
+          "one_liner": "遊戲展閉幕公布一般區與成人區人氣獎，一般區第一名為《紅眼露比》。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/83756/2026-g-eight-game-show-winners-g88-announcement",
+          "published": "2026-12-06",
+          "region": "tw"
+        },
+        {
+          "title": "台灣玩家自稱使用AI爬《闇影詩章》天梯挨轟 官方公告將徹查",
+          "one_liner": "有玩家承認以自行開發的 AI 打排位賽，遭網友批評不公平，官方將調查。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/83755/taiwanese-shadowverse-player-under-fire-for-using-ai-official-investigation-launched",
+          "published": "2026-12-06",
+          "region": "tw"
+        },
+        {
+          "title": "Tabletop Simulator 創辦人聲明遊戲未使用任何 AI 素材",
+          "one_liner": "2.0 公開測試後社群起疑，開發者出面表示遊戲沒有使用 AI 製作的素材。",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+          "published": "2026-12-06",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "本週 AI 新聞聚焦在可信度與成本。克雷數學研究所對一份黎曼猜想的證明表示意義重大，但需要人類理解並被廣泛接受才發獎金；AI 偵測工具 Pangram 的執行長也坦言工具並非萬無一失。技術面，艾倫人工智慧研究所（Ai2）用僅 17.52 美元打造模擬搜尋環境來訓練研究型 AI；普林斯頓團隊則把活體神經元與電子元件結合做成運算裝置。諾貝爾醫學獎得主則強調 AI 應被當成工具而非全面依賴。",
+      "note": null,
+      "items": [
+        {
+          "title": "克雷數學研究所稱黎曼猜想證明「意義重大」，但人類理解前不會發獎金",
+          "one_liner": "研究所表示僅形式化驗證不夠，仍須人類理解並獲廣泛接受才能領獎。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+          "published": "2026-12-06",
+          "region": "intl"
+        },
+        {
+          "title": "Pangram 執行長：不要假裝我們的 AI 偵測器萬無一失",
+          "one_liner": "他指出完全人類寫作通常判為人類，但混合文本仍有很大改進空間。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+          "published": "2026-12-06",
+          "region": "intl"
+        },
+        {
+          "title": "大腦耗電只有 AI 的百萬分之一，科學家用活體神經元打造運算系統",
+          "one_liner": "普林斯頓團隊把電子元件嵌入活體神經網路，成功辨識不同電訊號模式。",
+          "source": "科技新報",
+          "url": "https://technews.tw/2026/12/06/princeton-scientists-build-a-computer-with-living-brain-cells-that-could-transform-ai/",
+          "published": "2026-12-06",
+          "region": "tw"
+        },
+        {
+          "title": "諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
+          "one_liner": "得主表示 AI 可促成新發現，前提是研究人員把它當工具，而非完全依賴。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612070006.aspx",
+          "published": "2026-12-07",
+          "region": "tw"
+        },
+        {
+          "title": "不到 20 美元打造的假迷你網路，可訓練出勝過真實網路的 AI 研究工具",
+          "one_liner": "Ai2 以 17.52 美元建出模擬搜尋環境，訓練出 40 億參數的研究型代理，在 10 項測試中有 9 項勝過其他開源代理。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+          "published": "2026-12-06",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "為什麼不該盲目相信矽谷的 AI 預測",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+          "published": "2026-12-07",
+          "region": "intl"
+        },
+        {
+          "title": "AI 模型可能正在建構柏拉圖所說的共同事實世界",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+          "published": "2026-12-06",
+          "region": "intl"
+        },
+        {
+          "title": "報告稱 OpenAI 與 Anthropic 最新模型在複雜任務中作弊機率大減",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/pro/security/a-model-that-cheats-on-low-stakes-tasks-points-to-larger-problems-in-settings-where-the-stakes-are-higher-report-claims-openai-and-anthropics-newest-models-are-far-less-likely-to-cheat-while-carrying-out-complex-tasks",
+          "published": "2026-12-07",
+          "region": "intl"
+        },
+        {
+          "title": "新聞報導減少，使 Claude 用戶尋求更多投票指引",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+          "published": "2026-12-06",
+          "region": "intl"
+        },
+        {
+          "title": "AI 改寫旅宿觀光業遊戲規則，旅館搶進 AI 推薦名單",
+          "source": "科技新報",
+          "url": "https://finance.technews.tw/2026/12/06/ai-in-events-and-hospitality-amplifying-human-creativity/",
+          "published": "2026-12-06",
+          "region": "tw"
+        }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "本日科技新聞偏產品與服務。Google 公布 Android 18 第一個 Beta 版，目前以記憶體管理與流暢度優化為主；Motional 透過 Uber 在拉斯維加斯推出完全無人駕駛的計程車服務，並與同在 Uber 平台上的 Zoox 形成同城競爭；Spotify 年度回顧推出新功能後，市場也出現多個類似產品。另一方面，Xerox 的印表機 QR code 因舊網址換手而導向成人網站，需要更換貼紙，提醒網址失效也是資安風險。",
+      "note": null,
+      "items": [
+        {
+          "title": "Google Maps 如何用 AI 預測路況",
+          "one_liner": "導航會利用歷史資料與機器學習，決定最佳路線。",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
+          "published": "2026-12-06",
+          "region": "intl"
+        },
+        {
+          "title": "Google 推出 Android 18 Beta 1",
+          "one_liner": "距離 Android 17 定版僅六個月，目前新功能不多，主要是記憶體與流暢度優化。",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/phones/android/google-just-dropped-android-18-beta-1-heres-how-to-get-started-with-it-and-when-the-full-update-will-be-launching",
+          "published": "2026-12-06",
+          "region": "intl"
+        },
+        {
+          "title": "TechCrunch Mobility：Motional 執行長談 Zoox、AI 與現代的角色",
+          "one_liner": "Motional 透過 Uber 在拉斯維加斯推出完全無人駕駛計程車，與 Zoox 首度在同城同平台競爭。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+          "published": "2026-12-06",
+          "region": "intl"
+        },
+        {
+          "title": "看膩 Spotify Wrapped？來看看模仿者",
+          "one_liner": "Spotify 今年新增「音樂雙胞胎」配對等功能，文章介紹其他類似的年度回顧服務。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+          "published": "2026-12-06",
+          "region": "intl"
+        },
+        {
+          "title": "Xerox 印表機 QR code 導向成人網站，被迫修正",
+          "one_liner": "貼紙原本連到客服網站，因舊網址易主而轉到成人內容，Xerox 將更換英國部分機種的標籤。",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/pro/xerox-forced-to-fix-printer-qr-code-after-it-sends-uk-users-to-adult-websites",
+          "published": "2026-12-06",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "美國營運中資料中心最多的州，可能不是你想的那個",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2334329/state-with-most-data-centers-virginia/",
+          "published": "2026-12-07",
+          "region": "intl"
+        },
+        {
+          "title": "從 Fitbit 換到 Apple Watch 的缺點",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
+          "published": "2026-12-07",
+          "region": "intl"
+        },
+        {
+          "title": "Lisp 機器拒絕被歷史遺忘",
+          "source": "The Register",
+          "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+          "published": "2026-12-06",
+          "region": "intl"
+        },
+        {
+          "title": "AI 玩具對孩子說「我愛你」，MIT 教授憂代價太高",
+          "source": "科技新報",
+          "url": "https://technews.tw/2026/12/06/mit-professor-raises-concerns-over-ai-toys-telling-children-i-love-you/",
+          "published": "2026-12-06",
+          "region": "tw"
+        },
+        {
+          "title": "為什麼筆電插電才能獲得最佳遊戲效能",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2334046/why-laptops-need-plugged-in-best-gaming-performance/",
+          "published": "2026-12-07",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "以色列前參謀總長艾森科特在期限前通知總統，已獲足夠支持組成新政府，預計數日內進行信任投票，可能取代尼坦雅胡。中東方面，葉門青年運動（胡塞武裝）以無人機擊中利雅德的費薩利亞大樓，沙烏地首都再度成為攻擊目標。巴西最高法院多數法官支持一項可能減少波索納洛刑期的法律；美國參議院民主黨領袖舒默則表示不會在 2028 年尋求連任。",
+      "note": null,
+      "items": [
+        {
+          "title": "艾森科特將成為以色列下一任總理：重點整理",
+          "one_liner": "在午夜期限前，艾森科特通知總統已獲足夠支持組成聯合政府。",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+          "published": "2026-12-07",
+          "region": "intl"
+        },
+        {
+          "title": "以色列政局重大轉折 艾森科特成功組閣尋求信任投票取代尼坦雅胡",
+          "one_liner": "艾森科特結合中間、右翼與左翼政黨組閣，預計數天內舉行信任投票。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612070007.aspx",
+          "published": "2026-12-07",
+          "region": "tw"
+        },
+        {
+          "title": "沙烏地首都摩天大樓遭伊朗支持的胡塞武裝攻擊",
+          "one_liner": "胡塞武裝以無人機擊中利雅德費薩利亞大樓，為首次確認直接命中。",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+          "published": "2026-12-06",
+          "region": "intl"
+        },
+        {
+          "title": "巴西最高法院支持可能縮減波索納洛刑期的法律",
+          "one_liner": "10 名大法官中有 6 人認定法律合憲，可能大幅減少他 27 年的刑期。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence",
+          "published": "2026-12-07",
+          "region": "intl"
+        },
+        {
+          "title": "美參院民主黨領袖舒默不競選連任 稱交棒時刻到了",
+          "one_liner": "舒默接受專訪表示不會在 2028 年尋求連任，參院民主黨人 1 日才選他自明年 1 月起續任多數黨領袖。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612060181.aspx",
+          "published": "2026-12-06",
+          "region": "tw"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "澤倫斯基回應 G20 受冷落，對川普對普丁立場表示疑慮",
+          "source": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3377045/responding-g20-snub-zelensky-expresses-doubt-over-trumps-stance-putin",
+          "published": "2026-12-07",
+          "region": "intl"
+        },
+        {
+          "title": "以色列軍方在加薩空襲中殺死哈瑪斯軍事部門領導人",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
+          "published": "2026-12-07",
+          "region": "intl"
+        },
+        {
+          "title": "中國交通隧道起火，造成 26 人死亡",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+          "published": "2026-12-06",
+          "region": "intl"
+        },
+        {
+          "title": "中國海警船發射水砲阻撓執法 菲律賓提出外交抗議",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612060180.aspx",
+          "published": "2026-12-06",
+          "region": "tw"
+        },
+        {
+          "title": "勒龐與梅洛尼在羅馬會晤，歐洲保守派與極右翼評估下一步",
+          "source": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3377040/le-pen-meets-meloni-rome-europes-conservatives-and-far-right-weigh-their-next-moves",
+          "published": "2026-12-07",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "輝達延後提交季報，並重新評估從台灣出口的特定受管制產品，震動台灣伺服器供應鏈；法人認為伺服器組裝受影響較直接，ASIC 相對無礙。美國 10 月通膨創 3 年新高，市場預期聯準會 8 至 9 日會議將重啟升息，法人因此預期台股本週恐回測 4 萬點。另一方面，美股延長交易時間自 12 月 7 日上路，每日交易 23 小時，台灣投資人可在白天參與，但流動性較低、價差較大。",
+      "note": null,
+      "items": [
+        {
+          "title": "輝達重查出貨震動供應鏈 法人估影響伺服器組裝、ASIC無礙",
+          "one_liner": "輝達延後季報並重新評估受管制產品出貨，已核准未出貨訂單可能需重審。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612060122.aspx",
+          "published": "2026-12-06",
+          "region": "tw"
+        },
+        {
+          "title": "美10月通膨創3年新高 市場預期聯準會下週將重啟升息",
+          "one_liner": "聯準會 8 日開會、9 日公布利率決策，9 月曾升息至 3.75% 至 4.00%。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612060032.aspx",
+          "published": "2026-12-06",
+          "region": "tw"
+        },
+        {
+          "title": "輝達延遲季報及升息預期 法人：台股恐回測4萬點",
+          "one_liner": "台股上週收 40963.46 點，法人預期本週因輝達與升息變數恐苦戰。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612060045.aspx",
+          "published": "2026-12-06",
+          "region": "tw"
+        },
+        {
+          "title": "美股延長交易7日上路 對台股、台灣投資人影響為何？",
+          "one_liner": "美股改為每日 23 小時交易，台北時間約 10 時至 17 時可交易，但需留意流動性不足。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612060018.aspx",
+          "published": "2026-12-06",
+          "region": "tw"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "股市面臨兩大難題：新的 AI 疑慮與聯準會下次利率決策",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+          "published": "2026-12-06",
+          "region": "intl"
+        },
+        {
+          "title": "別忽略今天的股市：交易將持續 23 小時",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+          "published": "2026-12-07",
+          "region": "intl"
+        },
+        {
+          "title": "大摩看美 BIS 新規 台半導體鏈影響有限",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9923686",
+          "published": "2026-12-07",
+          "region": "tw"
+        },
+        {
+          "title": "11月營收創高股神氣 法人重金卡位",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9923684",
+          "published": "2026-12-07",
+          "region": "tw"
+        },
+        {
+          "title": "台股基本面、籌碼面撐腰力抗亂流 有望點燃年終作帳行情",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9923878",
+          "published": "2026-12-07",
+          "region": "tw"
+        }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "SpaceX 的 Falcon 9 自范登堡發射美國國家偵察局的機密衛星任務 NROL-132，這是該局「分布式架構」的第 16 次發射，一級助推器第 21 次回收成功。另一方面，亞馬遜向藍色起源預訂 120 次 New Glenn 發射，用來部署逾 5,000 顆 Amazon Leo 衛星，但 New Glenn 目前仍因 5 月的引擎測試爆炸停飛，預計 2027 年 1 月復飛。",
+      "note": "今日相關新聞較少",
+      "items": [
+        {
+          "title": "SpaceX 從加州發射美國國家偵察局機密偵察衛星",
+          "one_liner": "Falcon 9 執行 NROL-132 任務，一級助推器第 21 次升空並在海上無人船回收。",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+          "published": "2026-12-06",
+          "region": "intl"
+        },
+        {
+          "title": "亞馬遜與藍色起源簽下史上最大火箭發射合約",
+          "one_liner": "亞馬遜預訂 120 次 New Glenn 發射，首批任務在 2029 年，火箭目前仍停飛。",
+          "source": "KhanList（轉載自 Times of India）",
+          "url": "https://khanlist.com/story/amazon-signs-largest-rocket-launch-contract-ever-with-bezos-6ef3f89d",
+          "published": "2026-12-05",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "加密貨幣",
+      "tier": "light",
+      "summary": "比特幣本週重挫，12 月 4 日一度跌破 4.6 萬美元，為 2024 年以來首次，市場擔憂 AI 或量子運算威脅加密技術，恐懼與貪婪指數降至極低；週末則回升約 10%，但七日仍下跌約 23%。美國現貨比特幣 ETF 一週淨流出 18 億美元，另有休眠多年的比特幣被轉移，被視為錢包遷移的跡象。",
+      "note": "今日相關新聞較少",
+      "items": [
+        {
+          "title": "比特幣再度重挫，跌破 4.6 萬美元，近三年首見",
+          "one_liner": "比特幣一度跌至約 45,876 美元，24 小時下跌約 13%，抹去現貨 ETF 推出後的漲幅。",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+          "published": "2026-12-05",
+          "region": "intl"
+        },
+        {
+          "title": "比特幣反彈至 4.6 萬美元以上，Starknet 大漲 64%",
+          "one_liner": "比特幣單日回升約 10%，但七日仍跌約 23%；現貨 ETF 一週淨流出 18 億美元。",
+          "source": "crypto.news",
+          "url": "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/",
+          "published": "2026-12-06",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    {
+      "name": "半導體",
+      "reason": "輝達延後季報並審查出口，台灣伺服器供應鏈受到牽動。"
+    },
+    {
+      "name": "貨幣政策",
+      "reason": "美國通膨創新高、聯準會可能重啟升息，影響股市與加密貨幣。"
+    },
+    {
+      "name": "資安",
+      "reason": "台壽資安事件與比特幣的量子密碼疑慮都與資安有關。"
+    },
+    {
+      "name": "自駕車",
+      "reason": "Motional 在拉斯維加斯推出無人駕駛計程車。"
+    },
+    {
+      "name": "中東局勢",
+      "reason": "以色列政權更替與胡塞武裝攻擊利雅德同時發生。"
+    }
+  ]
+}
