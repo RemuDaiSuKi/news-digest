@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T05:37:31+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "喬丹宣布捐出2000萬美元給NBA球員傳承基金，成立「喬丹助攻」計畫，協助面臨醫療與財務困境的退役球員。場上方面，交易截止日還有兩個月，華盛頓巫師的戴維斯（Anthony Davis）近期表現亮眼，被傳出有猛龍、拓荒者等隊感興趣；紐約尼克則連輸五場，被評為本週輸家之一。芝加哥公牛的老將希爾德（Buddy Hield）則以高三分命中率和更衣室領導力，協助年輕球員建立球隊文化。",
+      "note": null,
+      "items": [
+        {
+          "title": "喬丹捐2000萬美元助NBA退役球員",
+          "one_liner": "喬丹主動捐款給NBA球員傳承基金，成立「喬丹助攻」計畫，擴大對退役球員的健康篩檢、心理健康與經濟援助。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aspt/202612080002.aspx",
+          "published": "2026-12-08",
+          "region": "tw"
+        },
+        {
+          "title": "傳猛龍、拓荒者有意戴維斯，勒夫可能重返詹姆斯身邊",
+          "one_liner": "賽季過四分之一，交易市場開始升溫；戴維斯場均25.6分、10.6籃板，被點名受到多隊關注。",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/nba-rumors-raptors-blazers-showing-interest-in-anthony-davis-possible-kevin-love-reunion-with-lebron-james/",
+          "published": "2026-12-07",
+          "region": "intl"
+        },
+        {
+          "title": "本週NBA贏家與輸家：灰熊大放異彩、尼克連敗",
+          "one_liner": "專欄指出尼克在主場輸給剛換教練的巫師後吞下五連敗，本季狀況被認為不只是奪冠後遺症。",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-knicks-nuggets-grizzlies-rockets-dec-7/",
+          "published": "2026-12-07",
+          "region": "intl"
+        },
+        {
+          "title": "希爾德老當益壯，帶領公牛重建球隊文化",
+          "one_liner": "33歲的希爾德本季出賽19場，場均10.8分、三分命中率46.2%，並在更衣室帶動年輕球員。",
+          "source": "運動視界",
+          "url": "https://www.sportsv.net/articles/129782",
+          "published": "2026-12-08",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "2026賽季在阿布達比大獎賽落幕，紅牛與麥拉倫爭勝，皮亞斯崔（Oscar Piastri）以一停策略取得第二，並認為麥拉倫若更早進站有機會贏。賓士的安東內利（Kimi Antonelli）原本領先，卻在最後一段軟胎賽程掉速。賽後車隊人事也有變動：Aston Martin確認克拉克（Mike Krack）離隊，法拉利的勒克萊爾（Charles Leclerc）則計畫冬季帶家人搬到馬拉內羅備戰2027年賽車。",
+      "note": null,
+      "items": [
+        {
+          "title": "麥拉倫晚進站原因為何？是否讓皮亞斯崔丟掉勝利",
+          "one_liner": "皮亞斯崔以連三個頒獎台作結，賽後認為麥拉倫若更早呼叫進站會更好，但一停策略本身是對的。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/what-was-behind-mclarens-late-pitstop-and-did-it-really-cost-oscar-piastri-the-win/10881327/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "從F1 2026阿布達比大獎賽學到的事",
+          "one_liner": "賽季由賓士稱霸開局，最後以紅牛對麥拉倫爭勝收尾；安東內利最後一段軟胎掉速，被維斯塔潘與皮亞斯崔超越。",
+          "source": "The Race",
+          "url": "https://www.the-race.com/formula-1/everything-we-learned-from-f1s-2026-abu-dhabi-grand-prix/",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "勒克萊爾冬季帶家人搬到馬拉內羅，備戰2027年",
+          "one_liner": "勒克萊爾本季排名第六，比隊友漢米爾頓少21分，表示將利用耶誕假期在法拉利工廠為明年賽車努力。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/charles-leclerc-plans-maranello-winter-move-with-family-to-help-ferrari-prepare-for-2027/10881352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "克拉克離開Aston Martin，領導層預料重整",
+          "one_liner": "Aston Martin確認前車隊代表克拉克離隊，他在紐維（Adrian Newey）出任車隊代表期間仍負責多數媒體事務。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/mike-krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881237/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "published": "2026-12-07",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "暴雪宣布2027年不舉辦BlizzCon，下一屆訂在2028年11月18至19日於安那翰舉行，2027年初改辦線上暴雪展示會。EA與Motive的《鋼鐵人》Steam頁面一度出現生成式AI使用聲明，數小時後又被移除，引發外界對開發方式的疑問。另外，任天堂公布12月13至19日的假期折扣，Switch 2 運動度假套組將降價30美元；Epic商店也限免獨立遊戲《Julai》。",
+      "note": null,
+      "items": [
+        {
+          "title": "BlizzCon 2027停辦，暴雪公布下次舉辦日期",
+          "one_liner": "下一屆BlizzCon訂於2028年11月18至19日，2027年初會先辦線上展示會。",
+          "source": "Kotaku",
+          "url": "https://kotaku.com/blizzard-sets-date-for-its-next-blizzcon-2001005577",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "《鋼鐵人》Steam頁面刪除生成式AI聲明",
+          "one_liner": "頁面原本寫著可能使用生成式AI，截圖流傳後該段文字被移除，是否使用仍不明。",
+          "source": "Kotaku",
+          "url": "https://kotaku.com/iron-mans-steam-page-has-nuked-its-gen-ai-disclosure-2001005584",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "EGS限免：科幻沙盒射擊《Julai》",
+          "one_liner": "獨立遊戲《Julai》在Epic商店限時免費，12月15日前領取即可永久保存在遊戲庫。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/83783/scifi-sandbox-shooter-julai-available-to-keep-for-free-on-egs",
+          "published": "2026-12-08",
+          "region": "tw"
+        },
+        {
+          "title": "任天堂公布假期折扣：Switch 2套組降價",
+          "one_liner": "12月13至19日，Switch 2加運動度假套組將由530美元降到500美元，並附90天線上會員。",
+          "source": "Kotaku",
+          "url": "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
+          "published": "2026-12-08",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "輝達（Nvidia）與北京監管機關關於收購Mellanox的非公開協議被重新檢視，TechCrunch報導該協議可能與出口管制問題有關。OpenAI首席科學家（Jakub Pachocki）呼籲AI業者建立「停止點」並加強合作，以免陷入軍備競賽。Anthropic執行長阿莫迪（Dario Amodei）則指稱有投資人曾以「黑幫式威脅」施壓，要求公司反對加州SB 1047法案。OpenAI也在校園槍擊案訴訟中，主張自己沒有通報執法機關的法律義務。技術面上，富士通（Fujitsu）推出新的LLM架構，宣稱處理長上下文任務可提速10倍。",
+      "note": null,
+      "items": [
+        {
+          "title": "輝達與北京監管機關的祕密協議，協助中國AI實驗室追上",
+          "one_liner": "為通過Mellanox收購案，輝達與中國監管機關達成非公開協議，如今因可能違反出口管制而受檢視。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "OpenAI首席科學家：「必須建立停止點」",
+          "one_liner": "Pachocki最擔心AI軍備競賽，認為不受控制的發展可能產生人類難以掌控的系統，呼籲業者合作。",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "published": "2026-12-07",
+          "region": "intl"
+        },
+        {
+          "title": "阿莫迪：有投資人以「黑幫式威脅」對抗州級安全法規",
+          "one_liner": "他說2024年有投資人施壓Anthropic全面反對SB 1047法案，該法案後來被紐森（Gavin Newsom）否決。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "OpenAI要求駁回校園槍擊案訴訟，法官拒絕封存ChatGPT對話",
+          "one_liner": "OpenAI主張對槍手的ChatGPT互動與犯行沒有通報義務；法官裁定對話紀錄經有限塗黑後可公開。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "published": "2026-12-07",
+          "region": "intl"
+        },
+        {
+          "title": "富士通新LLM架構宣稱長上下文任務提速10倍",
+          "one_liner": "新架構PHOTON以階層方式組織KV快取，減少每次生成要讀取的資料量與搬移成本。",
+          "source": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
+          "published": "2026-12-08",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Suno想重新定義何謂AI生成音樂，推出新標示",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "Cohere的Transcribe 2在開放權重語音辨識基準測試中居冠",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "更多美國企業把裁員歸因於AI，但經濟情勢仍是主因",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "哈里發塔建商押注AI代理，警告實驗室若管不好模型將面臨訴訟",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+          "published": "2026-12-07",
+          "region": "intl"
+        },
+        {
+          "title": "G42執行長警告：全球AI規範會來得太晚，擋不住重大資安或生物事件",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+          "published": "2026-12-07",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "DoorDash上週的資料外洩規模比最初更大，據報導影響超過2.73億人，外洩內容包含姓名、電郵、電話與送餐地址。資安方面，TeamViewer出現滿分10分的嚴重漏洞鏈，可讓攻擊者遠端執行程式碼，官方呼籲立即更新。商業上，Alphabet旗下Wing與DoorDash宣布2027年把無人機外送擴大到10個美國都會區的50個社區。硬體傳聞方面，Intel下一代旗艦桌機處理器據傳最高有52個核心、288MB快取，但官方尚未證實。",
+      "note": null,
+      "items": [
+        {
+          "title": "DoorDash資料外洩影響人數超過2.73億",
+          "one_liner": "Have I Been Pwned與TechCrunch指出外洩資料含姓名、電郵、電話與送餐地址。",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "TeamViewer出現滿分嚴重漏洞鏈，可遠端執行程式碼",
+          "one_liner": "漏洞編號CVE-2026-125690，影響Remote、Tensor與ONE，官方已提供修補並暫不公開細節。",
+          "source": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "Wing與DoorDash擴大無人機外送，2027年將涵蓋10大都會區",
+          "one_liner": "新增休士頓、辛辛那提、底特律等7個都會區，加入既有的達拉斯、亞特蘭大與夏洛特。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "傳Intel旗艦處理器最高52核心，挑戰AMD遊戲王座",
+          "one_liner": "爆料者OneRaichu透露兩個型號，核心數與快取來自傳聞，Intel尚未證實規格。",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd/",
+          "published": "2026-12-08",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Google因回饋表單可執行程式碼漏洞，付出7.5萬美元獎金",
+          "source": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "量子鑽石顯微鏡有望很快用來窺探大腦內部",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "亞馬遜在Kindle應用程式測試「作者筆記」功能",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2338693/amazon-is-beta-testing-author-notes-in-the-kindle-app/",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "微軟把老舊的Windows連線驅動程式列入退役清單",
+          "source": "The Register",
+          "url": "https://www.theregister.com/personal-tech/2026/12/07/microsoft-adds-aging-windows-connectivity-drivers-to-the-retirement-queue/5314961",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "Light Phone III新增第三方應用與工具資源庫",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2338199/the-light-phone-iii-now-has-a-third-party-library-of-apps-and-tools/",
+          "published": "2026-12-08",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "墨西哥總統辛鮑姆（Claudia Sheinbaum）宣布2027年基本工資調漲10.5%，每月達10,588.65披索，同時把每週工時由48小時降到46小時。美國方面，川普政府計畫把TikTok和解金中的3億美元用於首都的爭議性建設案。黎巴嫩真主黨支持者因政府想限制其權力，已連續七天上街抗議並封路；英國反恐警方則調查寄到牛津郡軍營的可疑包裹。公共衛生方面，名為「Perijove」的新冠變種PJ.2.1正在美加擴散。",
+      "note": null,
+      "items": [
+        {
+          "title": "墨西哥2027年基本工資調漲10.5%",
+          "one_liner": "每月基本工資將達10,588.65披索，每週工時同時從48小時縮短為46小時。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027?traffic_source=rss",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "川普政府將TikTok和解金3億美元挪給華府建設案",
+          "one_liner": "《華盛頓郵報》先披露此事，引發政府能否任意運用和解金的質疑。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "新冠變種「Perijove」是什麼？擴散到哪裡",
+          "one_liner": "PJ.2.1正在美加擴散，是美國成長最快的變種，專家認為與先前演化的毒株差異不大。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "黎巴嫩抗議持續，真主黨支持者封路燒輪胎",
+          "one_liner": "抗議進入第七天，起因是政府企圖削弱這個伊朗支持的武裝組織的權力。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "英國警方調查寄至軍營的可疑包裹，疑與愛爾蘭有關",
+          "one_liner": "牛津郡迪德科特的Vauxhall軍營發現三件可疑物品，營區住宅一度疏散。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected?traffic_source=rss",
+          "published": "2026-12-08",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "三名青少年因紐約華裔廚師遇害案被起訴",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/americas/20261207-three-teens-indicted-over-killing-of-chinese-chef-in-new-york",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "美國紀念珍珠港事件85週年",
+          "source": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377196/americans-observe-85th-anniversary-pearl-harbour-attack-thrust-us-wwii",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "利斯納（David Lisnard）民調急升，攪動法國總統大選",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/an-astonishing-performance-david-lisnard-s-surge-in-polls-upends-french-presidential-race",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "范斯：美方告知黃仁勳他並未被調查",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612080006.aspx",
+          "published": "2026-12-08",
+          "region": "tw"
+        },
+        {
+          "title": "美軍士兵涉馬杜洛賭博醜聞案開審",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/trial-begins-for-us-soldier-in-maduro-betting-scandal?traffic_source=rss",
+          "published": "2026-12-08",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "台股昨日受輝達財報延遲與美國加強AI管制衝擊，收在38,886點，單日重挫2,077點，為史上第四大跌點，法人認為外資賣超不大、跌幅有些過頭，並盯著黃仁勳聽證會、FOMC、美國CPI與台積電除息等四大指標。野村則指出2027年AI伺服器展望仍穩健，但提醒零組件缺貨、政策限制等五大風險。AI散熱族群健策、奇鋐、富世達11月營收同創新高。美股方面，特斯拉與SpaceX宣布終止合併談判，雙方無法就估值達成協議。",
+      "note": null,
+      "items": [
+        {
+          "title": "野村示警AI五大風險，點名17檔台廠有布局價值",
+          "one_liner": "野村維持2027年AI展望穩健，上調AI伺服器營收預估，但提醒缺料、政策、選舉、融資成本與技術瓶頸。",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9925912",
+          "published": "2026-12-08",
+          "region": "tw"
+        },
+        {
+          "title": "台股底部反轉看四指標，法人：跌過頭",
+          "one_liner": "加權指數單日重挫2,077點，外資賣超107億元；法人認為出現頭肩底型態，但市場先觀望聽證會、FOMC等事件。",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9925956",
+          "published": "2026-12-08",
+          "region": "tw"
+        },
+        {
+          "title": "AI散熱三強11月營收同創新高",
+          "one_liner": "健策月營收34.7億元、奇鋐241.31億元、富世達17.28億元，皆受惠AI伺服器拉貨。",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9925654",
+          "published": "2026-12-08",
+          "region": "tw"
+        },
+        {
+          "title": "特斯拉與SpaceX終止合併談判",
+          "one_liner": "特斯拉在申報文件中表示，雙方未能就包含估值在內的條件達成協議，特別委員會已解散。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "published": "2026-12-07",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "AI疑慮再起，歐洲股市收盤多下跌",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612080003.aspx",
+          "published": "2026-12-08",
+          "region": "tw"
+        },
+        {
+          "title": "輝達股價下跌，10-Q延遲引發投資人新疑慮",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "為何Meta股價在科技股疲弱中逆勢受青睞",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "CoreWeave等新型雲端股週一下跌的兩個原因",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "美光被視為AI煤礦中的金絲雀，下週財報賭注升高",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+          "published": "2026-12-08",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "NASA在美國地球物理聯合會年會上公布南希．葛蕾斯．羅曼太空望遠鏡（Nancy Grace Roman Space Telescope）的首批科學影像。中國天問二號探測器於12月5日採集近地小行星Kamo'oalewa的樣本，使中國成為第三個取得小行星樣本的國家。商業方面，藍源（Blue Origin）完成首輪外部募資，金額逾100億美元；SpaceX則發射32顆歐洲通訊衛星公司Eutelsat的OneWeb衛星，啟動星座更新計畫。",
+      "note": null,
+      "items": [
+        {
+          "title": "NASA公布羅曼太空望遠鏡首批影像",
+          "one_liner": "NASA在AGU年會上揭曉首批科學影像，計畫科學家形容宇宙「非常美麗」。",
+          "source": "Space.com",
+          "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "天問二號採集小行星Kamo'oalewa樣本",
+          "one_liner": "中國成為第三個採集小行星樣本的國家，探測器將停留到2027年4月再送回樣本。",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "藍源完成逾100億美元首輪外部募資",
+          "one_liner": "這是藍源首次引進外部投資人，估值超過1400億美元，由Coatue與貝佐斯領投。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "SpaceX發射32顆非Starlink的網路衛星",
+          "one_liner": "獵鷹9號從范登堡升空，為Eutelsat的OneWeb更新計畫發射首批衛星。",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg",
+          "published": "2026-12-08",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "加密貨幣",
+      "tier": "light",
+      "summary": "比特幣週末一度跌到40,800美元，較週五約48,500美元下跌近16%，期貨清算金額週六與週日各達56億美元，已實現虧損也創紀錄。在行情疲弱之際，量子風險成為焦點：Espresso Systems以約1美元手續費完成抗量子比特幣交易，貝萊德與富達則支持在比特幣加入後量子簽章的計畫。傳統金融也持續靠近加密市場，ICE宣布將接受Circle的USDC作為期貨保證金。",
+      "note": null,
+      "items": [
+        {
+          "title": "比特幣下跌觸發2021年以來最大規模清算",
+          "one_liner": "週末價格跌至40,800美元，已實現虧損與持虧供應量均創紀錄。",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "抗量子比特幣支付成本降到約1美元",
+          "one_liner": "Espresso Systems用雜湊函數建構簽章，在現行規則下保護交易，不需全網路更改。",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "ICE將接受USDC作為期貨保證金",
+          "one_liner": "新規定12月21日生效，起初適用於加密貨幣期貨，並設2%折扣。",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours",
+          "published": "2026-12-08",
+          "region": "intl"
+        },
+        {
+          "title": "貝萊德、富達支持保護比特幣免於量子攻擊的計畫",
+          "one_liner": "九個比特幣安全聯盟成員承諾投入資源，協助導入後量子簽章。",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack",
+          "published": "2026-12-08",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    {
+      "name": "半導體",
+      "reason": "輝達財報延遲與AI管制讓台股單日重挫2,077點，半導體供應鏈成為市場焦點。"
+    },
+    {
+      "name": "資安",
+      "reason": "DoorDash外洩影響超過2.73億人，TeamViewer也出現滿分嚴重漏洞。"
+    },
+    {
+      "name": "量子運算",
+      "reason": "比特幣社群與貝萊德、富達正討論後量子簽章，量子風險已影響加密貨幣。"
+    },
+    {
+      "name": "無人機",
+      "reason": "Wing與DoorDash宣布2027年把無人機外送擴大到10個美國都會區。"
+    },
+    {
+      "name": "天文學",
+      "reason": "NASA公布羅曼太空望遠鏡首批影像，天問二號也完成小行星採樣。"
+    }
+  ]
+}
