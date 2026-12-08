@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T05:37:39+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "NBA 擴編進度浮現：據 ESPN 報導，拉斯維加斯球隊由沃爾瑪繼承人南西·沃爾頓·勞瑞（Nancy Walton Laurie）夫婦領跑，西雅圖由海盜隊（Kraken）老闆霍洛威（Holloway）領軍的集團居前，下週董事會即將討論。賽場上，勇士的柯瑞（Stephen Curry）傷癒復出首戰就轟下 47 分，帶隊以 120 比 119 險勝；暴龍的巴恩斯（Scottie Barnes）砍下 54 分，追平隊史單場紀錄。交易市場方面，12 月 15 日前後被視為交易季開端，巫師的戴維斯（Anthony Davis）可能成為第一張倒下的骨牌。",
+      "note": null,
+      "items": [
+        { "title": "沃爾瑪繼承人料將贏得拉斯維加斯 NBA 擴編球隊，西雅圖則由 Kraken 老闆領跑", "one_liner": "拉斯維加斯球隊預計需 105 億美元加 20 億美元蓋球館，西雅圖報價逾 70 億美元，下週董事會將討論。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-laurie-seattle-kraken-holloway/", "published": "2026-12-08", "region": "intl" },
+        { "title": "戴維斯可能的下一站：暴龍、勇士等球隊浮上檯面", "one_liner": "33 歲的戴維斯在巫師表現回升，巫師不太可能給他延長合約，ESPN 指出勇士、暴龍和老鷹已表達興趣。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/anthony-davis-landing-spots-trade-wizards-hawks-raptors-warriors-blazers/", "published": "2026-12-09", "region": "intl" },
+        { "title": "傷癒復出就轟 47 分，Curry 再次證明勇士不能沒有他", "one_liner": "Curry 缺席九場後回歸，21 投 14 中、三分 12 投 9 中，勇士客場以 120 比 119 險勝鵜鶘。", "source": "運動視界", "url": "https://www.sportsv.net/articles/129788", "published": "2026-12-08", "region": "tw" },
+        { "title": "NBA 暴龍巴恩斯狂砍 54 分退黃蜂，追平隊史紀錄", "one_liner": "巴恩斯刷新本季單場最高得分，追平暴龍隊史紀錄，暴龍以 117 比 111 擊敗黃蜂。", "source": "中央社", "url": "https://www.cna.com.tw/news/aspt/202612080147.aspx", "published": "2026-12-08", "region": "tw" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "2026 賽季收官後的話題仍熱。麥拉倫（McLaren）正式提出覆核，想推翻阿布達比大獎賽諾里斯（Lando Norris）被加罰 5 秒的判決，因為這個處罰讓車隊失去年度車隊積分第三。賽後輪胎測試中，紅牛的哈賈爾（Isack Hadjar）跑出最快圈速，法拉利則遇到動力單元問題，領隊瓦瑟（Fred Vasseur）也回顧了 2026 年專案的決策。場外，漢米爾頓（Lewis Hamilton）在被馬斯克（Elon Musk）批評後，表示會繼續為兒童飢餓問題發聲。",
+      "note": null,
+      "items": [
+        { "title": "麥拉倫提出覆核，想推翻阿布達比站結果、奪回積分榜第三", "one_liner": "麥拉倫依國際汽聯規則申請覆核對諾里斯加罰 5 秒的裁決；若沒有處罰，車隊將以 1 分之差領先紅牛。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881648/", "published": "2026-12-09", "region": "intl" },
+        { "title": "漢米爾頓被馬斯克批評後表示將「繼續發聲」", "one_liner": "漢米爾頓在限時動態回應，強調自己想談的是全球仍有兒童挨餓，並引用聯合國兒童基金會（UNICEF）數據。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/", "published": "2026-12-09", "region": "intl" },
+        { "title": "阿布達比輪胎測試紅牛最快，法拉利動力單元出狀況", "one_liner": "哈賈爾以 1 分 24.870 秒居首，領先諾里斯和維斯蒂；法拉利兩位正選車手遇到技術問題。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/red-bull-fastest-in-abu-dhabi-f1-tyre-test-ferrari-hit-by-power-unit-problems/10881558/", "published": "2026-12-08", "region": "intl" },
+        { "title": "法拉利領隊瓦瑟回顧 2026 年專案的決策", "one_liner": "瓦瑟在阿布達比談到法拉利動力單元落後對手，並檢討當初專案評估的判斷。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/ferrari-didnt-focus-on-its-2026-f1-engine-enough-fred-vasseur-admits/10881447/", "published": "2026-12-08", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "Valve 在《傳送門 2》（Portal 2）更新中停用線上隨機配對，外界推測與 Source 引擎的資安疑慮有關。索尼（Sony）向業界確認，PlayStation 光碟的下單截止日為 2027 年 12 月 1 日，不打算改變全面數位化的計畫。英國影藝學院遊戲獎（BAFTA Game Awards）2027 長名單公布，《GTA 6》以 12 項提名領先。另一邊，卡普空（Capcom）宣布《鬼武者 Way of the Sword》全球銷量突破 200 萬套。",
+      "note": null,
+      "items": [
+        { "title": "Valve 關閉《傳送門 2》線上隨機配對，Source 引擎傳資安疑慮", "one_liner": "更新說明只寫「安全性修正」與停用線上尋找夥伴，外界連結到近期 Valve 原始碼外流及引擎漏洞傳聞。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/83813/valve-disables-portal-2-online-matchmaking-source-engine-security-exploit-malware-fears", "published": "2026-12-08", "region": "tw" },
+        { "title": "索尼持續推進終結 PlayStation 光碟，給廠商不到一年下單", "one_liner": "索尼通知廠商，新遊戲的光碟需在 2027 年 12 月 1 日前下單，據報建議 11 月 22 日前交出程式與美術資料。", "source": "Kotaku", "url": "https://kotaku.com/sony-marches-forward-with-killing-playstation-discs-giving-companies-less-than-a-year-to-put-new-orders-in-2001006234", "published": "2026-12-09", "region": "intl" },
+        { "title": "《GTA 6》以 12 項提名領跑 2027 年 BAFTA 遊戲獎長名單", "one_liner": "長名單之後還會縮減為入圍名單，頒獎典禮預定明年春季舉行。", "source": "Video Games Chronicle", "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/", "published": "2026-12-09", "region": "intl" },
+        { "title": "《鬼武者 Way of the Sword》全球銷售突破 200 萬套", "one_liner": "卡普空表示該作 9 月 4 日推出，首日即破百萬，系列累計銷量也達 1,100 萬套。", "source": "巴哈姆特 GNN", "url": "https://gnn.gamer.com.tw/detail.php?sn=316398", "published": "2026-12-08", "region": "tw" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "今天的 AI 新聞圍繞「安全」與「落地」。Anthropic 宣布在 Mythos 5.2、Opus 5.5 和 Fable 5.2 上，禁止使用者研究破解廣泛使用的加密標準，連經過驗證的資安研究人員也受限；OpenAI 則說明如何用 Codex 與前沿模型，協調各方在公開漏洞前共同準備修補。同時，OpenAI 與 Anthropic 也首度公開各自的研發進度數據，辯論何時該放慢開發。產品面，Google 推出能把圖片拆成圖層的 Nano Banana 3，瞄準專業修圖市場；Anthropic 則建議企業在做 AI 代理人之前，先確認簡單程式碼是否就夠用。",
+      "note": null,
+      "items": [
+        { "title": "Anthropic 禁止用 Claude 研究廣泛使用的加密漏洞", "one_liner": "新防護適用於所有用戶，涵蓋現行加密演算法、後量子替代方案與通訊協定設計的破解研究，Anthropic 也承認可能誤擋部分合規工作。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/", "published": "2026-12-09", "region": "intl" },
+        { "title": "Google Nano Banana 3 加入圖層功能，挑戰專業修圖", "one_liner": "新模型能分辨圖中物件、拆成多個圖層、產生透明背景，也可匯出 SVG 檔再編輯。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/", "published": "2026-12-09", "region": "intl" },
+        { "title": "OpenAI 說明如何協調回應重大軟體漏洞", "one_liner": "OpenAI 表示會結集資安研究人員、軟體開發者與資安業者，在公開前共享發現並備妥修補，並用 Codex 追蹤漏洞影響範圍。", "source": "OpenAI", "url": "https://openai.com/index/vulnerability-response-with-ai", "published": "2026-12-09", "region": "intl" },
+        { "title": "為緩 AI 發展，OpenAI、Anthropic 揭露各自的計速指標", "one_liner": "兩家公司首度公開模型研發進度的「速度計」數據，但對衡量單位和踩煞車的門檻仍有分歧。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612080323.aspx", "published": "2026-12-08", "region": "tw" },
+        { "title": "Anthropic 建議企業：做 AI 代理人前，先確認簡單程式碼夠不夠用", "one_liner": "指南把落地分成五個階段，並指出原型幾天可成，但存取權限、資安審查與專家驗收最耗時。", "source": "The Decoder", "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/", "published": "2026-12-08", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "Concept 募得 1,800 萬美元，教 AI 代理人如何當好同事", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/", "published": "2026-12-09", "region": "intl" },
+        { "title": "Quiver 推出以 AI 依主題整理文章的新聞閱讀器", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/", "published": "2026-12-09", "region": "intl" },
+        { "title": "Canva 在裁員與成長放緩後推出新 AI 助理 Cora", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/", "published": "2026-12-09", "region": "intl" },
+        { "title": "Pokémon Go 創作者打造反映真實世界的 AI 模型", "source": "MIT Technology Review", "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/", "published": "2026-12-09", "region": "intl" },
+        { "title": "OpenAI 等 4 家業者倡議 AI 情境資訊互通，降低平臺轉換成本", "source": "iThome", "url": "https://www.ithome.com.tw/news/181098", "published": "2026-12-08", "region": "tw" }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "美國司法部公布更新起訴書，指控一名與 Megaspeed 合作的中國籍主管協助把輝達（Nvidia）晶片設備轉運到中國，據報這是首起相關起訴。硬體方面，IDC 預測記憶體價格最快要到 2028 年下半年才會穩定，手機與電腦出貨量連兩年大幅下滑。軟體與政策方面，LibreOffice 下載量隨歐洲「數位主權」意識上升而增加；英國宣布 2027 年 5 月 26 日起禁止 16 歲以下使用主流社群平台。資安上，CrowdStrike 揭露駭客疑似借助 AI 入侵企業的單一登入系統。",
+      "note": null,
+      "items": [
+        { "title": "美國司法部起訴與 Megaspeed 合作的主管，指控轉運輝達晶片到中國", "one_liner": "更新起訴書指控中國籍的邵姓主管（Shuwei Shao）利用旗下公司掩護，下單伺服器給 Megaspeed 與中國客戶，其中一家客戶與中國軍方有關；他目前在逃。", "source": "Engadget", "url": "https://www.engadget.com/2339856/doj-charges-exec-who-worked-with-megaspeed-for-allegedly-redirecting-nvidia-chips-to-china/", "published": "2026-12-09", "region": "intl" },
+        { "title": "英祭重罰護兒少，2027 年起禁 16 歲以下使用臉書和 IG", "one_liner": "禁令 2027 年 5 月 26 日上路，涵蓋 YouTube、X、Instagram、TikTok 等平台，違規業者恐面臨高額罰款。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612080041.aspx", "published": "2026-12-08", "region": "tw" },
+        { "title": "IDC：記憶體漲價至少再一年沒有緩解，手機與電腦出貨將續減", "one_liner": "IDC 預估記憶體價格最快 2028 年下半年穩定，2027 年手機出貨降 12.6%、電腦降 11.2%，約一半的 DRAM 與 NAND 產能已被長約與 AI 訂單預訂。", "source": "TechRadar", "url": "https://www.techradar.com/pro/bad-news-for-hardware-buyers-idc-report-predicts-no-relief-from-ram-price-rises-for-at-least-another-year-with-fewer-pcs-and-smartphones-to-go-around", "published": "2026-12-09", "region": "intl" },
+        { "title": "歐洲對美國科技態度趨謹慎，LibreOffice 下載量與捐款攀升", "one_liner": "LibreOffice 每月下載量從 7、8 月的近 400 萬次，升到 11 月接近 600 萬次，專案成員稱這與數位主權與開源意識有關。", "source": "The Register", "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394", "published": "2026-12-09", "region": "intl" },
+        { "title": "駭客借助 AI 入侵 Apereo CAS 單一登入伺服器，竊取約 9 千組多因素驗證資料", "one_liner": "CrowdStrike 揭露攻擊者 10 月間入侵 3 家企業，利用 CAS 的 SpEL 注入漏洞遠端執行程式碼，疑似以大型語言模型輔助的 AI 代理調整攻擊。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181104", "published": "2026-12-08", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "Vevo 將於 2027 年關閉", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/", "published": "2026-12-09", "region": "intl" },
+        { "title": "Project Gutenberg 在遭駭客利用已故執行長憑證將書籍連結導向成人網站後恢復運作", "source": "TechRadar", "url": "https://www.techradar.com/pro/security/were-baaaack-project-gutenberg-returns-after-the-online-library-was-hit-by-a-hacker-using-the-late-ceos-credentials-to-redirect-book-links-to-adult-websites", "published": "2026-12-09", "region": "intl" },
+        { "title": "Google 修補經由 Python 程式碼讓內部服務暴露給駭客的漏洞", "source": "TechRadar", "url": "https://www.techradar.com/pro/security/google-patches-flaw-that-exposed-internal-services-to-hackers-through-python-code", "published": "2026-12-09", "region": "intl" },
+        { "title": "Rode 推出首款無線耳機", "source": "Engadget", "url": "https://www.engadget.com/2339936/rode-just-launched-its-first-ever-wireless-headphones/", "published": "2026-12-09", "region": "intl" },
+        { "title": "Nothing 推出 199 美元可做筆記的耳機，首度押注 AI 生產力", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/", "published": "2026-12-09", "region": "intl" }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "德國薩克森安哈特邦議會選出另類選擇黨（AfD）的席格蒙德（Ulrich Siegmund）為邦長，成為德國戰後首位極右翼邦長，總理梅爾茨稱這是重大歷史轉折，總統史坦麥爾則致函要求他遵守憲法。中東方面，敘利亞各地慶祝阿薩德（Assad）政權垮台兩週年，黎巴嫩真主黨（Hezbollah）則因政府把查獲爆裂物的案件交付司法而號召全國罷工。美國財政部長貝森特（Scott Bessent）宣布新制裁並警告伊朗，另外，華裔廚師梁傑財在紐約地鐵被殺的案件，也在中國社群媒體引發強烈反應。",
+      "note": null,
+      "items": [
+        { "title": "德國誕生首位極右翼邦長，梅爾茨：德國歷史重大轉折", "one_liner": "AfD 的席格蒙德在第二輪投票獲 44 票當選薩克森安哈特邦長，總統史坦麥爾未道賀，反而致函要求他遵守憲法。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612080331.aspx", "published": "2026-12-08", "region": "tw" },
+        { "title": "敘利亞人上街慶祝阿薩德王朝垮台兩週年", "one_liner": "數千人在大馬士革聚集，政府努力恢復外交關係、解除制裁，但經濟仍受多年內戰重創。", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty", "published": "2026-12-09", "region": "intl" },
+        { "title": "真主黨號召全國罷工，黎巴嫩總統誓言追查爆裂物案", "one_liner": "內閣上週把 10 月查獲的約半噸真主黨爆裂物案件移交司法委員會，引發街頭抗議，總統艾恩（Joseph Aoun）說「沒有回頭路」。", "source": "France 24", "url": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case", "published": "2026-12-09", "region": "intl" },
+        { "title": "貝森特：伊朗若攻擊美軍或盟友，將招致毀滅性回應", "one_liner": "貝森特在宣布新一輪制裁時發出警告，制裁目標是被指協助伊朗石油出口、與烏克蘭前議員有關的航運網絡。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612090005.aspx", "published": "2026-12-09", "region": "tw" },
+        { "title": "華裔廚師在美遇害引發中國輿論憤怒，亞洲明星紛紛悼念", "one_liner": "梁傑財在紐約地鐵月台遭襲後不治，一名 17 歲少年被控謀殺並將以成年人受審，相關話題登上微博熱搜。", "source": "NPR", "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute", "published": "2026-12-08", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "澤倫斯基（Zelensky）呼籲美國向俄羅斯施壓，川普威脅進一步削減資金", "source": "France 24", "url": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts", "published": "2026-12-09", "region": "intl" },
+        { "title": "法國政府因預算條款面臨不信任投票", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss", "published": "2026-12-09", "region": "intl" },
+        { "title": "衛星影像顯示俄羅斯在芬蘭邊境增建軍事基礎設施", "source": "France 24", "url": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border", "published": "2026-12-09", "region": "intl" },
+        { "title": "亞歷山德里亞·奧卡西奧-科爾特斯（Alexandria Ocasio-Cortez）宣布參選美國參議員", "source": "France 24", "url": "https://www.france24.com/en/video/20261208-alexandria-ocasio-cortez-announces-run-for-us-senate", "published": "2026-12-09", "region": "intl" },
+        { "title": "加拿大補選讓卡尼（Carney）獲得助力，也帶來警訊", "source": "South China Morning Post", "url": "https://www.scmp.com/news/world/united-states-canada/article/3377347/canadas-special-elections-give-carney-boost-and-warning", "published": "2026-12-09", "region": "intl" }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "台股 8 日開低走高，小漲 90 點收 38,976 點，但成交值降到 6,299.3 億元，為今年第四低量，市場在等輝達財報、黃仁勳聽證會與聯準會會議。聯準會兩天決策會議已經開始，市場預期升息 1 碼；CNBC 調查的受訪者也預期 12 月升息後，春季前還會再升一次，因為他們認為通膨問題不只來自能源。歐股同日收低，原因是外界仍擔心 AI 獲利與輝達執行長黃仁勳引發的風波。另外，美國 10 月對亞太 13 個經濟體的貿易逆差擴大，部分原因是 AI 基礎設施設備需求大增。",
+      "note": null,
+      "items": [
+        { "title": "台股開低走高終止連二跌，量能急凍，後市要看三風向", "one_liner": "台股收 38,976 點，外資連三賣；投顧預期年底前在 3.8 萬到 4.2 萬點間震盪。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9928381", "published": "2026-12-09", "region": "tw" },
+        { "title": "美國聯準會召開決策會議，市場預期升息 1 碼", "one_liner": "利率目標區間目前為 3.75% 至 4.00%，CME FedWatch 顯示本週升息 1 碼機率高達 95%。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612090003.aspx", "published": "2026-12-09", "region": "tw" },
+        { "title": "CNBC 調查：12 月升息後，通膨疑慮意味春季前還會再升一次", "one_liner": "29 位受訪者中 72% 認為通膨疑慮不只來自能源，油價預期從約 82 美元降到 77 美元。", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html", "published": "2026-12-08", "region": "intl" },
+        { "title": "AI 疑慮環伺，歐股收低", "one_liner": "倫敦 FTSE 100、法蘭克福 DAX 和巴黎 CAC 40 指數全數下跌，科技股承壓。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612090004.aspx", "published": "2026-12-09", "region": "tw" },
+        { "title": "美國對亞洲貿易逆差創新高，川普關稅未能扭轉趨勢", "one_liner": "10 月對亞太 13 個經濟體逆差達 1,213 億美元，較前月擴大 15%，台灣與韓國單月逆差均創新高。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612080339.aspx", "published": "2026-12-08", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "除了科技股，美股本季其實表現穩健", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories", "published": "2026-12-09", "region": "intl" },
+        { "title": "通膨可能已見頂的 4 個理由", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories", "published": "2026-12-09", "region": "intl" },
+        { "title": "儘管華爾街示警，聯準會恐仍將繼續升息", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories", "published": "2026-12-09", "region": "intl" },
+        { "title": "2027 年買進價值股的正確與錯誤理由", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories", "published": "2026-12-09", "region": "intl" },
+        { "title": "厭倦 AI 震盪？基金經理人推薦 4 檔「瓶頸」股", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories", "published": "2026-12-09", "region": "intl" }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "NASA 公布羅曼太空望遠鏡（Nancy Grace Roman Space Telescope）的首批影像，這座今年 8 月升空的望遠鏡視野比哈伯大 100 倍以上，科學家期待它開啟天文學新紀元。商業面上，特斯拉（Tesla）與 SpaceX 在向美國證券交易委員會（SEC）提交的文件中表示，因價格與條件無法達成共識，終止合併談判，特斯拉股價當天下滑逾 10%。此外，《紐約時報》（NYT）控告 SpaceX，指控其聊天機器人 Grok 在未經授權下使用大量報導訓練。",
+      "note": null,
+      "items": [
+        { "title": "NASA 羅曼太空望遠鏡首批影像出爐，超廣角拍下宇宙全貌", "one_liner": "影像涵蓋船底座星雲「宇宙懸崖」與銀河系中心黑洞周圍的恆星，望遠鏡任務是繪製前所未見的宇宙地圖。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612080083.aspx", "published": "2026-12-08", "region": "tw" },
+        { "title": "價格談不攏，Tesla 與 SpaceX 合併談判破局", "one_liner": "雙方 12 月 7 日在 SEC 文件中宣布終止談判並解散特別委員會，特斯拉股價當天下跌 10.36%，收 368.12 美元。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181089", "published": "2026-12-08", "region": "tw" },
+        { "title": "《紐約時報》控告 SpaceX 侵犯著作權", "one_liner": "訴狀指控 SpaceX 的 AI 部門用數百萬篇報導訓練 Grok，且 Grok 會逐字複述《紐約時報》內容。", "source": "Engadget", "url": "https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/", "published": "2026-12-09", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "加密貨幣",
+      "tier": "light",
+      "summary": "比特幣上週暴跌約 23%，是 2022 年 6 月以來最慘的一週，週末一度跌到約 40,800 美元，為 2024 年 1 月以來新低。市場恐慌與 AI 可能找到密碼學弱點的警告、以及對後量子簽章的擔憂有關；OpenAI 與 Anthropic 則表示這些弱點沒有立即威脅，之後比特幣反彈到約 47,500 美元左右。美國現貨比特幣 ETF 上週淨流出約 18 億美元，市場同時等待聯準會本週的利率決議，預期將升息 1 碼。",
+      "note": "今日相關新聞較少，含前一天的新聞",
+      "items": [
+        { "title": "比特幣在跌至兩年低點後反彈，AI 公司淡化加密威脅", "one_liner": "比特幣從週末約 40,800 美元的低點反彈逾 17%，上週連續第九週下跌，反彈主要來自平倉過程的買單。", "source": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat", "published": "2026-12-07", "region": "intl" },
+        { "title": "比特幣上漲 2%，此前一週跌幅為 2022 年 Three Arrows 崩盤以來最大", "one_liner": "比特幣回到約 47,500 美元，仍比一週前低逾 21%，美國安全機構 12 月 2 日也警告應加速轉向抗量子加密。", "source": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse", "published": "2026-12-07", "region": "intl" },
+        { "title": "比特幣回升，投資人權衡量子風險與聯準會決議", "one_liner": "比特幣約 47,660 美元，年初至今約跌 46%；Glassnode 指出尚無持續需求的明確跡象，Bitfinex 預估本週區間 38,000 至 50,000 美元。", "source": "Cointelegraph", "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision", "published": "2026-12-08", "region": "intl" }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    { "name": "半導體", "reason": "美國司法部起訴輝達晶片轉運案、IDC 預測記憶體漲價至少延續到 2028 年，都牽動半導體供應鏈。" },
+    { "name": "資安", "reason": "CrowdStrike 揭露駭客疑似借助 AI 入侵單一登入系統，Anthropic 也限制加密漏洞研究。" },
+    { "name": "後量子密碼學", "reason": "加密貨幣暴跌與美國安全機構呼籲轉向抗量子加密有關，是今天市場的核心議題。" },
+    { "name": "開源軟體", "reason": "LibreOffice 下載量隨歐洲數位主權意識升高而增加，顯示開源替代方案受到關注。" }
+  ]
+}
