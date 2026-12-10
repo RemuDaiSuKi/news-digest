@@ -40,7 +40,10 @@ function renderTopic(topic) {
       "details",
       { class: "topic-body", open: "" },
       h("summary", { class: "topic-head" }, h("h2", {}, topic.name)),
-      h("p", { class: "summary" }, topic.summary),
+      String(topic.summary ?? "")
+        .split("\n")
+        .filter((p) => p.trim())
+        .map((p) => h("p", { class: "summary" }, p)),
     topic.note ? h("p", { class: "note" }, topic.note) : null,
     h("ul", { class: "items" }, (topic.items ?? []).map((item) => h("li", { class: "item" }, link(item.title, item.url), h("p", { class: "one-liner" }, item.one_liner), meta(item)))),
     briefs.length

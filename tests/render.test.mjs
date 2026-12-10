@@ -72,6 +72,13 @@ describe("renderDigest", () => {
     assert.equal(textOf(all(body.children[0], (n) => n.tag === "h2")[0]), "AI");
   });
 
+  test("splits the summary into one paragraph per line, skipping blank lines", () => {
+    const d = digest();
+    d.topics[0].summary = "第一段。\n\n第二段。\n";
+    const paras = all(renderDigest(d), byClass("summary"));
+    assert.deepEqual(paras.map(textOf), ["第一段。", "第二段。", "NBA 總結"]);
+  });
+
   test("puts briefs in a collapsed 快訊・未精讀 block with a count", () => {
     const [details] = all(renderDigest(digest()), byClass("briefs"));
     assert.equal(details.attrs.open, undefined);

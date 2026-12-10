@@ -44,7 +44,7 @@
     {
       "name": "AI",
       "tier": "heavy",
-      "summary": "今天的 AI 新聞圍繞安全與國安。微軟發表白皮書，呼籲美國國會在 2027 年上半年通過 AI 安全法案；Anthropic 禁止用戶以 Claude 開發新的密碼破解技術；華盛頓郵報報導 CIA 首度與美國主要 AI 公司分享中國 AI 研究的機密情報。產品面上，Google 在企業版 Gemini 推出可愛的「Minis」子代理，OpenAI 則說內部模型在工程設計任務上藉由更多推理時間，平均分數由 0.26 升到 0.52。",
+      "summary": "今天的 AI 新聞圍繞安全與國安。微軟發表白皮書，呼籲美國國會在 2027 年上半年通過 AI 安全法案；Anthropic 禁止用戶以 Claude 開發新的密碼破解技術；華盛頓郵報報導 CIA 首度與美國主要 AI 公司分享中國 AI 研究的機密情報。\n產品面上，Google 在企業版 Gemini 推出可愛的「Minis」子代理。\nOpenAI 表示，內部模型在工程設計任務上藉由更多推理時間，平均分數由 0.26 升到 0.52。",
       "note": null,
       "items": [
         { "title": "CIA 據報首度與美國私人 AI 公司分享最高機密情報", "one_liner": "據華盛頓郵報，CIA 設立專責單位，向領先的大型語言模型（LLM）業者分享中國 AI 研究情報，但參與公司未獲證實。", "source": "The Decoder", "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/", "published": "2026-12-10", "region": "intl" },
@@ -64,7 +64,7 @@
     {
       "name": "科技",
       "tier": "heavy",
-      "summary": "英國競爭暨市場管理局（CMA）對 Meta 展開反壟斷調查，質疑它阻擋第三方 AI 代理進入 WhatsApp，並傾向先採取臨時措施。資安方面，微軟 IIS 與 .NET 的重大漏洞 NemesIIS 在揭露後 24 小時內已讓超過 700 個組織遭入侵。歐盟首度把 AWS 與 Azure 指定為雲端守門人，須在 6 個月內符合數位市場法（DMA）；Spotify 則裁員約 400 人；中國業者把機器手價格壓低到約 1,000 美元。",
+      "summary": "英國競爭暨市場管理局（CMA）對 Meta 展開反壟斷調查，質疑它阻擋第三方 AI 代理進入 WhatsApp，並傾向先採取臨時措施。歐盟則首度把 AWS 與 Azure 指定為雲端守門人，須在 6 個月內符合數位市場法（DMA）。\n資安方面，微軟 IIS 與 .NET 的重大漏洞 NemesIIS 在揭露後 24 小時內已讓超過 700 個組織遭入侵。\nSpotify 裁員約 400 人。\n中國業者把機器手價格壓低到約 1,000 美元。",
       "note": null,
       "items": [
         { "title": "Meta 因阻擋第三方 AI 代理使用 WhatsApp 面臨英國反壟斷調查", "one_liner": "CMA 擔心 Meta 濫用市場支配地位，並傾向在調查結束前強制 WhatsApp 對競爭 AI 助理開放。", "source": "Engadget", "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/", "published": "2026-12-10", "region": "intl" },
@@ -84,7 +84,7 @@
     {
       "name": "國際",
       "tier": "heavy",
-      "summary": "美國眾議院以 344 比 74 通過臨時撥款法案，試圖避免週五的政府關門，但參議院是否跟進仍不明。德國方面，極右派另類選擇黨（AfD）的西格蒙德（Ulrich Siegmund）成為薩克森-安哈特邦首位 AfD 邦總理。以色列前軍方領袖艾森科特（Gadi Eisenkot）與極端正統派政黨達成聯盟協議，可望取代總理納坦雅胡（Netanyahu）。此外，國務卿盧比歐（Marco Rubio）表示對輝達（Nvidia）晶片的出口管制必須落實；印尼巴布亞假訊息引發的暴動已造成 64 人死亡。",
+      "summary": "美國眾議院以 344 比 74 通過臨時撥款法案，試圖避免週五的政府關門，但參議院是否跟進仍不明。\n德國方面，極右派另類選擇黨（AfD）的西格蒙德（Ulrich Siegmund）成為薩克森-安哈特邦首位 AfD 邦總理。\n以色列前軍方領袖艾森科特（Gadi Eisenkot）與極端正統派政黨達成聯盟協議，可望取代總理納坦雅胡（Netanyahu）。\n國務卿盧比歐（Marco Rubio）表示對輝達（Nvidia）晶片的出口管制必須落實。\n印尼巴布亞假訊息引發的暴動已造成 64 人死亡。",
       "note": null,
       "items": [
         { "title": "美國眾議院通過臨時撥款法案，政府關門危機逼近", "one_liner": "法案以 344 比 74 通過，將多數政府部門經費延長到 3 月，但參議院是否推進仍不明朗。", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss", "published": "2026-12-10", "region": "intl" },
