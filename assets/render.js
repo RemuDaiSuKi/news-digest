@@ -2,7 +2,7 @@
 // toDom 才轉成真正的元素，而且只用 createElement／createTextNode 和白名單屬性，AI 的文字永遠是純文字。
 
 const TAGS = new Set(["div", "section", "nav", "h2", "p", "ul", "li", "a", "span", "details", "summary", "button"]);
-const ATTRS = new Set(["class", "href", "target", "rel", "aria-current", "aria-label", "type", "data-topic"]);
+const ATTRS = new Set(["class", "href", "target", "rel", "aria-current", "aria-label", "type", "data-topic", "open"]);
 const DATE_LINK = /^\?d=\d{4}-\d{2}-\d{2}$/; // 切換日期的站內連結，唯一允許的非 https href
 const WEEKDAYS = "日一二三四五六";
 
@@ -36,8 +36,11 @@ function renderTopic(topic) {
   return h(
     "section",
     { class: `topic ${topic.tier === "heavy" ? "heavy" : "light"}` },
-    h("h2", {}, topic.name),
-    h("p", { class: "summary" }, topic.summary),
+    h(
+      "details",
+      { class: "topic-body", open: "" },
+      h("summary", { class: "topic-head" }, h("h2", {}, topic.name)),
+      h("p", { class: "summary" }, topic.summary),
     topic.note ? h("p", { class: "note" }, topic.note) : null,
     h("ul", { class: "items" }, (topic.items ?? []).map((item) => h("li", { class: "item" }, link(item.title, item.url), h("p", { class: "one-liner" }, item.one_liner), meta(item)))),
     briefs.length
@@ -48,6 +51,7 @@ function renderTopic(topic) {
           h("ul", {}, briefs.map((b) => h("li", { class: "brief" }, link(b.title, b.url), meta(b)))),
         )
       : null,
+    ),
   );
 }
 

@@ -312,6 +312,21 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Dependencies:** T10
 **Files:** `assets/app.js`、`assets/render.js`、`settings.html`、`assets/topics.js`、`tests/topics.test.mjs`
 
+### T12：深淺模式開關、領域標題放大和收合（S）（2026-12-10 新增）
+
+**Description:** 設定頁加「外觀」選單：跟隨系統／淺色／深色，存在 localStorage，兩個頁面載入前就套用（避免閃一下）。日報每個領域的標題放大，整個領域可以點標題收起來，預設展開。
+
+**Acceptance criteria:**
+- [x] 瀏覽器是深色時，選「淺色」後兩個頁面都是淺色，重新整理後還在
+- [x] 選「跟隨系統」恢復原本的行為
+- [x] 點領域標題可以收起和展開整個領域，標題比原本大
+
+**Verification:**
+- [x] `node --test tests/` 通過（領域包在預設展開的 `details` 裡）（瀏覽器模擬深色手機畫面已測）
+- [ ] 手動：手機和電腦各試一次
+
+**Files:** `assets/style.css`、`assets/render.js`、`assets/settings.js`、`index.html`、`settings.html`、`tests/render.test.mjs`
+
 ### Checkpoint 4（完成）
 - [ ] SPEC.md 的 10 條成功標準逐條打勾
 - [ ] 你確認 V1 完成

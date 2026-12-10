@@ -1,27 +1,19 @@
+/* light-dark() 依 color-scheme 選色；設定頁的「外觀」用 data-theme 蓋掉瀏覽器的主題 */
 :root {
   color-scheme: light dark;
-  --bg: #f6f5f2;
-  --card: #ffffff;
-  --text: #1c1c1e;
-  --muted: #6b6b70;
-  --line: #e4e2dd;
-  --link: #0b57a3;
-  --accent: #b4561c;
-  --note-bg: #fdf3e7;
+  --bg: light-dark(#f6f5f2, #121214);
+  --card: light-dark(#ffffff, #1c1c1f);
+  --text: light-dark(#1c1c1e, #ececee);
+  --muted: light-dark(#6b6b70, #a0a0a8);
+  --line: light-dark(#e4e2dd, #2e2e33);
+  --link: light-dark(#0b57a3, #8ab8ff);
+  --accent: light-dark(#b4561c, #f0a36b);
+  --note-bg: light-dark(#fdf3e7, #2b2219);
+  --danger: light-dark(#c62828, #ff8a80);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #121214;
-    --card: #1c1c1f;
-    --text: #ececee;
-    --muted: #a0a0a8;
-    --line: #2e2e33;
-    --link: #8ab8ff;
-    --accent: #f0a36b;
-    --note-bg: #2b2219;
-  }
-}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
 
 * { box-sizing: border-box; }
 
@@ -100,6 +92,28 @@ main {
   font-size: 1.2rem;
   color: var(--accent);
 }
+
+.topic h2 { margin: 0; font-size: 1.5rem; }
+
+.topic-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  list-style: none;
+}
+
+.topic-head::-webkit-details-marker { display: none; }
+
+.topic-head::after {
+  content: "▾";
+  color: var(--muted);
+  font-size: 1.2rem;
+  transition: transform 0.15s;
+}
+
+.topic-body:not([open]) > .topic-head::after { transform: rotate(-90deg); }
+.topic-body[open] > .topic-head { margin-bottom: 8px; }
 
 .summary { margin: 0 0 12px; }
 
@@ -217,11 +231,7 @@ a:not([href]) { color: var(--text); }
 .steps li { margin-bottom: 6px; overflow-wrap: anywhere; }
 
 .status { min-height: 1.5em; margin: 12px 0 0; }
-.status.error { color: #c62828; }
-
-@media (prefers-color-scheme: dark) {
-  .status.error { color: #ff8a80; }
-}
+.status.error { color: var(--danger); }
 
 label { display: block; margin-bottom: 4px; font-weight: 600; }
 
@@ -248,11 +258,16 @@ button {
 }
 
 button.secondary { background: transparent; color: var(--accent); }
-button.danger { background: transparent; border-color: #c62828; color: #c62828; }
+button.danger { background: transparent; border-color: var(--danger); color: var(--danger); }
 button:disabled { opacity: 0.5; cursor: wait; }
 
-@media (prefers-color-scheme: dark) {
-  button.danger { border-color: #ff8a80; color: #ff8a80; }
+select {
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
 }
 
 .topic-row {

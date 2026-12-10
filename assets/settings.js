@@ -114,6 +114,18 @@ $("clear-token").addEventListener("click", () => {
   showStatus("已清除這台裝置上的權杖。");
 });
 
+$("theme").value = document.documentElement.dataset.theme ?? "system";
+$("theme").addEventListener("change", (event) => {
+  const theme = event.target.value;
+  try {
+    if (theme === "system") localStorage.removeItem("news-digest.theme");
+    else localStorage.setItem("news-digest.theme", theme);
+  } catch {
+    showStatus("這個瀏覽器不允許儲存資料，重新整理後外觀會恢復。", true);
+  }
+  applyTheme(theme); // 定義在 settings.html 的內嵌 script
+});
+
 const saved = loadToken();
 if (saved) {
   start(saved).catch((e) => {

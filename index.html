@@ -7,6 +7,19 @@
   <title>新聞日報</title>
   <meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+  <script>
+    // 外觀設定要在畫面出現前套用，避免先閃一下另一種顏色；設定頁切換時也呼叫 applyTheme
+    function applyTheme(theme) {
+      const root = document.documentElement;
+      if (theme === "light" || theme === "dark") root.dataset.theme = theme;
+      else delete root.dataset.theme;
+      for (const m of document.querySelectorAll('meta[name="theme-color"]')) {
+        const scheme = root.dataset.theme ?? (m.media.includes("dark") ? "dark" : "light");
+        m.content = scheme === "dark" ? "#121214" : "#f6f5f2";
+      }
+    }
+    try { applyTheme(localStorage.getItem("news-digest.theme")); } catch {}
+  </script>
   <meta name="apple-mobile-web-app-title" content="日報">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" href="assets/icons/icon-192.png">

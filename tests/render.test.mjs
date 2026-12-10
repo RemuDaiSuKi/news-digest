@@ -64,8 +64,16 @@ describe("renderDigest", () => {
     assert.equal(textOf(all(item, byClass("meta"))[0]), "Reuters · 11/21");
   });
 
+  test("wraps each topic in an open details whose summary is the topic title", () => {
+    const [body] = all(renderDigest(digest()), byClass("topic-body"));
+    assert.equal(body.tag, "details");
+    assert.equal(body.attrs.open, "");
+    assert.equal(body.children[0].tag, "summary");
+    assert.equal(textOf(all(body.children[0], (n) => n.tag === "h2")[0]), "AI");
+  });
+
   test("puts briefs in a collapsed 快訊・未精讀 block with a count", () => {
-    const [details] = all(renderDigest(digest()), (n) => n.tag === "details");
+    const [details] = all(renderDigest(digest()), byClass("briefs"));
     assert.equal(details.attrs.open, undefined);
     assert.equal(textOf(all(details, (n) => n.tag === "summary")[0]), "快訊・未精讀（2）");
     const briefs = all(details, byClass("brief"));
@@ -75,7 +83,7 @@ describe("renderDigest", () => {
 
   test("shows no brief block when briefs is empty", () => {
     const nba = all(renderDigest(digest()), byClass("topic"))[1];
-    assert.equal(all(nba, (n) => n.tag === "details").length, 0);
+    assert.equal(all(nba, byClass("briefs")).length, 0);
   });
 
   test("shows the note when a topic has one", () => {
