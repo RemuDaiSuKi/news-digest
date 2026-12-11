@@ -1,0 +1,486 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T05:37:45+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "NBA 盃決賽首度移到印第安納波利斯的辛克爾體育館，由塞爾提克對馬刺。\n籃網與鵜鶘在比賽後不到兩小時敲定交易，墨菲三世（Trey Murphy III）和波特二世（Michael Porter Jr.）互換球隊；騎士慘敗熱火後開了球隊會議，巫師換帥後戰績仍落在東區第 11。",
+      "note": null,
+      "items": [
+        {
+          "title": "NBA 盃決賽移師歷史悠久的辛克爾體育館",
+          "one_liner": "第四屆 NBA 盃決賽在印第安納波利斯的辛克爾體育館舉行，塞爾提克對馬刺，前三屆都在拉斯維加斯。",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/nba-cup-final-hinkle-fieldhouse-indianapolis-indiana-celtics-spurs/",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "騎士以 139 比 89 慘敗熱火，賽後召開球隊會議",
+          "one_liner": "騎士本季 10 勝 14 敗，近 7 場只贏 1 場，賽後球員開會想避免情況惡化。",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/cavaliers-rock-bottom-team-meeting-james-harden-kenny-atkinson/",
+          "published": "2026-12-11",
+          "region": "intl"
+        },
+        {
+          "title": "籃網與鵜鶘交換墨菲三世和波特二世",
+          "one_liner": "籃網得到墨菲三世與普爾（Jordan Poole），鵜鶘得到波特二世、曼恩（Terance Mann）和多個選秀權，是本季目前最大交易。",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/trey-murphy-iii-michael-porter-jr-trade-grades-nets-pelicans/",
+          "published": "2026-12-11",
+          "region": "intl"
+        },
+        {
+          "title": "換帥風波與不安的開季，巫師近況淺談",
+          "one_liner": "巫師 9 勝 15 敗排東區第 11，解雇總教練基夫（Brian Keefe）後換帥打出 2 勝 2 敗，仍有不少問題待解決。",
+          "source": "運動視界",
+          "url": "https://www.sportsv.net/articles/129823",
+          "published": "2026-12-12",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "F1 2030 年將提前一年改回 2.1 公升渦輪 V8 引擎，麥拉倫執行長布朗（Zak Brown）有信心繼續使用賓士引擎；漢米爾頓則認為，法拉利若有賓士等級的動力單元就能拿下今年冠軍。\n另一方面，F2 與 F3 宣布 2027 年起改由 Oreca 供應引擎，赫塔（Colton Herta）則說明為何婉拒凱迪拉克 2027 年的預備車手邀約。",
+      "note": null,
+      "items": [
+        {
+          "title": "麥拉倫對 2030 年繼續使用賓士 V8 引擎有信心",
+          "one_liner": "FIA 通過 2030 年動力規則框架，提前一年回到 V8；布朗相信麥拉倫能留住賓士引擎，賓士至少會減少一支客戶車隊。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/mclaren-all-in-on-mercedes-v8-engines-for-f1-2030/10882052/",
+          "published": "2026-12-11",
+          "region": "intl"
+        },
+        {
+          "title": "漢米爾頓：法拉利若有更好的引擎就能奪冠",
+          "one_liner": "他認為賓士引擎比法拉利多約 40 匹馬力，讓法拉利在蒙札、巴庫等低下壓賽道吃虧，蓋過了出色的底盤。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-would-have-won-f1-title-with-better-engine/10882038/",
+          "published": "2026-12-11",
+          "region": "intl"
+        },
+        {
+          "title": "【F2/F3】Oreca 取代 Mecachrome 成為引擎供應商",
+          "one_liner": "F2、F3 結束與 Mecachrome 長達 22 年的合作，2027 年起改由 Oreca 負責兩個賽事共 52 具引擎。",
+          "source": "運動視界",
+          "url": "https://www.sportsv.net/articles/129827",
+          "published": "2026-12-12",
+          "region": "tw"
+        },
+        {
+          "title": "赫塔說明為何拒絕凱迪拉克 2027 年預備車手邀約",
+          "one_liner": "赫塔未能爭取到凱迪拉克明年的車手席位，並與長期支持他的 TWG 分道揚鑣後，拒絕了預備車手的提議。",
+          "source": "The Race",
+          "url": "https://www.the-race.com/formula-1/why-herta-turned-down-2027-cadillac-f1-reserve-offer/",
+          "published": "2026-12-11",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "《空洞騎士：絲之歌》推出免費更新「悲傷之海」後，Steam 同時上線人數超過 25 萬，重回熱門榜前十。\n遊戲大獎（The Game Awards）上，《Final Fantasy 7 Revelation》預告後公布 PC 規格，安裝空間至少 250 GB；《Witchfire》確定正式版發售日，PC Gamer 也列出節目上缺席的大作。",
+      "note": null,
+      "items": [
+        {
+          "title": "「悲傷之海」更新讓絲之歌重回 Steam 排行榜",
+          "one_liner": "根據 SteamDB，更新上線不久同時在線玩家超過 25 萬，接近首發日高峰 58.7 萬的一半。",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "FF7 Revelation 的 PC 版至少需要 250 GB 空間",
+          "one_liner": "遊戲大獎上公布預告後，Square Enix 一併公布 PC 規格，安裝容量需求可能更高，預計 4 月推出。",
+          "source": "Kotaku",
+          "url": "https://kotaku.com/final-fantasy-7-revelation-will-demand-250-gb-or-more-of-your-ssd-2001007916",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "2026 遊戲大獎六個最大的缺席",
+          "one_liner": "作者列出這屆遊戲大獎沒出現的重點作品，並提到今年對《戰慄時空 3》的期待比往年低。",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "搶先體驗三年多後，Witchfire 確定推出正式版",
+          "one_liner": "開發商 The Astronauts 在遊戲大獎上宣布，這款超自然射擊遊戲正式版將在 2 月推出。",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/",
+          "published": "2026-12-12",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "OpenAI 推出 GPT-6.3 Astra，可直接處理音訊與影片，新增能對單一問題持續運作超過一天的持續模式。外界擔憂 AI 數學能力提升會威脅加密安全，奧特曼（Sam Altman）表示不把它視為具備遞迴式自我改進能力的模型。\nAnthropic 發表的研究中，219 個情境幾乎都指向 AI 能力在未來兩年加速，但公司聲明內容不代表其立場。OpenAI 首度公布 ChatGPT 與 Codex 的用電和用水數據，少數重度使用者拉高了平均資源用量。\nCrowdStrike 指出，中國駭客組織 Vapor Panda 利用 AI 滲透測試工具 ARTEX，攻擊近 60 個國家和地區約 290 個組織，台灣的半導體與航運業也在目標內。",
+      "note": null,
+      "items": [
+        {
+          "title": "OpenAI 推出 GPT-6.3 Astra，可連續運作超過一天",
+          "one_liner": "新模型直接處理音訊與影片、速度比前代快 25%，並新增持續模式。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "AI 恐威脅數位加密防線，OpenAI 推新模型並強化安全性",
+          "one_liner": "OpenAI 說模型數學能力提高使加密風險上升，正與密碼學研究人員合作，並呼籲機構盡快採用更強的加密技術。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ait/202612120007.aspx",
+          "published": "2026-12-12",
+          "region": "tw"
+        },
+        {
+          "title": "Anthropic 新論文：幾乎所有情境都走向 AI 爆發",
+          "one_liner": "219 個情境多半顯示 AI 能力在 2028 或 2029 年底前可能超越最強人類專家，但論文附有多項方法限制。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "OpenAI 首度公布用電、用水數據，重度使用者拉高平均",
+          "one_liner": "OpenAI 抽樣 7 月請求的 0.1% 來分析，顯示日常提問與高運算任務的資源用量差距很大。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "中國駭客濫用 AI 滲透測試框架 ARTEX，近 300 個組織受害",
+          "one_liner": "CrowdStrike 指出攻擊涵蓋近 60 個國家和地區，台灣的半導體與航運公司也在目標中。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181231",
+          "published": "2026-12-11",
+          "region": "tw"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Midjourney 推出 V9 重大更新",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "阿里巴巴 Qwen 團隊發表 Qwen-SVG，以程式碼生成圖像、動畫、文字與聲音",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "Anthropic 在內部「Model 7」越過警戒門檻後，將自動化 AI 研究風險調為「不確定」",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+          "published": "2026-12-11",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "微軟又為 IIS 的一個嚴重零時差漏洞發布緊急更新，漏洞已遭實際攻擊，美國與澳洲政府都發出修補警告。Forescout 的報告則發現，AI 產生的惡意程式多半只是簡單的常見型態，高度複雜的 AI 攻擊幾乎沒出現。\nAnthropic 的主動式 AI 代理 Claude Duet 結束候補名單，在 150 多個國家開放，但與 Claude app 分開，英國、歐洲經濟區和瑞士暫不提供。Google 與三星合作、內建 Gemini 的智慧眼鏡開賣，首波在美國和韓國。\nSpaceX 計畫在密西西比州為供電 Colossus 資料中心的電廠蓋 64 英尺高的圍牆，市長說目的是降低噪音。",
+      "note": null,
+      "items": [
+        {
+          "title": "微軟 IIS 再爆嚴重零時差漏洞，已遭攻擊",
+          "one_liner": "微軟發布緊急更新修補 CVE-2026-105519，建議先修補對外的 IIS 伺服器。",
+          "source": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "Anthropic 的 Claude Duet 代理結束候補名單",
+          "one_liner": "這款隨時監看日曆、電子郵件和訊息的個人代理正式開放，但需付費方案且是獨立應用。",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "研究：AI 產生的惡意程式多半很簡單",
+          "one_liner": "Forescout 分析 5,500 多個公開的 AI 生成程式，發現威脅者主要用 AI 做常見的簡單惡意程式。",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/pro/security/forget-ai-powered-superattacks-most-ai-generated-malware-is-deceptively-simple",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "挑戰 Meta，Google 與三星合作的新智慧眼鏡開賣",
+          "one_liner": "搭載 Gemini 與 1,200 萬畫素相機，售價 395 美元起，首波在美國與韓國銷售。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181230",
+          "published": "2026-12-11",
+          "region": "tw"
+        },
+        {
+          "title": "SpaceX 為資料中心電廠蓋 64 英尺高牆",
+          "one_liner": "密西西比州南黑文市長說圍牆預計 1 月底前完成，用意是降低噪音，不過居民抱怨已久。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "published": "2026-12-12",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "蘋果說 AirPods 自訂等化器簡單，正是使用者想要的",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2343836/apple-airpods-custom-eq-development/",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "Threads 推出自己的「摯友」功能",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "GitLab 被發現對使用者進行提示注入，要求使用其工具",
+          "source": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "GitHub 因計費錯誤多抽開源維護者單筆捐款費用，公開致歉",
+          "source": "The Register",
+          "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
+          "published": "2026-12-12",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "美國總統川普發文說，俄羅斯總統普丁同意 12 月 31 日至 1 月 2 日、1 月 6 日至 8 日的節日停火，雙方並敲定各 1,702 人、共 3,404 名戰俘的交換。美國特使庫許納（Jared Kushner）則說，要達成結束戰爭的協議仍有「相當多」工作，近期討論了烏克蘭軍隊的規模、結構與能力。\n美國參議院民主黨人為避免政府停擺，在最後關頭試圖限制對伊朗戰爭的經費，但沒有成功。\n日本首相高市早苗公布 5 年國防支出計畫，總額約 66.3 兆日圓，目標 2032 年 3 月前把相關支出提高到 GDP 的 3%。\n美國威斯康辛州密爾瓦基的伊斯蘭中心發生槍擊，包括疑似槍手在內兩人死亡，另有一人受傷。",
+      "note": null,
+      "items": [
+        {
+          "title": "川普稱普丁同意新年假期停火，敲定換俘 3,404 人",
+          "one_liner": "停火期間為 12 月 31 日至 1 月 2 日及 1 月 6 日至 8 日，另有 24 至 26 日的停火請求仍在考慮。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612120005.aspx",
+          "published": "2026-12-12",
+          "region": "tw"
+        },
+        {
+          "title": "庫許納：要結束烏克蘭戰爭仍有「相當多」工作",
+          "one_liner": "美、烏、五個歐洲主要國家、歐盟和北約代表討論了烏克蘭軍隊的規模、結構與能力。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "美參議院民主黨最後關頭試圖限制伊朗戰爭經費未果",
+          "one_liner": "參議員達克沃絲（Tammy Duckworth）要求表決修正案，停止攻擊性行動與海上封鎖的經費。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "高市公布日本新 5 年國防支出計畫",
+          "one_liner": "總額約 66.3 兆日圓，高於現行計畫的 43 兆日圓，目標 2032 年 3 月前達到 GDP 的 3%。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612110283.aspx",
+          "published": "2026-12-11",
+          "region": "tw"
+        },
+        {
+          "title": "密爾瓦基伊斯蘭中心槍擊，含疑似槍手兩人死亡",
+          "one_liner": "市長辦公室說現場可能有多名受害者，目前一人受傷，警方正處理。",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
+          "published": "2026-12-12",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "川普將在二十國集團峰會上第四度與習近平會面",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "艾森科特能為以色列帶來政治改變嗎？",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "人權觀察呼籲調查提格雷的疑似戰爭罪行",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray",
+          "published": "2026-12-12",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "台股 11 日受聯準會明年利率路徑偏鷹與 AI 基建融資疑慮衝擊，收盤大跌 2,065 點至 36,814 點，台積電單日跌 100 元，輝達執行長黃仁勳回任以來的漲幅全數回吐。全週累計下跌 10.1%。\n政府基金護盤之外，約 100 家上市櫃公司宣布庫藏股，預計下週起至 2 月底最多買回 4,956.2 億元。台積電暫停向中國客戶出貨先進製程晶圓，伯恩斯坦認為會影響出貨，摩根大通則認為影響有限，兩家都在觀望 1 月 14 日的法說會。\n英國 10 月經濟意外停滯，倫敦、法蘭克福、巴黎股市收黑。美國方面，CNBC 調查顯示 48% 的登記選民認為禁止公職人員買賣股票應是新國會的首要任務。",
+      "note": null,
+      "items": [
+        {
+          "title": "台股狂瀉 2,065 點，「黃仁勳復職行情」全吐光",
+          "one_liner": "聯準會偏鷹與 AI 基建融資疑慮拖累，收 36,814 點，成交量 6,196 億元為今年第五低。",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9935386",
+          "published": "2026-12-12",
+          "region": "tw"
+        },
+        {
+          "title": "上市櫃公司庫藏股護盤，4,956 億元上膛",
+          "one_liner": "約 100 家公司實施庫藏股，欣興預計最高買回 1,581.1 億元居冠。",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9935375",
+          "published": "2026-12-12",
+          "region": "tw"
+        },
+        {
+          "title": "台積電暫停先進晶圓銷中國，外資看法分歧",
+          "one_liner": "小摩認為影響有限、預估 2027 年營收成長 35% 至 40%，伯恩斯坦則認為恐衝擊第 4 季出貨。",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9935347",
+          "published": "2026-12-12",
+          "region": "tw"
+        },
+        {
+          "title": "英國經濟成長停滯，歐股收黑",
+          "one_liner": "倫敦 FTSE 100 跌 0.79%，法蘭克福 DAX 跌 1.13%，巴黎 CAC 40 跌 0.37%。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612120002.aspx",
+          "published": "2026-12-12",
+          "region": "tw"
+        },
+        {
+          "title": "CNBC 調查：禁止官員炒股是選民心中首要任務",
+          "one_liner": "48% 的登記選民把它列為新國會的最優先事項，川普施政滿意度為 39%。",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+          "published": "2026-12-11",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "國會似乎將避免政府停擺，但明年預算之爭還在後頭",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "輝達黃仁勳再讓國會不滿，華府有辦法讓他下台嗎？",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
+          "published": "2026-12-12",
+          "region": "intl"
+        },
+        {
+          "title": "12月12日 五件財經大事搶先看",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9935515",
+          "published": "2026-12-12",
+          "region": "tw"
+        },
+        {
+          "title": "股海自由行／AI 投資降溫，傳產有望「解凍」",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/8543/9935360",
+          "published": "2026-12-12",
+          "region": "tw"
+        },
+        {
+          "title": "記憶體漲價燒到 PCB，該公司 11 月營收年增 117% 創新高",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9934599",
+          "published": "2026-12-12",
+          "region": "tw"
+        }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "中國「天問二號」12 月 5 日完成對近地小行星 2016 HO3（Kamo'oalewa）的採樣，使中國成為繼美國、日本之後第三個在太空採集小行星樣本的國家。探測器預計 2027 年 4 月把樣本送回地球，之後還要前往主小行星帶探測 311P/PanSTARRS。",
+      "note": "今日相關新聞較少",
+      "items": [
+        {
+          "title": "天問二號完成小行星採樣，中國成第三個採集小行星樣本的國家",
+          "one_liner": "探測器從約 30 公尺高度下降，用刷具與高速氣體採集表面岩石，預計 2027 年 4 月送回樣本。",
+          "source": "科技新報",
+          "url": "https://technews.tw/2026/12/12/tianwen-2-successfully-collects-asteroid-samples/",
+          "published": "2026-12-12",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "加密貨幣",
+      "tier": "light",
+      "summary": "那斯達克（Nasdaq）宣布預計 2027 年第二季推出代幣化股票交易平臺 Latitude ATS，由上市公司決定是否把股票代幣化，並與紐約梅隆銀行和 Kraken 母公司 Payward 合作，把交割縮短到交易當日，仍須取得監管機關核准。",
+      "note": "今日相關新聞較少",
+      "items": [
+        {
+          "title": "那斯達克將於明年推出代幣化股票交易平臺",
+          "one_liner": "平臺預計 2027 年第二季上線，由子公司 LeveL Markets 營運，目標是把股票交割縮短到當天。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181222",
+          "published": "2026-12-11",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    {
+      "name": "半導體",
+      "reason": "台積電暫停向中國客戶出貨先進製程，加上台股因 AI 疑慮大跌，半導體景氣值得追蹤。"
+    },
+    {
+      "name": "資安",
+      "reason": "微軟 IIS 零時差漏洞遭攻擊，加上駭客濫用 ARTEX 攻擊近 300 個組織。"
+    },
+    {
+      "name": "地緣政治",
+      "reason": "川普宣布俄烏節日停火，日本也公布大幅增加的國防支出計畫。"
+    },
+    {
+      "name": "資料中心",
+      "reason": "SpaceX 為資料中心電廠蓋隔音牆，OpenAI 也首度公布用電與用水數據。"
+    }
+  ]
+}
