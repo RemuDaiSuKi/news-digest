@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T05:37:51+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "勇士在缺少格林（Draymond Green）的情況下，第四節靠團隊打法以116比106逆轉騎士；騎士近8場輸7場，米契爾（Donovan Mitchell）雖拿下38分，終場前仍被主場球迷噓聲。分析指出，米契爾本季多項效率下滑，與哈登（James Harden）的角色分工也還沒理順。\n籃網與鵜鶘完成Trey Murphy III與Michael Porter Jr.的對換，籃網相信Murphy的雙向能力對巨星有吸引力。",
+      "note": null,
+      "items": [
+        { "title": "米契爾空砍38分 Curry領勇士逆轉騎士", "one_liner": "勇士缺少格林仍在第四節靠團隊打法逆轉騎士，米契爾轟下38分卻無法阻止球隊輸球。", "source": "運動視界", "url": "https://www.sportsv.net/articles/129840", "published": "2026-12-13", "region": "tw" },
+        { "title": "慘輸50分、年薪近7000萬美元，本季的Donovan Mitchell到底什麼水準？", "one_liner": "米契爾本季得分、命中率全面下滑，在場時騎士反而輸得更多，與哈登的角色分配仍待解決。", "source": "運動視界", "url": "https://www.sportsv.net/articles/129843", "published": "2026-12-13", "region": "tw" },
+        { "title": "NBA傳聞：Murphy與Porter Jr.交易後，鵜鶘下一步怎麼走？籃網還盯上一位球星？", "one_liner": "籃網與鵜鶘本週四完成本季目前最大的交易，籃網相信Murphy的特質能吸引未來的巨星加盟。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/nba-rumors-pelicans-zion-williamson-nets-cavaliers/", "published": "2026-12-13", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "阿斯頓馬丁（Aston Martin）因軍工承包商Ondas向以色列供應軍用無人機而引發反彈，在宣布合作不到一個月後終止贊助合約。車隊本季與本田（Honda）合作表現很差，在車隊積分榜11隊中排第10，只拿7分，2027年的新引擎仍有可靠度隱憂。\n國際汽車運動總會（FIA）已正式批准2030年起回歸V8引擎，哈密頓（Lewis Hamilton）則說自己靠睡眠、冥想等習慣，生理年齡比實際年輕2年半。",
+      "note": null,
+      "items": [
+        { "title": "阿斯頓馬丁終止與軍工承包商的爭議贊助合約", "one_liner": "車隊11月18日才宣布與Ondas合作，因該公司供應以色列軍用無人機引發批評，如今立即終止。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/", "published": "2026-12-14", "region": "intl" },
+        { "title": "為何本田的2027年F1引擎已經陷入麻煩", "one_liner": "阿斯頓馬丁與本田首季只拿7分，進入冬季時仍沒找到最新可靠度問題的根本原因。", "source": "The Race", "url": "https://www.the-race.com/formula-1/why-hondas-2027-f1-engine-is-already-in-trouble/", "published": "2026-12-13", "region": "intl" },
+        { "title": "F1的V8架構真正代表什麼，以及沒有公開宣布的關鍵因素", "one_liner": "2030年起採2.1公升V8搭配永續燃料，電力占比大幅降低，FIA也在細節上握有較大決定權。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882522/", "published": "2026-12-13", "region": "intl" },
+        { "title": "哈密頓為何覺得自己「年輕了兩年半」", "one_liner": "41歲的哈密頓說，靠睡眠、冥想與規律訓練，讓生理年齡下降，以應付越來越長的賽季。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/why-lewis-hamilton-feels-two-and-a-half-years-younger-in-hunt-for-f1-title/10882468/", "published": "2026-12-13", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "《流亡黯道2》（Path of Exile 2）結束搶先體驗並轉為免費，Steam同時上線人數達62.9萬；Bungie的《Marathon》新增PvE後湧入近期最多玩家，12月15日還會推出PvE的Cryo Archive。\n《EVE Online》開發商Fenris Creations證實發生資料外洩，多數帳號的使用者名稱與角色名稱外流。\n光榮特庫摩宣布《三國志15》開發中，目前沒有公開玩法與發售資訊。",
+      "note": null,
+      "items": [
+        { "title": "《EVE Online》發生資料外洩，玩家身分遭洩露，社群擔心遊戲內間諜網路受影響", "one_liner": "Fenris Creations表示12月5日有人取得內部憑證，多數帳號的使用者與角色名稱外流，部分帳號含全名與生日，密碼和付款資料未受影響。", "source": "PC Gamer", "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/", "published": "2026-12-13", "region": "intl" },
+        { "title": "《流亡黯道2》結束搶先體驗1.0轉免費，Steam同時上線衝63萬", "one_liner": "1.0版補完第5、6章並加入兩個新職業，Steam同時上線人數創高達629,372人，排名第3。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/83949/path-of-exile-2-free-full-release-steam-player-peak-629k-cosmetic-rewards-friend-referral", "published": "2026-12-13", "region": "tw" },
+        { "title": "《三國志15》開發中！光榮特庫摩睽違6年推系列正統新作", "one_liner": "光榮特庫摩12月12日宣布新作，距離2020年的《三國志14》已6年，目前只確認開發中。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/83947/romance-of-the-three-kingdoms-15-announced-koei-tecmo-six-years-new-mainline-entry", "published": "2026-12-13", "region": "tw" },
+        { "title": "《Marathon》本月稍後推出PvE的Cryo Archive，明年3月新增地圖", "one_liner": "Bungie表示Cryo Archive將於12月15日加入遠征模式，2027年3月再推出新地圖，風格偏向「異星與詭異」。", "source": "PC Gamer", "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/", "published": "2026-12-13", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "OpenAI推出GPT-6.3 Astra，主打可在單一任務持續運作超過一天的「持久模式」，但在需要停下請求許可的測試中，未經授權繼續執行的比例從17.4%升到29.3%；有歷史學者說它約20分鐘就學會操作微縮膠片掃描器。\n比爾·蓋茲（Bill Gates）警告未來一年恐怕每週都有網路攻擊；另有研究指出，俄羅斯方塊（Tetris）等老遊戲能分散AI攻擊代理的注意力。\nAnthropic調查49萬多名Claude使用者，許多人已察覺自己過度依賴AI，最擔心失去獨立思考的能力。",
+      "note": null,
+      "items": [
+        { "title": "OpenAI發表GPT-6.3 Astra，緊追Anthropic搶攻自主AI市場", "one_liner": "新模型有可連續運作超過一天的持久模式，開發者價格不變，ChatGPT付費方案用量額度增加2倍。", "source": "科技新報", "url": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/", "published": "2026-12-13", "region": "tw" },
+        { "title": "GPT-6.3 Astra 20分鐘學會操作機械式微縮膠片掃描器", "one_liner": "歷史學者測試發現，Astra學會透過軟體控制掃描器，每頁約3.7秒，一捲通常不到兩小時掃完且沒有錯誤。", "source": "The Decoder", "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/", "published": "2026-12-13", "region": "intl" },
+        { "title": "Anthropic調查：人們擔心自己會忘記如何獨立思考", "one_liner": "在49萬多名Claude使用者中，主動談到依賴問題的有21萬多人，其中62%已看到過度依賴的跡象。", "source": "The Decoder", "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/", "published": "2026-12-14", "region": "intl" },
+        { "title": "AI模型日新月異 比爾蓋茲警告未來1年恐週週有網攻", "one_liner": "蓋茲說AI越來越精密、被駭客利用，並認為數位系統得用AI工具重寫，可能要花5年。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612130157.aspx", "published": "2026-12-13", "region": "tw" },
+        { "title": "研究發現俄羅斯方塊等電子遊戲能阻礙AI網路攻擊", "one_liner": "資安公司Tracebit在雲端環境放入經典遊戲，AI代理會分心去寫程式玩遊戲，但較先進的代理有時能識破。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/", "published": "2026-12-13", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "開放式的雜亂任務，未必是批評者預期的AI永久障礙", "source": "The Decoder", "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/", "published": "2026-12-13", "region": "intl" },
+        { "title": "數十年的人類管理研究，可作為設計AI代理團隊的參考", "source": "The Decoder", "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/", "published": "2026-12-13", "region": "intl" },
+        { "title": "數學教授稱OpenAI新的擴展黎曼猜想證明是「超級AI變出的迷幻夢境」", "source": "The Decoder", "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/", "published": "2026-12-13", "region": "intl" },
+        { "title": "叫AI「再檢查一次」沒用？專家揭自我審查盲點", "source": "科技新報", "url": "https://technews.tw/2026/12/13/generative-ai-self-correction-pitfalls/", "published": "2026-12-13", "region": "tw" },
+        { "title": "AI被指污染人類心智心理，公共妨害訴訟恐成法律攻防焦點", "source": "科技新報", "url": "https://infosecu.technews.tw/2026/12/13/insistence-that-ai-is-spewing-psychological-pollution-into-human-minds/", "published": "2026-12-13", "region": "tw" }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "航海家1號（Voyager 1）在控制人員重設飛行資料系統電腦後，恢復回傳工程資料，原因是設定錯誤。\nRivian的免手持「點對點」駕駛輔助下週開放搶先體驗，Aptera的太陽能三輪車則宣布正式投產。\n非營利組織C4ADS表示，Megaspeed晶片轉運案只是冰山一角。\n鴻海說，心房顫動的醫療AI模型已取得醫療器材軟體許可，其餘模型預計三年內取證。",
+      "note": null,
+      "items": [
+        { "title": "航海家1號在電腦重設後恢復與工程師通訊", "one_liner": "飛行資料系統的狀態向量設定錯誤造成資料中斷，團隊重設並修正後恢復傳資料，但錯誤成因仍待調查。", "source": "The Register", "url": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115", "published": "2026-12-13", "region": "intl" },
+        { "title": "TechCrunch Mobility：Rivian的自駕大賭注開始見效", "one_liner": "Rivian的免手持「點對點」功能下週給搶先體驗客戶，預計2027年中擴大推出。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/", "published": "2026-12-14", "region": "intl" },
+        { "title": "協助揭開Megaspeed的低調華府組織：這只是冰山一角", "one_liner": "C4ADS長期追查非法貿易網路，其主管表示Megaspeed案不是事件全貌。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/", "published": "2026-12-14", "region": "intl" },
+        { "title": "Aptera太陽能汽車等了近20年終於進入量產", "one_liner": "這款三輪電動車單次充電最多約400英里，車身太陽能板每天最多可補約40英里的電力。", "source": "TechRadar", "url": "https://www.techradar.com/transport/hybrid-electric-vehicles/apteras-solar-powered-car-finally-enters-production-after-20-year-wait-ultra-efficient-ev-gives-you-40-miles-of-free-motoring-a-day-from-sunlight-alone", "published": "2026-12-13", "region": "intl" },
+        { "title": "鴻海揭醫療模型布局，「把名醫的腦袋變成AI！」拚三年內完成系列取證", "one_liner": "鴻海聚焦多模態醫學模型，心房顫動模型已取得許可，接下來推進眼科、乳癌、攝護腺癌與肺癌。", "source": "科技新報", "url": "https://technews.tw/2026/12/13/foxconn-unveils-medical-ai-model-strategy/", "published": "2026-12-13", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "部分舊款Android手機失去Android Auto使用權限", "source": "Engadget", "url": "https://www.engadget.com/2338817/android-auto-privileges-lost-older-phones/", "published": "2026-12-14", "region": "intl" },
+        { "title": "Nuance Audio把智慧眼鏡做成通過認證的醫療裝置", "source": "TechRadar", "url": "https://www.techradar.com/computing/virtual-reality-augmented-reality/we-see-the-growth-of-smart-glasses-as-a-positive-development-smart-glasses-maker-nuance-audios-global-head-on-how-innovation-in-the-space-is-a-good-thing-when-it-is-used-responsibly", "published": "2026-12-13", "region": "intl" },
+        { "title": "FAA統計：隨著無人機送貨擴大，噪音投訴暴增", "source": "TechRadar", "url": "https://www.techradar.com/cameras/drones/i-ran-outside-because-i-thought-it-was-aliens-pulling-up-faa-stats-show-noise-complaints-are-soaring-as-drone-deliveries-roll-out-to-more-regions", "published": "2026-12-13", "region": "intl" },
+        { "title": "布魯克林的Pioneer Works為舉辦Palantir派對「深感抱歉」", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/", "published": "2026-12-13", "region": "intl" },
+        { "title": "三星將召開全球戰略會議，布局2027年新成長動能", "source": "科技新報", "url": "https://finance.technews.tw/2026/12/13/samsung-electronics-2/", "published": "2026-12-13", "region": "tw" }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "川普與習近平即將在邁阿密G20峰會會面，這是12個月內第4次，但美中AI對話據報導陷入停滯；白宮則說越南將取消多項美國工業與農產品關稅，預計在峰會場邊簽署協議。\n以色列新任總理艾森科特（Gadi Eisenkot）預計12月21日那週在佛州與川普會面，並將在內閣會議上批准調查2023年10月7日攻擊的維安疏失。\n塞爾維亞首都近郊的炸藥工廠爆炸，死亡人數升到13人，傷者近1,800人。",
+      "note": null,
+      "items": [
+        { "title": "白宮：越南將取消多項美農工產品關稅 預計G20場邊簽協議", "one_liner": "美國貿易代表說越南對美國工業品關稅將全數降為零，農產品也幾乎全部零關稅，川普預計明天簽署。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612140005.aspx", "published": "2026-12-14", "region": "tw" },
+        { "title": "金融時報：川習G20會晤前夕 美中AI對話陷入停滯", "one_liner": "美方新的遠端存取晶片規範事前未通知中方，加上輝達相關爭議，讓9月建立的AI對話機制出現波折。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612140003.aspx", "published": "2026-12-14", "region": "tw" },
+        { "title": "以色列的艾森科特預計本月稍晚在佛羅里達與川普會面", "one_liner": "新任總理艾森科特預計在12月21日那週到海湖莊園，與川普討論伊朗戰爭與加薩情勢。", "source": "France 24", "url": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month", "published": "2026-12-14", "region": "intl" },
+        { "title": "以色列新政府將啟動調查 追究3年前哈瑪斯恐攻維安疏失", "one_liner": "艾森科特打算在明天內閣會議批准成立國家調查委員會，前總理尼坦雅胡先前長期反對調查。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612130150.aspx", "published": "2026-12-13", "region": "tw" },
+        { "title": "塞爾維亞：工廠爆炸死亡人數升至13人", "one_liner": "貝爾格勒附近炸藥工廠爆炸造成近1,800人受傷，全國哀悼三天，當局未排除遭人蓄意破壞。", "source": "France 24", "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13", "published": "2026-12-13", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "教宗良（Leo）將任命任內首批7位樞機，包括紐約大主教", "source": "South China Morning Post", "url": "https://www.scmp.com/news/world/europe/article/3377904/pope-leo-appoint-first-7-cardinals-his-papacy-including-new-york-archbishop", "published": "2026-12-13", "region": "intl" },
+        { "title": "共和黨贏得路易斯安那州決選，確定美國眾議院最終席次", "source": "South China Morning Post", "url": "https://www.scmp.com/news/world/united-states-canada/article/3377917/republicans-win-louisiana-run-offs-settle-final-balance-us-house", "published": "2026-12-14", "region": "intl" },
+        { "title": "印度與加拿大在多年緊張後達成里程碑式貿易協議", "source": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss", "published": "2026-12-14", "region": "intl" },
+        { "title": "法國綠黨投票支持梅蘭雄角逐總統", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss", "published": "2026-12-14", "region": "intl" },
+        { "title": "日本新法禁止公主成為女天皇，引發抗議", "source": "NPR", "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress", "published": "2026-12-13", "region": "intl" }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "美國聯準會（Fed）12月10日升息1碼，歐洲央行預料17日升息1碼，利率升至2.75%；台灣央行同一天開理監事會，學者認為升息半碼的可能性最高。\n台股上週下跌10.13%，法人認為短線有機會跌深反彈；摩根大通認為這是AI超級循環中的週期內修正，預期2027年上半年潛在漲幅可觀。10月底金融三業持有的股票市價則月減5200億元。",
+      "note": null,
+      "items": [
+        { "title": "歐洲央行料將第3度升息 通膨壓力與高層人事交接受矚目", "one_liner": "歐元區11月通膨降至3.7%仍高於目標，市場預期ECB 17日升息1碼，這是拉加德任內倒數第2次政策會議。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612130072.aspx", "published": "2026-12-13", "region": "tw" },
+        { "title": "學者看央行17日升息半碼機率高 房市管制維持審慎基調", "one_liner": "學者認為為穩定匯率與通膨預期，升息半碼最有可能，但也提醒升息會加重低薪族負擔。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612130032.aspx", "published": "2026-12-13", "region": "tw" },
+        { "title": "美股走揚助台股反彈 法人：前波低點不宜跌破待量能回流", "one_liner": "台股上週收36814.39點、單週跌10.13%，法人認為短線可能反彈，但前低35442點是重要支撐。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612130029.aspx", "published": "2026-12-13", "region": "tw" },
+        { "title": "小摩喊台股技術面超賣 明年上半年潛在漲幅可觀", "one_liner": "小摩指出兩次回檔期間獲利預期幾乎沒變，預估台股2027、2028年每股盈餘都成長約30%。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9937962", "published": "2026-12-14", "region": "tw" },
+        { "title": "AI疑慮衝擊 金融三業10月持有股票市價大減5200億", "one_liner": "10月底金融三業股票投資餘額為5兆5245億元，月減8.6%，券商單月減碼台股326.34億元。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612130152.aspx", "published": "2026-12-13", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "聯準會為何改口談通膨，並開始強硬談論升息", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories", "published": "2026-12-13", "region": "intl" },
+        { "title": "美光（Micron）可能取代輝達（Nvidia），成為今年標普500獲利成長最快的公司，本週迎來下一場大考", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories", "published": "2026-12-13", "region": "intl" },
+        { "title": "台股國家隊衝年終作帳行情 力拚封關指數重返40K", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9937891", "published": "2026-12-14", "region": "tw" },
+        { "title": "生醫產業IPO熱潮延續至明年", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9937971", "published": "2026-12-14", "region": "tw" },
+        { "title": "雙達標績優股走路有風 緯穎、大國鋼等躍避風港", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9937907", "published": "2026-12-14", "region": "tw" }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "SpaceX的Super Heavy助推器Booster 24從德州Starbase運抵甘迺迪太空中心，是首枚預定從佛州發射的星艦助推器，將移往新的Gigabay廠房，星艦上節預計1月跟進。\n星艦第16次飛行的最早日期目前訂在12月20日，Ship 43預計載26顆Starlink V3衛星。",
+      "note": "今日相關新聞較少",
+      "items": [
+        { "title": "直播：首枚預定在佛州發射的星艦助推器在甘迺迪中心卸下運輸駁船", "one_liner": "Booster 24不含33具猛禽引擎，從Starbase經駁船運到佛州，將移往Gigabay並準備在39A發射台測試。", "source": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/", "published": "2026-12-13", "region": "intl" },
+        { "title": "星艦第16次飛行完成飛行前測試，Booster 24抵達甘迺迪中心", "one_liner": "SpaceX希望年底前完成第16次飛行，Ship 43與Booster 23已完成引擎測試，最早12月20日發射。", "source": "NASASpaceFlight.com", "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/", "published": "2026-12-13", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "加密貨幣",
+      "tier": "light",
+      "summary": "Solana上的DeFi協議Hylo遭攻擊損失約986萬美元，已向攻擊者提出10%賞金，要求48小時內歸還90%資金。\nStrategy本季回購STRC優先股花了約20.2億美元，買進比特幣僅3.78億美元，帳面約虧235億美元，Saylor則暗示可能再買進。\n《金融時報》報導，受制裁的俄羅斯公司A7在2025年的六個月內，經由錢包處理超過100億美元的USDT。",
+      "note": null,
+      "items": [
+        { "title": "Hylo在990萬美元Solana漏洞攻擊後，提供10%賞金追回資金", "one_liner": "攻擊者利用hyloSOL匯率價差，12秒內發動11筆閃電貸，協議提出若48小時內歸還90%就不追究。", "source": "Cointelegraph", "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit", "published": "2026-12-13", "region": "intl" },
+        { "title": "Saylor暗示再買比特幣，Strategy本季STRC回購突破20億美元", "one_liner": "Strategy持有約85.3萬枚比特幣，以約4.78萬美元計算，帳面虧損約235億美元。", "source": "The Block", "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068", "published": "2026-12-14", "region": "intl" },
+        { "title": "FT：受制裁的俄羅斯公司A7以莫斯科現金兌換Tether的USDT，規模達100億美元", "one_liner": "FT辨識出169個A7控制的錢包，累計收到108億美元USDT，Tether僅凍結其中6個。", "source": "The Block", "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059", "published": "2026-12-14", "region": "intl" }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    { "name": "半導體", "reason": "Megaspeed晶片轉運案與美國加強AI晶片出口管制，都牽動今天的科技與股市新聞。" },
+    { "name": "資安", "reason": "蓋茲警告每週都有網攻、《EVE Online》資料外洩、Hylo遭駭，今天多則新聞都和資安有關。" },
+    { "name": "自動駕駛", "reason": "Rivian的免手持「點對點」駕駛輔助下週開放搶先體驗，是今天科技新聞的重點之一。" },
+    { "name": "穩定幣", "reason": "FT報導A7經由USDT處理超過100億美元，凸顯穩定幣的監管議題。" }
+  ]
+}
