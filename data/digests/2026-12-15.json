@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T05:37:39+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "波士頓塞爾提克（Celtics）擊敗聖安東尼奧馬刺（Spurs），拿下球隊史上第一座 NBA 盃，戴托姆（Tatum）獲選 MVP；馬刺則在決賽中失去後衛福克斯（Fox），他因大腿後側拉傷預計缺陣三週到一個多月。\n勇士的柯瑞（Curry）復出後球隊三戰全勝，數據也顯示他是本季進攻影響力最高的球員。\n另一方面，交易季升溫，多位消息來源認為戴維斯（Anthony Davis）會在交易截止日前被交易。",
+      "note": null,
+      "items": [
+        { "title": "NBA 傳聞：塞爾提克、勇士等五隊有意戴維斯，尼克能否交易唐斯？", "one_liner": "多位聯盟消息來源認為戴維斯將在交易截止日前被交易，12 月 15 日起去年夏天簽約的自由球員也可被交易。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/nba-rumors-celtics-warriors-anthony-davis-knicks-trade-karl-anthony-towns/", "published": "2026-12-14", "region": "intl" },
+        { "title": "NBA 本週最大贏家與輸家：塞爾提克證明實力，騎士跌到谷底", "one_liner": "塞爾提克在決賽擊敗馬刺，奪下隊史首座 NBA 盃，戴托姆在決賽拿下 14 分、18 籃板、7 助攻並獲選盃賽 MVP。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/ba-biggest-winners-losers-of-the-week-celtics-cavaliers-curry-pelicans-dec-14/", "published": "2026-12-14", "region": "intl" },
+        { "title": "福克斯受傷後，馬刺將由哈珀與卡斯托撐起後場", "one_liner": "戰績 21 勝 5 敗的馬刺在決賽落敗，福克斯因大腿後側拉傷缺陣，年輕後衛哈珀（Harper）與卡斯托（Castle）將扛起重任。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/spurs-future-dylan-harper-stephon-castle-life-without-deaaron-fox/", "published": "2026-12-14", "region": "intl" },
+        { "title": "庫有引力！進攻影響力聯盟第一 數據證明 Curry 如何令隊友變更強", "one_liner": "Curry 本季進攻 EPM 排名聯盟第一，復出後勇士三戰全勝，他在場時隊友的真實命中率也多半提升。", "source": "運動視界", "url": "https://www.sportsv.net/articles/129858", "published": "2026-12-14", "region": "tw" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "法拉利（Ferrari）車隊領隊瓦瑟（Vasseur）在擔任四年後請辭，由執行長維格納（Vigna）暫代，車隊將在 2027 賽季前選出接任者。\n另一邊，紅牛（Red Bull）新風洞要到 2027 賽季更晚才會完工；麥拉倫（McLaren）則稱讚皮亞斯特里（Piastri）靠自我調整，在阿布達比拿下第二名。",
+      "note": null,
+      "items": [
+        { "title": "瓦瑟辭去法拉利 F1 車隊領隊職務", "one_liner": "法拉利宣布接受瓦瑟請辭並即刻生效，執行長維格納暫代其職務，車隊將評估接任人選。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882691/", "published": "2026-12-14", "region": "intl" },
+        { "title": "瓦瑟突然離開對法拉利意味著什麼", "one_liner": "法拉利說明是瓦瑟因個人因素主動請辭，接任者的遴選將「立即展開」，影響車隊、車手與 2027 賽季。", "source": "The Race", "url": "https://www.the-race.com/formula-1/fred-vasseur-f1-exit-bombshell-what-it-means-ferrari/", "published": "2026-12-14", "region": "intl" },
+        { "title": "梅基斯說明紅牛新風洞的時程", "one_liner": "紅牛領隊梅基斯（Mekies）表示新風洞趕不上 2027 賽車的首發規格，完工時間還無法給出日期。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/red-bulls-new-wind-tunnel-wont-be-ready-until-deep-into-2027-says-mekies/10882788/", "published": "2026-12-14", "region": "intl" },
+        { "title": "斯泰拉讚賞皮亞斯特里的自我調整帶來穩定的賽季尾聲領獎台", "one_liner": "麥拉倫領隊斯泰拉（Stella）指出，皮亞斯特里在阿布達比以一停戰術拿下第二，只落後冠軍維斯塔潘（Verstappen）1.672 秒。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/stella-on-piastri-we-got-the-oscar-that-we-knew/10882802/", "published": "2026-12-14", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "CD Projekt Red 確認《巫師 4》中的傑洛特（Geralt）不會是可操作角色，故事重心放在希里（Ciri）身上；《星際大戰：舊共和國武士》（KOTOR）重製版也不再沿用龍與地下城規則，但仍是即時搭配戰術暫停的隊伍制戰鬥。\n平台端方面，Valve 因提交量被 AI 沖垮而取消 2027 年 2 月的 Steam 新品節，另有活動 Discovery Days 想填補空缺；Xbox 則因帶粗話的《GTA6》成就被檢舉，誤停部分玩家帳號，微軟已修正並解除停權。",
+      "note": null,
+      "items": [
+        { "title": "《巫師4》確認無法操作傑洛特 部分玩家期待落空", "one_liner": "開發團隊受訪表示傑洛特不是主角，新作聚焦希里的新故事，預計 2028 年推出。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/83987/the-witcher-4-doesnt-let-you-play-as-geralt", "published": "2026-12-14", "region": "tw" },
+        { "title": "「人工策展」的 Discovery Days 活動，要填補因 AI 而取消的 2027 年 2 月 Steam 新品節空缺", "one_liner": "Valve 因 AI 使提交流程不堪負荷而取消新品節，Discovery Days 將於 2 月 22 日至 3 月 1 日在 Player.gg 舉行。", "source": "Kotaku", "url": "https://kotaku.com/human-curated-discovery-days-event-wants-to-fill-the-void-left-by-the-february-2027-steam-next-fest-canceled-due-to-ai-2001008620", "published": "2026-12-14", "region": "intl" },
+        { "title": "《星際大戰：舊共和國武士》重製版不再以 D&D 機制為基礎，但仍是隊伍制戰術戰鬥", "one_liner": "遊戲總監表示原作的 D&D 第三版規則看來已被移除，戰鬥仍是隊伍制、即時並可戰術暫停。", "source": "PC Gamer", "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/", "published": "2026-12-14", "region": "intl" },
+        { "title": "玩家獲得Xbox《GTA6》帶不雅詞彙的成就 結果反遭微軟AI封鎖", "one_liner": "成就自動分享後被他人檢舉，部分帳號遭錯誤停權；微軟表示已修正並解除相關停權。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/83984/xbox-player-banned-by-microsoft-ai-over-profane-gta-6-achievement", "published": "2026-12-14", "region": "tw" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "代理型 AI 持續升級：OpenAI 推出 Skydive，讓 ChatGPT 以語音或文字即時操作電腦，速度比舊功能快 10 倍以上；Google 的 Gemini 代理開始在美國等四國上線，DeepSeek 的開放權重模型更新則加入平行工具呼叫。\n投資面，Perplexity 完成估值 350 億美元的募資，輝達（Nvidia）大力參與。\n韓國政府另推出免費的國產「全民 AI」服務，作為外國聊天機器人的替代方案。",
+      "note": null,
+      "items": [
+        { "title": "OpenAI 推出 Skydive，讓 ChatGPT 透過即時畫面操作電腦", "one_liner": "ChatGPT 可辨識螢幕、移動游標、點擊與輸入，速度據稱比舊版電腦操作快 10 倍以上，目前在 macOS 桌面版開放。", "source": "The Decoder", "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/", "published": "2026-12-14", "region": "intl" },
+        { "title": "Google 新 Gemini 代理與 Gemini 4 Live 讓 AI 變成自主助理", "one_liner": "Gemini 代理先在美國、加拿大、澳洲與南韓上線，Live 新功能則在全球 70 多種語言推出。", "source": "The Decoder", "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/", "published": "2026-12-14", "region": "intl" },
+        { "title": "Perplexity 以 350 億美元估值募資，輝達參與", "one_liner": "執行長表示募資已完成且有輝達大力支持但未公布金額，企業客戶占營收 48%。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/", "published": "2026-12-14", "region": "intl" },
+        { "title": "DeepSeek V4.1-Flash-1214 更新以平行工具呼叫加速代理", "one_liner": "開放權重模型可同時呼叫多個工具以縮短等待，採 MIT 授權，但官方承認仍落後同級專有模型。", "source": "The Decoder", "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/", "published": "2026-12-14", "region": "intl" },
+        { "title": "韓國將推出免費國產AI服務　挑戰外國競爭者", "one_liner": "「全民AI」由政府攜手 SK 電訊、KT 與 Kakao 推出，全採韓國自研模型，預計 15 日開放使用。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612140224.aspx", "published": "2026-12-14", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "Claude Duet開放逾150國付費用戶，包含臺灣", "source": "iThome", "url": "https://www.ithome.com.tw/news/181270", "published": "2026-12-14", "region": "tw" },
+        { "title": "字節跳動 Seed3D 3.0 可生成具 4K 幾何與 8K 貼圖的 3D 物件", "source": "The Decoder", "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/", "published": "2026-12-15", "region": "intl" },
+        { "title": "醫師以每小時 500 美元的報酬打造自己的 AI 分身", "source": "MIT Technology Review", "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/", "published": "2026-12-14", "region": "intl" },
+        { "title": "Meta 秘密的 AI 書籍計畫，讓掃描器成為繼 GPU 與記憶體後的下一個硬體受害者", "source": "The Decoder", "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/", "published": "2026-12-14", "region": "intl" },
+        { "title": "OpenAI 與 NORAD 為「NORAD 追蹤聖誕老人」帶來更多節慶魔法", "source": "OpenAI", "url": "https://openai.com/index/norad-tracks-santa-2026", "published": "2026-12-15", "region": "intl" }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "蘋果（Apple）發布 27.3 版系統，重新設計的健康 App 加入蘋果智慧（Apple Intelligence）摘要的「洞察」分頁；但 Siri Recap 與 Live Rewind 兩項音訊功能沒有隨正式版推出，仍留在測試版。\n雲端服務連續出狀況：微軟 Azure 儲存服務大規模中斷，波及十多項服務，印度航空公司 IndiGo 取消逾 260 個航班；Meta 旗下 IG、臉書等也在美國一度當機，Meta 已修復並致歉。\n法院文件則揭露，Meta 在被法官認定以盜版書籍訓練 AI 可能違法後，改為大量購書掃描。",
+      "note": null,
+      "items": [
+        { "title": "蘋果表示 Siri Recap 與 Live Rewind 不會隨最新軟體更新推出", "one_liner": "27.3 更新聚焦讓 Siri 更能操作 App，並擴及 HomePod mini 2 與 iPad 相機；兩項音訊功能仍在測試版提供。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/", "published": "2026-12-14", "region": "intl" },
+        { "title": "蘋果重新設計的健康 App 隨 iOS 27.3 上線", "one_liner": "新增由蘋果智慧驅動的「洞察」分頁，以及整合睡眠、運動與代謝等資料的「長壽」分頁。", "source": "Engadget", "url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/", "published": "2026-12-14", "region": "intl" },
+        { "title": "法院文件揭露 Meta 斥資數百萬美元買書訓練 AI 的計畫", "one_liner": "「Project Vellum」計畫曾討論兩週內花最多 8,000 萬美元購買 100 萬本書，拆書脊後掃描。", "source": "Engadget", "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/", "published": "2026-12-14", "region": "intl" },
+        { "title": "微軟Azure儲存服務故障波及十多項雲端服務，全球多地受影響", "one_liner": "12 月 13 日起 Azure 儲存資源陸續無法存取，微軟初步懷疑與代理程式異常有關，多數服務已逐步復原。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181275", "published": "2026-12-14", "region": "tw" },
+        { "title": "IG與臉書一度當機　Meta致歉：技術問題已修復", "one_liner": "Meta 旗下 IG、臉書與 WhatsApp 等在美國故障，一度有逾 3 萬 2,900 名用戶通報，台灣用戶也受影響。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612140243.aspx", "published": "2026-12-14", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "ClickHouse 獲高盛投資 5 億美元，估值達 250 億美元", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/", "published": "2026-12-15", "region": "intl" },
+        { "title": "Antares Nuclear 不到 5 個月募得 9.35 億美元，AI 電力需求持續攀升", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/", "published": "2026-12-15", "region": "intl" },
+        { "title": "Claude 可為 iOS 與 Android 裝置建立小工具", "source": "Engadget", "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/", "published": "2026-12-15", "region": "intl" },
+        { "title": "Disney+ 即將加入粉絲與創作者的 TikTok 影片", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/", "published": "2026-12-15", "region": "intl" },
+        { "title": "Waymo 無人計程車表現優於最安全的人類駕駛——保險巨頭分析 2.2 億英里行駛資料", "source": "TechRadar", "url": "https://www.techradar.com/pro/waymo-robotaxis-outperform-even-the-safest-human-drivers-insurance-giant-analyzed-220-million-miles-of-driving-and-found-some-intriguing-insights", "published": "2026-12-15", "region": "intl" }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "美國在佛羅里達主持 G20 峰會，川普表示將討論貿易、戰爭與和平，並與習近平談超級智慧的規範；俄羅斯外長拉夫羅夫出席、烏克蘭未受邀，普廷（Putin）以視訊發言稱這不是入侵，而是自決權問題。俄軍同時證實，耶誕與新年假期期間將在烏克蘭停火。\n中國甘肅發生強震，至少 62 人死亡，搜救大致完成。\n以色列新政府則批准成立獨立的國家調查委員會，調查 2023 年 10 月 7 日攻擊前的失職，此前納坦雅胡多年拒絕成立。",
+      "note": null,
+      "items": [
+        { "title": "川普稱G20將討論貿易、戰爭與和平　與習近平談AI", "one_liner": "川普在開幕致詞說將與習近平討論超級智慧是否該有規範，並稱俄烏雙方都有意達成協議。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612150005.aspx", "published": "2026-12-15", "region": "tw" },
+        { "title": "普廷在 G20 演說中否認俄羅斯「入侵」烏克蘭", "one_liner": "普廷在佛州多羅（Doral）舉行的 G20 以視訊發言，稱近五年的戰爭是關於人民的自決權。", "source": "France 24", "url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20", "published": "2026-12-15", "region": "intl" },
+        { "title": "俄軍證實　耶誕與新年假期將在烏克蘭停火", "one_liner": "俄羅斯國防部表示假期期間所有砲擊、飛彈與空襲都將全面暫停。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612140275.aspx", "published": "2026-12-14", "region": "tw" },
+        { "title": "中國西北強震至少 62 人死亡，救援行動大致完成", "one_liner": "甘肅白銀地區的規模強震造成石造房屋倒塌、逾 120 人受傷，官方稱已救出 73 人、疏散 455 人。", "source": "NPR", "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china", "published": "2026-12-14", "region": "intl" },
+        { "title": "與納坦雅胡決裂，以色列新政府啟動 10 月 7 日調查", "one_liner": "新政府批准設立獨立國家調查委員會，調查 2023 年 10 月 7 日哈瑪斯攻擊前的情報與安全失誤。", "source": "NPR", "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry", "published": "2026-12-14", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "歐盟的卡拉斯（Kallas）將前往以色列，與新政府商討可能的關係重設", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset", "published": "2026-12-15", "region": "intl" },
+        { "title": "巴西原住民領袖拉奧尼（Raoni）守護亞馬遜、將抗爭帶向全球，享壽 94 歲", "source": "NPR", "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies", "published": "2026-12-15", "region": "intl" },
+        { "title": "黎巴嫩法官就貝魯特港爆炸案採取行動：誰可能需負責？", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible", "published": "2026-12-15", "region": "intl" },
+        { "title": "中國移民梁傑財紐約遇害 17歲青少年被控謀殺不認罪", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612150006.aspx", "published": "2026-12-15", "region": "tw" },
+        { "title": "加拿大總理卡尼倡議經濟自主 與印度完成全面貿易協定談判", "source": "公視新聞", "url": "https://news.pts.org.tw/article/840005", "published": "2026-12-14", "region": "tw" }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "台股週一收 37,028 點、漲 213 點，日 K 連四黑；外資轉為買超 249 億元，終止連六賣，資安族群有十檔漲停。法人短線觀察區間在 35,442 至 40,000 點，本週盯美國物價、各國央行會議與甲骨文、美光財報。\n美股早盤，那斯達克指數一度漲 1.2%。今年以來價值股大幅勝過成長股，羅素 1000 價值股指數漲 18%，成長股指數下跌 9.8%，領先幅度為 2000 年以來最大。\n另外，川普的經濟顧問哈塞特（Hassett）來信稱，司法部沒有針對聯準會理事庫克（Cook）的刑事調查。",
+      "note": null,
+      "items": [
+        { "title": "台股外資轉買終止連六賣 緩解破底危機 後市盯五指標", "one_liner": "外資買超 249 億元，大盤收 37,028 點、漲 213 點，法人預期短線在 35,442 至 40,000 點震盪。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9940068", "published": "2026-12-15", "region": "tw" },
+        { "title": "《台股盤後》收漲213點、重返37K，惟日K連四黑", "one_liner": "資訊服務類股漲 5.64%，安碁資訊、中華資安等十檔資安股漲停，記憶體相關的南亞科則下跌逾 5%。", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5eae615e-a3ca-4eef-8237-4b0a26bbf368", "published": "2026-12-14", "region": "tw" },
+        { "title": "市場關注G20峰會　美股早盤走高那指勁揚1.2%", "one_liner": "開盤約 15 分鐘，道瓊小漲 0.1%、標普 500 漲 0.7%、那斯達克漲 1.2%。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612140286.aspx", "published": "2026-12-14", "region": "tw" },
+        { "title": "AI股跌勢慘烈 價值股領先幅度創26年之最", "one_liner": "AI 基礎設施投資放緩、聯準會釋出升息訊號，資金轉向價值股，但兩類股的預估本益比已相去不遠。", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3eacf8fe-ce50-4bc2-b8bf-d3d377cc6b7a", "published": "2026-12-14", "region": "tw" },
+        { "title": "庫克聽證會前夕才揭露：司法部沒有針對她的案件", "one_liner": "哈塞特致函庫克律師稱無司法部刑事調查，律師回應若連合理依據都沒有，更無法定「事由」可免職。", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html", "published": "2026-12-14", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "《日股》AI/半導體股買盤回流，日經收漲1.94%", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4a24ddd4-d1ab-4987-88e8-dc743237b3cb", "published": "2026-12-14", "region": "tw" },
+        { "title": "AI晶片融資激增+抵押品折舊快 FT：景氣反轉不妙", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=30452e9c-6916-4485-920c-7f51baaaf0e3", "published": "2026-12-14", "region": "tw" },
+        { "title": "記憶體價格恐提前轉跌 韓券商下修三星目標價", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0af830b0-3e32-4861-842d-ab6ea0f04358", "published": "2026-12-14", "region": "tw" },
+        { "title": "9大投行看旺美股 標普500指數2027年底有望大漲20%", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612140271.aspx", "published": "2026-12-14", "region": "tw" },
+        { "title": "印度 11 月零售通膨升至 6.17%，低於預期", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html", "published": "2026-12-14", "region": "intl" }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "SpaceX 把預計 2027 年初在佛羅里達發射的超重型助推器（Super Heavy）運抵甘迺迪太空中心的新設施，準備進行發射前測試。\n財報方面，SpaceX 第三季營收 146 億美元；聯邦通訊委員會（FCC）已核准最多 100 萬顆軌道資料中心衛星的星座，AST SpaceMobile 的衛星則在等別家公司的火箭。",
+      "note": "今日相關新聞較少",
+      "items": [
+        { "title": "SpaceX 的星艦超重型助推器抵達佛羅里達，準備發射前測試", "one_liner": "24 號助推器經駁船從德州運抵甘迺迪太空中心，目標是 2027 年初在佛州發射。", "source": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/", "published": "2026-12-14", "region": "intl" },
+        { "title": "SpaceX 獲 FCC 核准 100 萬顆衛星，AST SpaceMobile 卻缺火箭", "one_liner": "SpaceX 第三季發射 35 次、營收 146 億美元；AST 已完成的衛星仍在卡納維爾角等待他人的發射時程。", "source": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/12/14/spacex-wins-fcc-nod-for-1m-satellites-ast-spacemobile-runs-out-of-rockets", "published": "2026-12-14", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "加密貨幣",
+      "tier": "light",
+      "summary": "比特幣週一早盤跌破 4.7 萬美元，盤中低點 46,660 美元；上週收在 47,568 美元，是自 10 月初以來首次週線收漲，終止九週連跌。市場等待央行決策與美國通膨數據，多頭平倉與槓桿減少也壓抑反彈。",
+      "note": "今日相關新聞較少",
+      "items": [
+        { "title": "比特幣在週線收漲後跌破 4.7 萬美元", "one_liner": "上週收 47,568 美元、漲 2.5%，終止九週連跌，但週一早盤回落至 46,660 美元，交易員等待央行決策與通膨數據。", "source": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-back-below-47000", "published": "2026-12-14", "region": "intl" },
+        { "title": "比特幣為何下跌，能否重回 5 萬美元？", "one_liner": "比特幣下跌 2.31% 至約 47,308 美元，Binance 未平倉量較高點 150 億美元下降 62%，有分析師設想站穩 5 萬美元後目標 6.45 萬美元。", "source": "crypto.news", "url": "https://crypto.news/why-bitcoin-price-down-open-interest-capitulation/", "published": "2026-12-14", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "資安",
+      "tier": "light",
+      "summary": "美國政府網站與軍方成為攻擊目標：TechCrunch 報導，駭客利用微軟網頁伺服器漏洞 NemesIIS，以 AI 駭客工具 Artex 攻擊至少 80 個政府系統；網路司令部據報兩個內部網路遭入侵，五角大廈也因程式碼庫外洩密碼而暫停多個軟體平台。\n另一方面，中國駭客組織 Plume Castle 在 Citrix NetScaler 植入開機啟動工具建立長期存取，前端建置工具 Vite 的重大漏洞也已遭積極利用。",
+      "note": null,
+      "items": [
+        { "title": "AI 主導的新一波攻擊襲擊數十個美國政府網站", "one_liner": "微軟 12 月 8 日已發布緊急修補，但駭客在漏洞揭露後數小時內就大規模利用，至少 80 個政府系統受攻擊。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/", "published": "2026-12-14", "region": "intl" },
+        { "title": "美國網路司令部傳出兩個內部網路遭駭客入侵，五角大廈軟體供應鏈亦遭鎖定", "one_liner": "報導稱疑為中國政府支持的駭客所為；國防部另於 12 月 4 日因暴露的密碼與金鑰暫停多個軟體工程平台。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181278", "published": "2026-12-14", "region": "tw" },
+        { "title": "中國駭客於北美和歐洲從事網路間諜活動，在Citrix NetScaler植入惡意開機啟動工具建立長期存取管道", "one_liner": "Google 指出 Plume Castle 以 FlashHill 與 ColdStart 長期潛伏，光靠修補漏洞與重啟設備難以清除。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181276", "published": "2026-12-14", "region": "tw" },
+        { "title": "前端建置工具Vite重大漏洞遭積極利用", "one_liner": "CISA 把嚴重度 9.1 的 CVE-2026-140097 列入已知遭利用漏洞名單，可能導致遠端執行任意程式碼。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181273", "published": "2026-12-14", "region": "tw" }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    { "name": "半導體", "reason": "今天台股盤後報導提到台積電上漲、南亞科因記憶體前景傳鬆動而下跌，晶片族群走勢分歧。" },
+    { "name": "美中關係", "reason": "川普在 G20 峰會表示將與習近平討論超級智慧規範與煉油協議，值得持續追蹤。" },
+    { "name": "能源與油價", "reason": "今天台股報導指出油價重挫拖累塑化股，也讓航空股受惠。" },
+    { "name": "機器人", "reason": "經濟日報提到法人建議留意 AI、資安、機器人與金融股的類股輪動。" }
+  ]
+}
