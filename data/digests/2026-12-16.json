@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T05:37:48+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "灰熊作客擊敗勇士，勇士的柯瑞（Stephen Curry）拿下 40 分仍落敗，灰熊的寇沃德（Cedric Coward）則創生涯得分新高。\n12 月 15 日起，多數夏天簽約的球員開放交易，交易截止日是 2 月 11 日，連敗的騎士成為傳聞焦點。\n獨行俠的弗拉格（Cooper Flagg）本季第二年進步幅度超出預期；2027 年明星賽沿用三隊循環賽制。",
+      "note": null,
+      "items": [
+        { "title": "Curry 空砍 40 分，Coward 生涯新高領灰熊勝", "one_liner": "勇士作客灰熊，Curry 拿下 40 分仍落敗，灰熊的 Cedric Coward 繳出生涯單場得分新高。", "source": "運動視界", "url": "https://www.sportsv.net/articles/129859", "published": "2026-12-15", "region": "tw" },
+        { "title": "NBA 傳聞：尼克、金塊準備出手，溜馬按兵不動，騎士怎麼了？", "one_liner": "12 月 15 日起大批球員可被交易，距離 2 月 11 日截止日還有時間；騎士 10 勝 15 敗排東區第九，連敗後成為傳聞焦點。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/nba-rumors-knicks-nuggets-pacers-cavaliers/", "published": "2026-12-16", "region": "intl" },
+        { "title": "第二年就像明星：Cooper Flagg 習慣不舒服的感覺", "one_liner": "獨行俠的 Flagg 本季 23 場平均 25.7 分、7.2 助攻、6.6 籃板，表現比外界預期更大幅進步。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-sophomore-season-comfortability/", "published": "2026-12-16", "region": "intl" },
+        { "title": "2027 年 NBA 明星賽賽制：美國隊對世界隊再度登場，採三隊循環賽", "one_liner": "聯盟確認明星賽沿用去年的三隊賽制，兩支美國隊加一支世界隊，每隊八人，每場 12 分鐘。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-format-rules/", "published": "2026-12-15", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "法拉利車隊代表瓦瑟（Fred Vasseur）請辭，漢米爾頓（Lewis Hamilton）發文感謝他在 F3、GP2 時期的栽培，也是他把自己帶到法拉利。\n凱迪拉克（Cadillac）車隊兩名高層離隊，團隊負責人持續改組；紅牛的藍比亞斯（Gianpiero Lambiase）則確定 2027 年 7 月 1 日轉任麥拉倫首席賽車官。\n諾里斯（Lando Norris）說奪冠後自我懷疑減少。",
+      "note": null,
+      "items": [
+        { "title": "凱迪拉克 F1 持續改組，Hynes 與 Symonds 離隊", "one_liner": "首席賽車官 Marc Hynes 和執行工程顧問 Pat Symonds 都已離開凱迪拉克，車隊負責人 Budkowski 正逐步換上自己的班底。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/", "published": "2026-12-16", "region": "intl" },
+        { "title": "漢米爾頓、勒克萊爾回應瓦瑟離開法拉利", "one_liner": "漢米爾頓發文感謝瓦瑟，提到二十多年前曾在他的車隊拿下 F3 歐洲系列賽與 GP2 冠軍，也是他把自己帶進法拉利。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/", "published": "2026-12-16", "region": "intl" },
+        { "title": "麥拉倫公布藍比亞斯的上任日期", "one_liner": "藍比亞斯與紅牛的離職休假期結束後，將於 2027 年 7 月 1 日起擔任麥拉倫首席賽車官。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/", "published": "2026-12-16", "region": "intl" },
+        { "title": "諾里斯：奪冠之後，我的低潮沒那麼低了", "one_liner": "諾里斯說首座世界冠軍增強了自信、減少自我懷疑，並稱 2026 年是自己最好的一年，雖然最終排名第四。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/lando-norris-reveals-how-f1-title-boosted-his-confidence-my-lows-are-not-as-low-/10882977/", "published": "2026-12-15", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "任天堂宣布 2027 年 1 月 7 日播出《密特羅德 絕境嗜生》專場 Direct，遊戲預定 1 月 28 日登上 Switch 2。\n《深淵傳奇 重響》的開發團隊說明台詞全數重寫、動作由《緋紅結繫》團隊操刀。\nXbox Labs 推出第一個專案，用 Rust 重寫 PC 版 Xbox 應用程式；Roblox 則開始測試手機遊戲的前置影片廣告，開發者表達不滿。",
+      "note": null,
+      "items": [
+        { "title": "《密特羅德 絕境嗜生》專場 Direct 2027 年 1 月 7 日登場", "one_liner": "任天堂宣布台灣時間 2027 年 1 月 7 日晚間 10 點播出約 15 分鐘的節目，遊戲預定 1 月 28 日在 Switch 2 發售。", "source": "巴哈姆特 GNN", "url": "https://gnn.gamer.com.tw/detail.php?sn=316879", "published": "2026-12-15", "region": "tw" },
+        { "title": "《深淵傳奇 重響》台詞全數重寫，動作由《緋紅結繫》團隊操刀", "one_liner": "原版核心成員說明，新作不沿用 2005 年原版文本，所有台詞重新撰寫，並預定 2027 年在多平台推出。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84019/tales-of-the-abyss-reprise-developer-interview-story-action", "published": "2026-12-16", "region": "tw" },
+        { "title": "Xbox Labs 首個專案是更快的 PC 應用程式，宣稱初始載入最多快 60%", "one_liner": "新版 Xbox PC 應用程式改用 Rust 重寫，微軟宣稱初始載入時間最多縮短 60%，記憶體用量也更低。", "source": "PC Gamer", "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/", "published": "2026-12-16", "region": "intl" },
+        { "title": "Roblox 強制在手機遊戲加入廣告，開發者怒了", "one_liner": "Roblox 開始對少數手機玩家測試免費遊戲的前置影片廣告，五秒後可略過，開發者無法選擇退出而不滿。", "source": "Kotaku", "url": "https://kotaku.com/roblox-is-forcing-ads-into-mobile-games-and-devs-are-furious-i-dont-want-this-crap-2001009394", "published": "2026-12-16", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "Anthropic 開放用戶用自然語言打造手機主畫面小工具；DeepSeek 推出強化電腦操作與長任務能力的新版模型，API 價格不變。\n英國競爭主管機關要求 Meta 讓第三方 AI 代理程式使用 WhatsApp。另一方面，資安業者揭露新病毒 AI-Hulud，專門竄改 AI 程式設計代理人讀取的設定檔來擴散。\n輝達則據報暫停部分 AI 晶片對中國出貨。",
+      "note": null,
+      "items": [
+        { "title": "Anthropic 開放用戶以 Claude 自製手機主畫面小工具", "one_liner": "用戶可用自然語言描述小工具，Claude 就能生成，目前以測試版開放給 Pro、Max 及 Ultra 方案，支援 iOS 與 Android。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181321", "published": "2026-12-15", "region": "tw" },
+        { "title": "DeepSeek 更新 V4.1 Flash 模型，強化自主電腦操作", "one_liner": "新版 DeepSeek-V4.1-Flash-1214 的 OSWorld 離線任務得分由 74.9 升到 83.3，API 呼叫方式與價格不變。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181305", "published": "2026-12-15", "region": "tw" },
+        { "title": "英國 CMA 要求 WhatsApp 開放其他 AI 代理程式", "one_liner": "英國競爭暨市場管理局（CMA）要求 Meta 允許第三方 AI 代理程式使用 WhatsApp，起因是 Instinct 被限制後須停止服務。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/", "published": "2026-12-15", "region": "intl" },
+        { "title": "新型網路攻擊鎖定 AI 程式設計代理人", "one_liner": "Air Security 揭露自我複製的「AI-Hulud」，竄改 Agents.md 等設定檔散播，目前已波及 385 個程式庫、50 個帳號。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/", "published": "2026-12-16", "region": "intl" },
+        { "title": "傳輝達暫停對中國出貨 AI 晶片", "one_liner": "據報導，輝達（Nvidia）暫停部分原本合規的 AI 晶片對中出貨，外界推測與執行長黃仁勳涉嫌轉運晶片的調查有關。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/", "published": "2026-12-15", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "Google 讓免費版 Gemini Mac 用戶使用背景電腦操作", "source": "The Decoder", "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/", "published": "2026-12-16", "region": "intl" },
+        { "title": "Claude Enterprise 新增自動模型路由，在 Haiku、Sonnet 與 Opus 間挑選", "source": "The Decoder", "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/", "published": "2026-12-15", "region": "intl" },
+        { "title": "可靈 AI 推出 Kling 4.5 預覽版，一次生成 45 秒影片", "source": "The Decoder", "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/", "published": "2026-12-16", "region": "intl" },
+        { "title": "OpenAI：企業用 AI 愈來愈多，但領先者差距持續拉大", "source": "The Decoder", "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/", "published": "2026-12-16", "region": "intl" },
+        { "title": "Perplexity：強模型搭配便宜模型，在代理任務上勝過自動路由", "source": "The Decoder", "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/", "published": "2026-12-15", "region": "intl" }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "蘋果一天內有三則消息：27.3 版更新讓 Siri AI 支援繁體中文，智慧手錶的「Siri 摘要」與「即時回溯」因隱私疑慮無限期延後，休士頓工廠組裝的 Mac mini 也開始出貨，首批下週送達美國顧客。\n歐盟成員國投票通過特斯拉的輔助駕駛軟體，待執委會公布核准後開始推送。\n亞馬遜把 30 分鐘到貨服務 Amazon Now 擴大到超過 300 個美國城鎮。",
+      "note": null,
+      "items": [
+        { "title": "蘋果推 27.3 版更新，Siri AI 支援繁體中文", "one_liner": "Siri AI 新增繁體中文等四種語言，可整合行事曆、訊息、郵件等原生 App，更新也重新設計「健康」App。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612150026.aspx", "published": "2026-12-15", "region": "tw" },
+        { "title": "蘋果因隱私疑慮，無限期延後部分 AI 智慧手錶功能", "one_liner": "「Siri 摘要」與「即時回溯」可聆聽對話並產生摘要或逐字稿，蘋果延後推出，但仍保留在測試版。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612150098.aspx", "published": "2026-12-15", "region": "tw" },
+        { "title": "蘋果開始出貨休士頓廠組裝的 Mac mini", "one_liner": "蘋果說德州休士頓廠已開始出貨 Mac mini，首批產品下週起送到美國顧客手上。", "source": "Engadget", "url": "https://www.engadget.com/2346689/apple-starts-shipping-mac-minis-assembled-at-its-houston-campus/", "published": "2026-12-15", "region": "intl" },
+        { "title": "特斯拉取得歐盟全面銷售輔助駕駛軟體的綠燈", "one_liner": "歐盟成員國投票通過特斯拉的先進駕駛輔助系統，特斯拉表示等執委會公布核准後就開始向客戶推送。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/", "published": "2026-12-16", "region": "intl" },
+        { "title": "亞馬遜將 30 分鐘到貨擴大到 300 多個城鎮", "one_liner": "Amazon Now 在假期前擴大到全美超過 300 個城鎮，商品涵蓋日用品、玩具、美妝及酒類。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/", "published": "2026-12-15", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "紐約時報與 Google 達成 AI 內容合作", "source": "Engadget", "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/", "published": "2026-12-16", "region": "intl" },
+        { "title": "蘋果讓開發者可提供群組訂閱，擴大 App Store 商業模式", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/", "published": "2026-12-16", "region": "intl" },
+        { "title": "Spotify 擴大有聲書方案：30 小時加購與無限收聽書庫", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/", "published": "2026-12-16", "region": "intl" },
+        { "title": "無人駕駛卡車開始在德州運送宜家家居家具", "source": "TechRadar", "url": "https://www.techradar.com/transport/hybrid-electric-vehicles/driverless-trucks-are-now-hauling-ikea-furniture-across-texas-kodiaks-semi-starts-regular-219-mile-journey-with-nobody-behind-the-wheel", "published": "2026-12-16", "region": "intl" },
+        { "title": "甲骨文 AI 雲端訂單積壓量受美國晶片管制衝擊", "source": "The Register", "url": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690", "published": "2026-12-16", "region": "intl" }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "G20 領袖峰會在邁阿密落幕，川普把自己放在會議中心，討論烏克蘭戰事、AI 與貿易；與會領袖在關稅與烏克蘭議題上與川普唱反調，川普則在場邊與印度、越南簽下貿易協議，並預計與習近平會面。\n俄烏首批各交換 500 名戰俘，是近五年戰爭中規模最大的交換。\n印度西孟加拉邦煤礦爆炸，50 多名工人受困。澳洲超市伍爾沃斯遭網攻，貨架與線上購物受影響。",
+      "note": null,
+      "items": [
+        { "title": "川普把自己放在邁阿密 G20 的中心", "one_liner": "G20 在川普的度假村落幕，議題包含烏克蘭戰事、AI 與貿易，川普預計稍後與習近平單獨會面，這是兩人今年第四次見面。", "source": "NPR", "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways", "published": "2026-12-16", "region": "intl" },
+        { "title": "G20 聚焦關稅、AI 風險，「川習四會」本週三登場", "one_liner": "多國領袖在全體會議上與川普唱反調，川普在場邊與印度、越南簽貿易協議，英相也警告 AI 可能因重大事件而失去公眾信任。", "source": "公視新聞", "url": "https://news.pts.org.tw/article/840193", "published": "2026-12-15", "region": "tw" },
+        { "title": "俄烏各交換 500 名戰俘，大規模交換第一階段", "one_liner": "俄烏雙方確認各交換 500 名戰俘，為近五年戰爭中規模最大的交換首階段，由川普居中促成。", "source": "France 24", "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says", "published": "2026-12-15", "region": "intl" },
+        { "title": "印度救援人員搶救礦爆後受困地下的數十人", "one_liner": "西孟加拉邦煤礦週日爆炸，50 多名工人疑受困，救援隊已恢復部分通風並設法抵達爆炸的第 32 層。", "source": "NPR", "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast", "published": "2026-12-15", "region": "intl" },
+        { "title": "澳洲超市巨頭遭網攻，肉品蔬果牛奶供應中斷", "one_liner": "伍爾沃斯（Woolworths）遭駭，部分生鮮貨架空空如也，線上購物仍無法使用，上週還有約 1,400 萬筆顧客資料外洩。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612150175.aspx", "published": "2026-12-15", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "澤倫斯基說，若俄羅斯結束戰爭，他願意下台", "source": "France 24", "url": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war", "published": "2026-12-16", "region": "intl" },
+        { "title": "川普將從 1 月 19 日起就 BBC 誹謗訴訟接受取證", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss", "published": "2026-12-16", "region": "intl" },
+        { "title": "法國提議禁止兒童使用社群媒體", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children?traffic_source=rss", "published": "2026-12-16", "region": "intl" },
+        { "title": "Meta 因網路廣告做法遭法國監管機關罰款 2.75 億歐元", "source": "France 24", "url": "https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices", "published": "2026-12-15", "region": "intl" },
+        { "title": "甘肅強震搜救工作結束，逾七千災民房屋倒塌暫安置", "source": "公視新聞", "url": "https://news.pts.org.tw/article/840200", "published": "2026-12-15", "region": "tw" }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "台股 15 日受聯準會偏鷹、新台幣走貶與 AI 融資疑慮夾擊，收 36,102 點、跌 926 點，台積電收 2,000 元；法人關注今日前波低點 35,442 點能否守住。\n美國 11 月生產者物價指數月減 0.1%，但核心上升 0.4%，高於預期。\n中國 11 月經濟指標不如預期，前 11 個月固定資產投資年減 8.9%。國泰金則把台灣 2026 年經濟成長率預測上修至 13.1%。",
+      "note": null,
+      "items": [
+        { "title": "《台股盤後》下挫 926 點，暫守 3 萬 6 關卡", "one_liner": "加權指數收 36,102 點，跌 2.5%，台積電收 2,000 元、下跌 2.44%，三大法人合計賣超約 298 億元。", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=06092f63-3e6b-4228-a306-f9150633907b", "published": "2026-12-15", "region": "tw" },
+        { "title": "台股三大利空夾擊，面臨 35,442 多空攤牌點", "one_liner": "法人推演兩情境：守住前波低點，最快週五反彈；若跌破，下檔支撐看兩年線約 31,968 點。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9942361", "published": "2026-12-16", "region": "tw" },
+        { "title": "11 月批發物價月減 0.1%，但核心上升 0.4%", "one_liner": "美國 11 月生產者物價指數受汽油價格下跌拖累，核心指數則高於預期的 0.2%，年增率為 5.7%。", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html", "published": "2026-12-15", "region": "intl" },
+        { "title": "中國經濟 11 月持續疲弱，多項指標不如預期", "one_liner": "前 11 個月固定資產投資年減 8.9%，零售銷售年增 0.5%、工業產出年增 4.6%，都低於預期。", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html", "published": "2026-12-15", "region": "intl" },
+        { "title": "國泰金上修台灣經濟成長率預測至 13.1%，估央行 17 日升息半碼", "one_liner": "國泰金把 2026 年預測由 11.6% 上修至 13.1%，並預期央行 17 日理監事會可能升息半碼。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612150210.aspx", "published": "2026-12-15", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "道瓊與那斯達克 2026 年轉為下跌，賣方掌控美股", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories", "published": "2026-12-16", "region": "intl" },
+        { "title": "那斯達克 100 指數出現「死亡交叉」，科技股警訊", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories", "published": "2026-12-16", "region": "intl" },
+        { "title": "美光財報將讓記憶體晶片的新爭論浮上檯面，景氣下滑疑慮升溫", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff?mod=mw_rss_topstories", "published": "2026-12-16", "region": "intl" },
+        { "title": "台積電股價滑落閃見 1 字頭，收盤驚險守住 2,000 元大關", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9942395", "published": "2026-12-16", "region": "tw" },
+        { "title": "艾克曼不買輝達：低本益比恐是警訊，木頭姊續賣", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2c6b71ed-59a9-4b1c-8c15-16e2bec21d84&utm_source=963718571859165796372657186666&utm_medium=RSS", "published": "2026-12-15", "region": "tw" }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "NASA 的羅曼太空望遠鏡（Nancy Grace Roman Space Telescope）已抵達日地第二拉格朗日點（L2），距離地球約 150 萬公里，位置有穩定的光學表現，也有助於觀測紅外線宇宙。\n哈薩克成為第 79 個簽署《阿提米絲協定》的國家，該國是俄羅斯營運的拜科努爾發射場所在地。",
+      "note": "今日相關新聞較少",
+      "items": [
+        { "title": "NASA 新一代羅曼太空望遠鏡抵達軌道定位點", "one_liner": "羅曼望遠鏡 12 月 8 日抵達 L2，距地球約 150 萬公里，那裡有穩定的光學條件與廣闊視野，適合觀測紅外線宇宙。", "source": "Space.com", "url": "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos", "published": "2026-12-16", "region": "intl" },
+        { "title": "拜科努爾所在的哈薩克簽署美國主導的《阿提米絲協定》", "one_liner": "哈薩克 12 月 13 日成為第 79 個簽署國，NASA 局長說明這是歡迎該國加入探索月球的聯盟。", "source": "Space.com", "url": "https://www.space.com/space-exploration/artemis/kazakhstan-home-of-baikonur-cosmodrome-signs-us-led-artemis-accords-for-moon-exploration", "published": "2026-12-15", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "加密貨幣",
+      "tier": "light",
+      "summary": "比特幣在科技股賣壓蔓延到亞洲後跌破 4.5 萬美元，一度約 44,111 美元，24 小時下跌 7.5%。\n區塊鏈安全公司 CertiK 統計，2026 年加密貨幣遭竊損失達創紀錄的 96 億美元，其中 10 月底 Binance 遭駭就占 64 億美元。\n英格蘭銀行公布英鎊穩定幣最終條款；以太坊則測試加快質押退出，約 20 億美元的 ETH 正排隊等待提領。",
+      "note": null,
+      "items": [
+        { "title": "科技股賣壓蔓延亞洲，比特幣跌破 4.5 萬美元", "one_liner": "比特幣一度跌到 43,650 美元，較上週高點 50,833 美元回落逾 13%，分析師認為仍處下跌趨勢。", "source": "Cointelegraph", "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia", "published": "2026-12-15", "region": "intl" },
+        { "title": "CertiK：2026 年駭客盜走創紀錄的 96 億美元", "one_liner": "今年 850 起安全事件造成 96 億美元損失，比去年增加 149%，約 34.1 億美元已被凍結或追回。", "source": "Cointelegraph", "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik", "published": "2026-12-15", "region": "intl" },
+        { "title": "英格蘭銀行公布英鎊穩定幣最終條款", "one_liner": "發行方須把至少 30% 儲備存放在央行無息帳戶，每種穩定幣暫定發行上限為 400 億英鎊，規則生效日期尚未公布。", "source": "Cointelegraph", "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins", "published": "2026-12-16", "region": "intl" },
+        { "title": "以太坊測試更快的質押退出，20 億美元 ETH 等待提領", "one_liner": "開發者在 Hoodi 測試網啟動 Glamsterdam 升級，退出佇列約 137 萬枚 ETH，預估等待 26 天，目標 2027 年 1 月 26 日上主網。", "source": "Cointelegraph", "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal", "published": "2026-12-16", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "資安",
+      "tier": "light",
+      "summary": "微軟 IIS 軟體的漏洞被快速利用：路透社檢視資料指出，NASA、能源部、專利局等近 80 個美國政府機關遭入侵；ESET 則發現蠕蟲 NemesIIS Autohunt 自動尋找並感染面向網際網路的 IIS 伺服器。\nMetLife 證實 11 月網攻導致美國團體福利入口網站資料外洩。\n電子郵件軟體 Mailbird 的官方下載與更新被植入惡意程式，公司建議部分 Windows 用戶重灌系統。",
+      "note": null,
+      "items": [
+        { "title": "微軟 IIS 漏洞遭利用，NASA 等近 80 美國政府機關遭入侵", "one_liner": "路透社檢視資料發現，NASA、能源部、專利局等機關在漏洞曝光後遭 AI 輔助的駭客攻擊，駭客資料顯示曾自 NASA 竊取登入憑證。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612150158.aspx", "published": "2026-12-15", "region": "tw" },
+        { "title": "NemesIIS 蠕蟲上線，獵殺並感染未修補的微軟 IIS 伺服器", "one_liner": "ESET 說蠕蟲會自動發現並感染伺服器，目前看到數十個實例及 48 台脆弱伺服器上的 91 個 web shell，部分案例會安裝門羅幣挖礦程式。", "source": "The Register", "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807", "published": "2026-12-16", "region": "intl" },
+        { "title": "MetLife 證實 11 月網路攻擊造成資料外洩", "one_liner": "MetLife 向美國證管會表示，11 月 18 日的攻擊使美國團體福利入口網站內的資訊外洩，但不影響理賠，竊取了哪些資料尚不清楚。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/", "published": "2026-12-15", "region": "intl" },
+        { "title": "Mailbird 官方下載被植入惡意程式，要求部分用戶重灌 Windows", "one_liner": "Mailbird Next 4.38.2 版的 Windows x64 安裝與更新套件遭竄改，Mac 與手機用戶未受影響，新版 4.39.1 會自動檢查並清除惡意程式。", "source": "The Register", "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702", "published": "2026-12-16", "region": "intl" }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    { "name": "半導體", "reason": "輝達暫停對中出貨、台積電股價失守又守住 2,000 元，半導體供應鏈是今天股市與 AI 新聞的共同主角。" },
+    { "name": "穩定幣", "reason": "英格蘭銀行今天公布英鎊穩定幣最終條款，與加密貨幣和金融監管都有關。" },
+    { "name": "自動駕駛", "reason": "歐盟成員國通過特斯拉輔助駕駛軟體，無人駕駛卡車也已開始在德州運貨。" },
+    { "name": "貿易與關稅", "reason": "G20 場邊印度、越南與美國簽下貿易協議，領袖們也在關稅議題上與川普出現分歧。" }
+  ]
+}
