@@ -1,0 +1,570 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T05:37:36+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "金塊同意把高登送到快艇，換回八村壘、鄧恩和瓊斯。\n暴龍的雷納德因左膝持續腫脹動了關節鏡手術，無限期缺陣。\n東契奇傷癒復出，首節就拿下 31 分，湖人以 121 比 118 贏過灰狼。\nNBA 球團老闆預計下週表決，要在拉斯維加斯和西雅圖擴編，目標 2029-30 賽季加入。",
+      "note": null,
+      "items": [
+        {
+          "title": "金塊同意將高登交易到快艇，換回八村壘等 3 將",
+          "one_liner": "美聯社引知情人士說，快艇送出八村壘、鄧恩和瓊斯，另外還會拿到納吉與兩個選秀權。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aspt/202612170129.aspx",
+          "published": "2026-12-17",
+          "region": "tw"
+        },
+        {
+          "title": "雷納德動膝蓋手術，何時復出未定",
+          "one_liner": "雷納德本季只出賽兩場，保守治療後膝蓋仍腫脹，球團說明年全明星賽後再更新，預期例行賽結束前能回來。",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/kawhi-leonard-injury-update-raptors-knee-surgery/",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "東契奇首節轟 31 分，刷新湖人隊史紀錄",
+          "one_liner": "他因小腿挫傷缺陣 10 天，復出首戰第一節投進 7 顆三分，湖人 121 比 118 擊敗灰狼。",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/luka-doncic-first-quarter-lakers-record-kobe-bryant-timberwolves/",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "ESPN：NBA 將在拉斯維加斯、西雅圖擴編",
+          "one_liner": "報導說各隊老闆下週將表決拉斯維加斯擴編案，西雅圖的交易細節預計明年初敲定，新軍目標 2029-30 賽季登場。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aspt/202612170014.aspx",
+          "published": "2026-12-17",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "法拉利車隊領隊 Vasseur 12 月 14 日請辭，由執行長 Vigna 暫代，Elkann 當面向約 40 名部門主管喊話要拿下勝利。\n雷諾想先買回 Otro Capital 持有的 Alpine 股權再轉賣。\nCadillac 說 Herta 還沒準備好，他拒絕了 2027 年的備援車手職位，改去 Penske 參加印地 500。",
+      "note": null,
+      "items": [
+        {
+          "title": "Elkann 在 Vasseur 離職宣布時對資深員工嚴正喊話",
+          "one_liner": "Vasseur 在阿布達比站後決定離開，在廠內當面告知約 40 名主管，Elkann 要求大家提升水準、法拉利只能追求勝利。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/john-elkann-delivers-punchy-warning-as-fred-vasseur-resigns-in-front-of-40-senior-staff/10883052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "published": "2026-12-17",
+          "region": "intl"
+        },
+        {
+          "title": "從 Vasseur 閃辭看法拉利的權力失衡",
+          "one_liner": "文章說 Vasseur 請辭即刻生效、由 Vigna 暫代，距 2027 年開幕戰不到三個月，新領隊遴選才剛要啟動。",
+          "source": "運動視界",
+          "url": "https://www.sportsv.net/articles/129868",
+          "published": "2026-12-17",
+          "region": "tw"
+        },
+        {
+          "title": "雷諾想買回 Otro Capital 的 Alpine F1 股權再轉賣",
+          "one_liner": "Otro 2023 年以 2 億歐元買下 24% 股權，雷諾執行長曾說這次合作並不成功，買回後可更掌控新股東人選。",
+          "source": "The Race",
+          "url": "https://www.the-race.com/business/renault-seeks-to-buy-back-then-sell-otro-capitals-alpine-f1-stake/",
+          "published": "2026-12-17",
+          "region": "intl"
+        },
+        {
+          "title": "Herta 被拒後，Cadillac 的美國車手新計畫",
+          "one_liner": "車隊說 Herta 尚未準備好接下正式座位，他婉拒備援車手角色，並表示自己的生涯會留在印地賽車。",
+          "source": "The Race",
+          "url": "https://www.the-race.com/formula-1/cadillac-new-us-f1-driver-plan-after-herta-rejection/",
+          "published": "2026-12-17",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "《GTA 6》成為美國史上首週銷售金額最高的遊戲，11 月美國遊戲消費達 71.4 億美元，年增 31%，創同月新高。\nParadox 要求全體員工使用生成式 AI，並說不容許選擇退出。\nRiot 說有 3 到 4 款新遊戲在開發，《英雄聯盟》MMO 還有很長的路。\nEA 與 Scopely 將併入沙烏地公共投資基金旗下新成立的 Savvy Entertainment，由 EA 執行長 Wilson 兼任 CEO。",
+      "note": null,
+      "items": [
+        {
+          "title": "《GTA 6》刷新美國銷售紀錄，帶動 11 月遊戲業創史上最高",
+          "one_liner": "Circana 數據顯示《GTA 6》是美國金額最高的遊戲首發，11 月美國遊戲總支出年增 31%。",
+          "source": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+          "published": "2026-12-17",
+          "region": "intl"
+        },
+        {
+          "title": "Paradox 要求員工擁抱 AI，否則後果自負",
+          "one_liner": "報導說公司在全員大會上稱 AI 是公司方向而非個人選擇，員工須說明工作中哪裡用了 AI、哪裡沒有。",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "Riot 透露 3～4 款新作開發中",
+          "one_liner": "Riot 高層說未來三、四年會陸續推出新作，但未必全部上市；《2XKO》年底結束積極開發，MMO 尚無日期。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/84062/riot-reveals-3-4-new-games-in-development",
+          "published": "2026-12-18",
+          "region": "tw"
+        },
+        {
+          "title": "EA 與 Scopely 併入沙國新公司 Savvy Entertainment",
+          "one_liner": "沙烏地公共投資基金整合旗下遊戲資產，新公司含 EA、Scopely 和 ESL FACEIT Group，各子公司維持獨立營運。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/84052/ea-and-scopely-become-savvy-entertainment",
+          "published": "2026-12-17",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "語音成為各家 AI 的競爭重點：Anthropic 讓 Claude 語音模式能下達任務並支援 60 種語言翻譯，Google 則推出能同時看、聽、說的全雙工模型 Gemini Live Duplex 1。\n法國 Mistral 發表兩款開放權重模型 Mistral Nano 與 Flash 5，說後者與 DeepSeek 最新模型相當。\n美國四州檢察長聯手控告美中 9 家 AI 業者，要求建立獨立安全監督機制。\n一段影片稱 OpenAI 的 GPT-6.3 Astra 能從遮住螢幕的拇指動作猜出 4 位數 PIN 碼，但影片沒有附方法說明。",
+      "note": null,
+      "items": [
+        {
+          "title": "Claude 語音模式新增下達任務與 60 種語言翻譯",
+          "one_liner": "使用者能用語音請 Claude 做簡報、寫文件或改試算表，還能在它工作時繼續說話。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "Mistral 推出兩款開放權重模型，對準中國的開源優勢",
+          "one_liner": "Mistral Nano 與 Flash 5 在 Flash 4 發表四個月後推出，公司稱模型小、成本低且能力強。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "美國 4 州聯手控告美中 AI 巨擘，要求獨立安全監督",
+          "one_liner": "訴訟由新墨西哥州檢察長主導，被告含 Google、Anthropic、OpenAI、Meta、SpaceX 及阿里巴巴、DeepSeek 等，並聲請禁制令。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181421",
+          "published": "2026-12-17",
+          "region": "tw"
+        },
+        {
+          "title": "GPT-6.3 Astra 能從手指動作猜出手機 PIN？",
+          "one_liner": "Intelligence 的測試中，Astra 在 5 支影片裡 4 支於 10 次內猜中，但測試用的是隨機 4 位數字，且未公開方法論。",
+          "source": "科技新報",
+          "url": "https://technews.tw/2026/12/17/can-gpt-6-3-astra-guess-your-phone-s-pin-just-by-watching-you-type/",
+          "published": "2026-12-17",
+          "region": "tw"
+        },
+        {
+          "title": "Google 發表首款全雙工模型 Gemini Live Duplex 1",
+          "one_liner": "模型能同時看、聽、講，使用者可隨時插話；Google 也將 Gemini Live 1 推向全球，支援 70 多種語言。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181422",
+          "published": "2026-12-17",
+          "region": "tw"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Meta 的 Muse 想成為你 App 的聲音",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "Anthropic 公布數百則 AI 生成的生物學假說",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "Arm 與 Anthropic 想為機器人與工業 AI 代理人建立統一標準",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "前 AI 研究員指控 OpenAI 與 Anthropic 為保持競爭力放寬安全標準",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "published": "2026-12-17",
+          "region": "intl"
+        },
+        {
+          "title": "Physical Intelligence 發表機器人模型 π1，任務時間跨度近七分鐘",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+          "published": "2026-12-17",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "歐盟依數位服務法對 TikTok 開罰 19.1 億歐元，理由是忽視成癮性設計對使用者的危害。\nGoogle 搜尋對未登入的桌機使用者只顯示前三頁、約 30 筆結果；另外 Google 同意支付 10 億美元，了結 FTC 指控其未取得家長同意就對 13 歲以下兒童開放 Gemini。\n加州警方在兩輛拖車上起獲價值逾 2 億美元的被盜輝達晶片。\n台積電證實將投資 226 億美元在德州設 2 奈米晶圓廠，三星電子也把美國投資計畫上調到 1330 億美元。",
+      "note": null,
+      "items": [
+        {
+          "title": "TikTok 忽視成癮性設計，遭歐盟重罰 19.1 億歐元",
+          "one_liner": "歐盟執委會說無限捲動、自動播放等設計助長強迫性使用，TikTok 須在 2027 年 5 月底前提出補救計畫。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612170347.aspx",
+          "published": "2026-12-17",
+          "region": "tw"
+        },
+        {
+          "title": "警方查獲價值 2 億美元的被盜輝達晶片",
+          "one_liner": "加州警方攔下一輛逃逸的拖車後，又找到第二輛，並破獲第三起竊案，警方形容是精密的犯罪集團所為。",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "台積電、三星電子齊加碼德州",
+          "one_liner": "台積電計畫在布拉左斯郡設廠生產 2 奈米晶片，第一階段新增 2,099 個工作機會；三星說要再蓋三座晶圓廠。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ait/202612170139.aspx",
+          "published": "2026-12-17",
+          "region": "tw"
+        },
+        {
+          "title": "Google 限制未登入桌機使用者可看的搜尋結果數",
+          "one_liner": "未登入者只能看前三頁、約 30 筆結果，之後會要求登入驗證是真人；行動版看來不受影響。",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/",
+          "published": "2026-12-17",
+          "region": "intl"
+        },
+        {
+          "title": "Google 啟用兒童版 Gemini 遭罰 10 億美元",
+          "one_liner": "FTC 指控 Google 未充分通知家長或取得同意，就向 13 歲以下帳號開放 Gemini，這是兒童隱私規則下最高的罰款。",
+          "source": "The Register",
+          "url": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
+          "published": "2026-12-17",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "維基媒體稱 AI 讓硬體成本一年內增為三倍",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/pro/wikipedia-owner-says-ai-caused-its-hardware-bills-to-triple-in-a-year-wikimedia-now-says-its-spending-millions-on-hardware-purchases-alone",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "Google Finance 推出專屬 iPhone App",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "Faraday Future 出售電動車業務，轉向「實體 AI」",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "Lovable 現在能用氛圍寫碼做原生 iOS 與 Android App",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "美國電網營運商警告明年夏天可能因資料中心用電輪流停電",
+          "source": "The Register",
+          "url": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
+          "published": "2026-12-18",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "美國商務部長盧特尼克出席參議院聽證，說新加坡業者 Megaspeed 走私輝達晶片到中國，其前高階主管黃樂很快會被起訴。\n美國參眾兩院推翻川普對艾普斯坦檔案公開法案的否決，眾院 415 比 5、參院 98 比 1，法案不經總統簽署即生效。\n伊朗在 24 小時內攻擊至少 8 艘油輪，是美以對伊朗開戰以來單日最多。\n印度總理莫迪與歐盟簽署自由貿易協定，印度到 2032 年將開放 96.6% 的歐盟進口商品。\n聯合國安理會成員要求以色列撤出敘利亞南部，起因是以軍砲擊造成 4 名尼泊爾維和人員死亡。",
+      "note": null,
+      "items": [
+        {
+          "title": "盧特尼克赴參院作證，稱輝達晶片流入中國",
+          "one_liner": "他反駁自己對國安態度軟弱，說 Megaspeed 前高層黃樂預計很快被起訴，黃仁勳已承認與她有婚外情。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612170380.aspx",
+          "published": "2026-12-17",
+          "region": "tw"
+        },
+        {
+          "title": "國會推翻川普對艾普斯坦檔案的否決",
+          "one_liner": "參議院以 98 比 1 通過推翻，司法部長 Blanche 暗示爭議可能移到法院。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "伊朗單日攻擊油輪數創開戰以來新高",
+          "one_liner": "路透社引述海事安全消息說，伊朗為回應美國封鎖其石油，攻擊經荷莫茲海峽阿曼側運油的船隻，8 艘中 6 艘載原油。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "莫迪與歐盟簽自由貿易協定",
+          "one_liner": "協議歐盟公司每年可省約 40 億歐元關稅，預計到 2037 年歐盟對印度出口增加 54%。",
+          "source": "公視新聞",
+          "url": "https://news.pts.org.tw/article/840515",
+          "published": "2026-12-17",
+          "region": "tw"
+        },
+        {
+          "title": "聯合國大使要求以色列撤出敘利亞",
+          "one_liner": "安理會同意延長脫離接觸觀察員部隊任務後，多國代表要求以軍撤離緩衝區；以軍稱砲彈是「無意」擊中聯合國設施。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+          "published": "2026-12-18",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "川普解除布魯斯副駐聯合國大使職務",
+          "source": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378531/trump-fires-tammy-bruce-his-deputy-un-ambassador-official-says-following-turmoil",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "美國眾議院通過中國汽車禁令，送交川普",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "英國首相伯南想廢除有 700 年歷史的上議院",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "菲律賓參議員裁定杜特蒂副總統有不明財產罪",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+          "published": "2026-12-17",
+          "region": "intl"
+        },
+        {
+          "title": "法國廢除夫妻有性行為的法律義務",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/france/20261217-france-scraps-legal-obligation-for-married-couples-to-have-sex",
+          "published": "2026-12-18",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "台股 17 日收 38,267 點、大漲 1,400 點，受前一天美股 AI 晶片股走強帶動，台積電收 2,090 元。\n台灣央行升息半碼，重貼現率升到 2.125%，同時鬆綁多項房市信用管制；歐洲央行也升息 1 碼到 2.75%，英國央行意外維持利率 4% 不變。\n中東油輪遇襲讓油價再漲約 4%，布蘭特原油收 89.66 美元。\n美國上週初領失業救濟金降到 18.1 萬人，是 1969 年以來最低。",
+      "note": null,
+      "items": [
+        {
+          "title": "台股盤後收漲 1,400 點，重返 38K",
+          "one_liner": "台積電、PCB 與記憶體族群領漲，三大法人合計買超 129.5 億元。",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e8e772cb-e4ec-462d-a88a-63f29a0b8aa9&utm_source=59165718569657966716575967&utm_medium=RSS",
+          "published": "2026-12-17",
+          "region": "tw"
+        },
+        {
+          "title": "央行升息半碼、大幅鬆綁房市管制",
+          "one_liner": "央行上修今年經濟成長率預測至 13.5%，稱升息為「預防性升息」，貨幣政策基調偏緊但尚難說步入升息循環。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612170361.aspx",
+          "published": "2026-12-17",
+          "region": "tw"
+        },
+        {
+          "title": "歐洲央行跟進升息，英國央行意外按兵不動",
+          "one_liner": "ECB 預測通膨到 2029 年才回到 2% 目標，英國央行維持基準利率 4%。",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "published": "2026-12-17",
+          "region": "intl"
+        },
+        {
+          "title": "中東油輪遇襲加劇供應疑慮，油價續漲",
+          "one_liner": "布蘭特原油上漲 4.04%，西德州中級原油收 81.51 美元。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612180010.aspx",
+          "published": "2026-12-18",
+          "region": "tw"
+        },
+        {
+          "title": "美國初領失業金降至 18.1 萬人，創 1969 年以來最低",
+          "one_liner": "勞工部說裁員仍不普遍，不過持續申領人數增加 3 萬人至 168 萬 3 千人。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612170370.aspx",
+          "published": "2026-12-17",
+          "region": "tw"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Moderna 與默克合開發的膀胱癌疫苗結果「令人鼓舞」，股價大漲",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "週五創紀錄 9 兆美元「三巫日」恐為年底行情鋪路",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "AI 熱潮推升美國關鍵進口品成本，漲幅創紀錄",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "Salesforce 遭降評，企業恐削減傳統軟體支出",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=26c88555-4e63-498f-8ca0-8acaf4a63f39&utm_source=59165718569657966716575967&utm_medium=RSS",
+          "published": "2026-12-17",
+          "region": "tw"
+        },
+        {
+          "title": "日股：AI、半導體領漲，日經指數強漲 2.99%",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6fd231ff-51ac-433b-9f6e-6a9e7a71f160&utm_source=59165718569657966716575967&utm_medium=RSS",
+          "published": "2026-12-17",
+          "region": "tw"
+        }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "路透報導 SpaceX 正與博通合作開發 AI 晶片，計畫委由台積電代工，最快 2028 年中生產。",
+      "note": "今日相關新聞較少",
+      "items": [
+        {
+          "title": "路透：SpaceX 攜博通研發 AI 晶片，擬委託台積電代工",
+          "one_liner": "兩名知情人士說計畫仍在早期，晶片設計可能到 2029 年才準備好，馬斯克的公司想降低對輝達的依賴。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ait/202612170026.aspx",
+          "published": "2026-12-17",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "加密貨幣",
+      "tier": "light",
+      "summary": "TRM Labs 報告指出 2026 年加密貨幣失竊金額和遭駭企業數都創新高，北韓駭客被指從 Binance 竊走約 63 億美元。\n比特幣報價約 44,820 美元，預測市場 Kalshi 上有 46% 機率先跌到 2.5 萬美元，才會回到 10 萬美元。",
+      "note": "今日相關新聞較少",
+      "items": [
+        {
+          "title": "北韓駭客今年竊取加密貨幣創紀錄",
+          "one_liner": "報告說 2026 年被盜金額與遭入侵公司數量都創新高，駭客也開始用 AI 更快鎖定更多目標。",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/pro/security/crypto-thefts-hit-a-new-high-as-north-korean-hackers-steal-a-record-usd7-4-billion-in-2026-and-experts-warn-worse-could-be-coming-soon",
+          "published": "2026-12-18",
+          "region": "intl"
+        },
+        {
+          "title": "比特幣重返 10 萬美元前，恐先下探 2.5 萬美元",
+          "one_liner": "Kalshi 預測市場顯示這項機率達 46%，比特幣 12 月 5 日曾跌到 40,907 美元，為 2024 年 1 月以來新低。",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b6f841ba-bf62-426e-b070-e2fdec72d60a&utm_source=59165718569657966716575967&utm_medium=RSS",
+          "published": "2026-12-17",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "資安",
+      "tier": "light",
+      "summary": "微軟 IIS 的 NemesIIS 漏洞（CVE-2026-142748）持續被利用：美國司法部一套緊急通知系統遭入侵，研究人員說駭客用 AI 工具分析弱點；法國財政部國庫總署也因微軟漏洞被入侵，但是否同一漏洞尚待釐清。\n思科 ASA 與 FTD 防火牆的 CVSS 10 分重大漏洞已被利用，CISA 要求聯邦機關 12 月 19 日前修補。\nKaspersky 警告有人把惡意程式藏在 Hugging Face 的 AI 模型 pickle 檔裡。",
+      "note": null,
+      "items": [
+        {
+          "title": "美國司法部捲入 AI 輔助的 NemesIIS 駭客攻擊",
+          "one_liner": "研究人員說駭客的攻擊紀錄被意外曝露，顯示 12 月 10 日有緊急通訊系統的檔案被複製，可能含員工電話號碼與簡訊。",
+          "source": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+          "published": "2026-12-17",
+          "region": "intl"
+        },
+        {
+          "title": "思科修補已遭利用的重大漏洞，影響 ASA 與 FTD 防火牆",
+          "one_liner": "漏洞可讓未驗證的攻擊者以 root 權限執行程式碼，11 月就已被利用，且沒有其他緩解措施。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181412",
+          "published": "2026-12-17",
+          "region": "tw"
+        },
+        {
+          "title": "法國財政部國庫總署遭駭，部分服務預防性下線",
+          "one_liner": "攻擊者 12 月 9 日至 10 日夜間利用微軟軟體重大漏洞入侵，官方未公布漏洞編號與是否有資料外洩。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181411",
+          "published": "2026-12-17",
+          "region": "tw"
+        },
+        {
+          "title": "駭客把惡意程式藏在 Hugging Face 的 AI 模型裡",
+          "one_liner": "Kaspersky 發現 pickle 格式的模型檔可夾帶惡意程式碼，用來入侵開發者電腦。",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/pro/security/hackers-hide-malware-in-hugging-face-ai-models-to-gain-remote-access-to-victims-computers-experts-warn-users-to-check-every-pickle-file-you-download-from-a-third-party-before-loading-it",
+          "published": "2026-12-18",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    {
+      "name": "半導體",
+      "reason": "台積電與三星加碼德州、SpaceX 傳與博通合作研發晶片，輝達晶片管制也成為參議院聽證焦點。"
+    },
+    {
+      "name": "能源",
+      "reason": "中東油輪遇襲推升油價，美國電網營運商也警告資料中心用電可能造成明年夏天輪流停電。"
+    },
+    {
+      "name": "貨幣政策",
+      "reason": "台灣央行升息半碼、歐洲央行升息、英國央行意外按兵不動，各國利率走向分歧。"
+    },
+    {
+      "name": "數位監管",
+      "reason": "歐盟對 TikTok 開罰、Google 為兒童版 Gemini 付 10 億美元和解，美國四州也控告 AI 業者。"
+    }
+  ]
+}
