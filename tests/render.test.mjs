@@ -116,7 +116,27 @@ describe("renderDigest", () => {
     d.topics[0].items[0].title = '<script>alert("x")</script>';
     const tree = renderDigest(d);
     assert.equal(all(tree, (n) => n.tag === "script").length, 0);
-    assert.equal(textOf(all(tree, byClass("item"))[0].children[0]), '<script>alert("x")</script>');
+    assert.equal(textOf(all(all(tree, byClass("item"))[0], (n) => n.tag === "a")[0]), '<script>alert("x")</script>');
+  });
+
+  test("gives each item and brief a bookmark button and each topic a bottom collapse button", () => {
+    const tree = renderDigest(digest());
+    const favs = all(tree, byClass("fav"));
+    assert.deepEqual(favs.map((b) => [b.attrs["data-url"], b.attrs["data-kind"], b.attrs["aria-pressed"]]), [
+      ["https://example.com/1", "item", "false"],
+      ["https://example.com/b1", "brief", "false"],
+      ["https://example.com/b2", "brief", "false"],
+      ["https://example.com/2", "item", "false"],
+    ]);
+    const body = all(tree, byClass("topic-body"))[0];
+    assert.equal(body.children.at(-1).attrs.class, "collapse");
+    assert.equal(body.children.at(-1).attrs["aria-label"], "收起「AI」");
+  });
+
+  test("gives no bookmark button to a non-https link", () => {
+    const d = digest();
+    d.topics[0].items[0].url = "javascript:alert(1)";
+    assert.equal(all(renderDigest(d), (n) => n.attrs?.["data-url"] === "javascript:alert(1)").length, 0);
   });
 
   test("does not make a javascript: url clickable", () => {

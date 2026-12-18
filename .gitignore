@@ -10,3 +10,4 @@ usage_prediction/
 .claude/settings.json
 .agents/
 .yunstack/state/
+.impeccable/mocks/

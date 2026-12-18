@@ -336,10 +336,10 @@ Source: `SPEC.md`、`tasks/plan.md`
 - [ ] 一台裝置收藏的，另一台重新整理就看得到
 - [ ] 原本的日報被 `prune.mjs` 刪掉後，收藏頁還看得到那則新聞
 - [ ] 沒有權杖時點收藏，帶到設定頁
-- [ ] 收藏的文字一律用 `textContent`，連結只接受 https
+- [x] 收藏的文字一律用 `textContent`，連結只接受 https
 
 **Verification:**
-- [ ] `node --test tests/` 通過（新增、重複、取消收藏、`validate` 檢查 `favorites.json`）
+- [x] `node --test tests/` 通過（新增、重複、取消收藏、`validate` 檢查 `favorites.json`）
 - [ ] 手動：手機收藏一則精讀、一則快訊，電腦上取消其中一則
 
 **Files:** `data/favorites.json`、`assets/topics.js`（共用的 GitHub 讀寫）、`assets/render.js`、`assets/app.js`、`favorites.html`、`assets/favorites.js`、`scripts/validate.mjs`、`tests/`
@@ -349,8 +349,12 @@ Source: `SPEC.md`、`tasks/plan.md`
 **Description:** 用 impeccable 先評一輪日報頁、設定頁、收藏頁，提出改版方向給你確認，再改。仍然是原生 HTML/CSS/JS，不裝套件。
 
 **Acceptance criteria:**
-- [ ] 你確認改版方向後才動手
+- [x] 你確認改版方向後才動手（2026-12-18 選「剪報簿」）
 - [ ] 三個頁面套同一套設計，深淺模式、收合、收藏都照常運作
+- [ ] 每則精讀和快訊旁邊有收藏圖示（2026-12-18 使用者要求）
+- [ ] 「設定」和「回日報」改成圖示按鈕，保留無障礙標籤（2026-12-18）
+- [ ] 日報頁的設定圖示固定在畫面最上方，捲動時不會消失（2026-12-18）
+- [ ] 每個領域面板底部也有收起按鈕，讀完一個收一個（2026-12-18）
 
 ### Checkpoint 4（完成）
 - [ ] SPEC.md 的 10 條成功標準逐條打勾

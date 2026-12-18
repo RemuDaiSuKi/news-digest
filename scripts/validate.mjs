@@ -1,4 +1,4 @@
-// 檢查 data/ 底下的 topics.json、limits.json、index.json、digests/*.json 是否符合 SPEC.md 的格式。
+// 檢查 data/ 底下的 topics.json、limits.json、index.json、favorites.json、digests/*.json 是否符合 SPEC.md 的格式。
 // 則數上限來自 limits.json，只套用在最新一份日報；舊日報只檢查格式，所以調低上限不會讓舊日報驗證失敗。
 //
 //   node scripts/validate.mjs              檢查 ./data
@@ -76,6 +76,32 @@ export function validateTopics(data, file = "topics.json") {
   if (!isValidDateTime(data.updated_at)) {
     err("updated_at", "必須是含時區的 ISO 時間，例如 2026-11-28T08:30:00+08:00");
   }
+  return errors;
+}
+
+const FAVORITE_KINDS = ["item", "brief"];
+
+export function validateFavorites(data, file = "favorites.json") {
+  const errors = [];
+  const err = (path, msg) => errors.push(`${file}: ${path}: ${msg}`);
+  if (!data || !Array.isArray(data.favorites)) {
+    err("favorites", "必須是陣列");
+    return errors;
+  }
+  const seen = new Set();
+  data.favorites.forEach((fav, i) => {
+    const p = `favorites[${i}]`;
+    if (!fav || typeof fav !== "object") return err(p, "必須是物件");
+    if (!isHttpsUrl(fav.url)) err(`${p}.url`, "必須是 https 網址");
+    else if (seen.has(normalizeUrl(fav.url))) err(`${p}.url`, `網址重複：${fav.url}`);
+    else seen.add(normalizeUrl(fav.url));
+    for (const key of ["title", "source", "topic"]) if (!isNonEmptyString(fav[key])) err(`${p}.${key}`, "必須是非空字串");
+    if (fav.one_liner !== null && !isNonEmptyString(fav.one_liner)) err(`${p}.one_liner`, "必須是非空字串或 null");
+    if (!isValidDate(fav.published)) err(`${p}.published`, "必須是 YYYY-MM-DD");
+    if (!FAVORITE_KINDS.includes(fav.kind)) err(`${p}.kind`, "必須是 item 或 brief");
+    if (!isValidDateTime(fav.saved_at)) err(`${p}.saved_at`, "必須是含時區的 ISO 時間");
+  });
+  if (!isValidDateTime(data.updated_at)) err("updated_at", "必須是含時區的 ISO 時間");
   return errors;
 }
 
@@ -306,6 +332,12 @@ export function validateDataDir(dataDir) {
         seenAcrossDays.set(url, `digests/${name}`);
       }
     }
+  }
+
+  // 收藏不受 7 天清除影響，也不參與跨日重複檢查
+  if (existsSync(join(dataDir, "favorites.json"))) {
+    const favorites = readJson(join(dataDir, "favorites.json"), "favorites.json", errors);
+    if (favorites !== undefined) errors.push(...validateFavorites(favorites));
   }
 
   const index = readJson(join(dataDir, "index.json"), "index.json", errors);

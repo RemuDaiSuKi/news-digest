@@ -1,6 +1,6 @@
-// 透過 GitHub Contents API 讀寫 data/topics.json。權杖只放在 Authorization header，不會出現在網址或錯誤訊息。
+// 透過 GitHub Contents API 讀寫 data/ 裡的 JSON（topics.json、favorites.json）。權杖只放在 Authorization header，不會出現在網址或錯誤訊息。
 
-const API = "https://api.github.com/repos/RemuDaiSuKi/news-digest/contents/data/topics.json";
+const API_BASE = "https://api.github.com/repos/RemuDaiSuKi/news-digest/contents/";
 const TIERS = ["heavy", "light"];
 const MAX_NAME = 20;
 const TOKEN_KEY = "news-digest.github-token";
@@ -23,6 +23,8 @@ export function storeToken(token) {
     return false;
   }
 }
+
+export { taipeiNow };
 
 export function encodeContent(text) {
   return btoa(String.fromCharCode(...new TextEncoder().encode(text)));
@@ -68,7 +70,9 @@ const ERRORS = {
   404: "找不到檔案，或權杖沒有這個 repo 的權限（建立權杖時要選 news-digest）",
 };
 
-export function createClient({ token, fetchImpl = fetch }) {
+export function createClient({ token, fetchImpl = fetch, path = "data/topics.json" }) {
+  const API = API_BASE + path;
+  const file = path.split("/").pop();
   const headers = {
     Authorization: `Bearer ${token}`,
     Accept: "application/vnd.github+json",
@@ -100,7 +104,7 @@ export function createClient({ token, fetchImpl = fetch }) {
         if (e.status !== 409) throw e;
       }
     }
-    throw new Error("寫入衝突：topics.json 同時被別的地方修改，請重新整理後再試");
+    throw new Error(`寫入衝突：${file} 同時被別的地方修改，請重新整理後再試`);
   }
 
   return { read, update };

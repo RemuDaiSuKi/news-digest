@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>新聞日報</title>
-  <meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#E9E0CC" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1F1B16" media="(prefers-color-scheme: dark)">
   <script>
     // 外觀設定要在畫面出現前套用，避免先閃一下另一種顏色；設定頁切換時也呼叫 applyTheme
     function applyTheme(theme) {
@@ -15,7 +15,7 @@
       else delete root.dataset.theme;
       for (const m of document.querySelectorAll('meta[name="theme-color"]')) {
         const scheme = root.dataset.theme ?? (m.media.includes("dark") ? "dark" : "light");
-        m.content = scheme === "dark" ? "#121214" : "#f6f5f2";
+        m.content = scheme === "dark" ? "#1F1B16" : "#E9E0CC";
       }
     }
     try { applyTheme(localStorage.getItem("news-digest.theme")); } catch {}
@@ -30,7 +30,10 @@
 <body>
   <header class="site-header">
     <h1>新聞日報</h1>
-    <a class="settings-link" href="settings.html">設定</a>
+    <nav class="header-actions" aria-label="頁面">
+      <a class="icon-link" href="favorites.html" aria-label="收藏"><span class="icon icon-bookmark" aria-hidden="true"></span></a>
+      <a class="icon-link" href="settings.html" aria-label="設定"><span class="icon icon-gear" aria-hidden="true"></span></a>
+    </nav>
   </header>
   <main id="app">
     <p class="message">載入中…</p>
