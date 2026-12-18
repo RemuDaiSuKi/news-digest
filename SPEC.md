@@ -230,6 +230,29 @@ SPEC.md                  → 本文件
 { "dates": ["2026-11-22", "2026-11-21", "2026-11-20"] }
 ```
 
+`data/favorites.json`（2026-12-18 新增：收藏夾。存一份新聞的副本，不受 7 天清除影響，取消收藏才會刪掉。用跟 `topics.json` 一樣的權杖和 GitHub API 寫入，手機和電腦同步。repo 是公開的，所以收藏清單別人看得到）
+
+```json
+{
+  "favorites": [
+    {
+      "url": "https://example.com/news/123",
+      "title": "標題",
+      "one_liner": "一句話說明（快訊沒有，存 null）",
+      "source": "Reuters",
+      "published": "2026-11-21",
+      "topic": "AI",
+      "kind": "item",
+      "saved_at": "2026-11-22T08:10:00+08:00"
+    }
+  ],
+  "updated_at": "2026-11-22T08:10:00+08:00"
+}
+```
+
+- `kind` 是 `item`（精讀）或 `brief`（快訊）。同一個網址只收一次，最新收藏的排最前面。
+- 排程任務和 `prune.mjs` 不讀也不改這個檔案。
+
 ## Code Style
 
 所有來自 AI 的文字一律用 `textContent` 放進頁面，不用 `innerHTML`，連結只接受 `https://` 開頭：
