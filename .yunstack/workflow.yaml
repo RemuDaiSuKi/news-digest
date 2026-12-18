@@ -1,0 +1,23 @@
+preset: personal-app
+
+runtime:
+  platform: mira
+
+testing:
+  quickstart_required: false
+  sandbox_level: L3
+
+ui:
+  language: zh-TW
+
+git:
+  remote_mode: local-only
+
+safety_hooks:
+  rules:
+    push_main: {default: off, sleep: block, limit: off}
+
+verification:
+  checks:
+    - "node --test tests/"
+    - "node scripts/validate.mjs"

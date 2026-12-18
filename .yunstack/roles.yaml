@@ -1,0 +1,58 @@
+# 各崗位用哪個引擎、模型、思考強度；設定面板或 setup 產生。
+roles:
+  coordinator:
+    engine: claude
+    model: opus
+    effort: medium
+  spec_writer:
+    engine: claude
+    model: opus
+    effort: medium
+  implementer:
+    engine: claude
+    model: opus
+    effort: medium
+  reviewer_standards:
+    engine: antigravity
+    model: hydrogen
+    effort: medium
+  reviewer_spec:
+    engine: antigravity
+    model: hydrogen
+    effort: medium
+  reviewer_bugs:
+    engine: antigravity
+    model: neon
+    effort: medium
+  reviewer_security:
+    engine: antigravity
+    model: neon
+    effort: medium
+  reviewer_verifier:
+    engine: antigravity
+    model: hydrogen
+    effort: medium
+  advisor:
+    engine: antigravity
+    model: carbon
+    effort: high
+  experimenter:
+    engine: claude
+    model: opus
+    effort: medium
+  notifier_summary:
+    engine: antigravity
+    model: hydrogen
+    effort: medium
+  retro_writer:
+    engine: claude
+    model: opus
+    effort: medium
+  retro_scanner:
+    engine: antigravity
+    model: neon
+    effort: high
+  blackbox_tester:
+    engine: claude
+    model: opus
+    effort: medium

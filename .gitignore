@@ -7,3 +7,6 @@ Thumbs.db
 __pycache__/
 .claude/settings.local.json
 usage_prediction/
+.claude/settings.json
+.agents/
+.yunstack/state/
