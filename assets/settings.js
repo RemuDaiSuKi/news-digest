@@ -53,11 +53,13 @@ function renderTopics(data) {
         "li",
         { className: "topic-row" },
         el("span", { className: "topic-name", textContent: t.name }),
-        el("span", { className: `tier-badge ${t.tier}`, textContent: t.tier === "heavy" ? "重" : "輕" }),
+        // 重／輕標籤本身就是開關，點一下切換
         el("button", {
           type: "button",
-          className: "secondary",
-          textContent: `改為${otherName}`,
+          className: `tier-badge ${t.tier}`,
+          textContent: t.tier === "heavy" ? "重" : "輕",
+          ariaLabel: `「${t.name}」目前是${t.tier === "heavy" ? "重" : "輕"}領域，點一下改為${otherName}`,
+          title: `改為${otherName}`,
           onclick: () => change((d) => setTier(d, t.name, other), `topics: 「${t.name}」改為${otherName}`, `已把「${t.name}」改為${otherName}，明天生效。`),
         }),
         el("button", {
