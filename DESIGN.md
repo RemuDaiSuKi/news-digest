@@ -2,23 +2,28 @@
 name: 新聞日報
 description: 一個人的繁中晨間剪報簿
 colors:
-  kraft-ground: "#E9E0CC"
-  clipping-paper: "#FFFDF7"
-  press-ink: "#2B2A27"
-  faded-ink: "#645C4F"
-  pencil-rule: "#D8CDB6"
-  masking-tape: "#D9A441"
-  tape-edge: "#B8862F"
-  tape-underline: "#C9A25A"
-  label-ink: "#F3ECDD"
+  kraft-ground: "#E4DDD0"
+  panel-paper: "#FAF7F0"
+  clipping-paper: "#FFFFFF"
+  press-ink: "#1F201E"
+  faded-ink: "#5C564C"
+  pencil-rule: "#CFC5B2"
+  control-border: "#B8AD99"
+  masking-tape: "#E5B84B"
+  tape-ink: "#1F201E"
+  tape-edge: "#9A6B16"
+  tape-underline: "#C69A42"
+  label-ink: "#F7F3EA"
   correction-red: "#B3261E"
-  night-ground: "#1F1B16"
-  night-paper: "#2B2620"
-  night-ink: "#EDE6D8"
-  night-faded: "#ADA493"
-  night-rule: "#3D362C"
-  header-ink-bar: "#2B2A27"
-  night-header-bar: "#0F0D0A"
+  night-ground: "#181512"
+  night-panel: "#231F1A"
+  night-paper: "#2F2922"
+  night-ink: "#F0EAE0"
+  night-faded: "#B2A898"
+  night-rule: "#3F382E"
+  night-control-border: "#5A5043"
+  header-ink-bar: "#242320"
+  night-header-bar: "#100E0C"
 typography:
   display:
     fontFamily: "Noto Serif TC, Source Han Serif TC, Songti TC, PMingLiU, serif"
@@ -121,24 +126,25 @@ components:
 整套顏色是紙、墨、膠帶：低彩度的米褐色系，唯一帶點顏色的是黃色紙膠帶。
 
 ### Primary
-- **Masking Tape**（#D9A441，以約 75% 不透明度疊在紙上）：收藏的膠帶、選取文字、注意事項的底色。
-- **Tape Edge**（#B8862F）：已收藏的書籤圖示、焦點框。
+- **Masking Tape**（#E5B84B，淺色 78% / 深色 #D4A13E 85%）：收藏的膠帶、選取文字、注意事項的底色；上面的文字一律用深墨色（Tape Ink）維持高對比。
+- **Tape Edge**（#9A6B16，深色 #E0B14A）：已收藏的書籤圖示、焦點框（淺深皆通過 WCAG AA 3:1）。
 
 ### Neutral
-- **Kraft Ground**（#E9E0CC）：頁面底色和頁首。
-- **Panel Paper**（#F5EFE2）：每個領域的大頁紙。
-- **Clipping Paper**（#FFFDF7）：標題紙條、輸入框、往前翻的日期膠帶。
-- **Press Ink**（#2B2A27）：內文、標題、領域標題的雙底線，以及墨色頁首。
-- **Faded Ink**（#645C4F）：來源、日期、說明文字、未收藏的書籤。
-- **Pencil Rule**（#D8CDB6）：分隔虛線、輸入框邊線。
-- **Tape Underline**（#C9A25A）：新聞標題連結的底線。
+- **Kraft Ground**（#E4DDD0）：頁面底色，略微收斂黃濁感，讓紙張層次更乾淨。
+- **Panel Paper**（#FAF7F0）：每個領域的大頁紙，與底色拉開清楚的亮度階梯。
+- **Clipping Paper**（#FFFFFF）：標題紙條、輸入框、往前翻的日期膠帶。
+- **Press Ink**（#1F201E）：內文、標題、領域標題的雙底線。
+- **Faded Ink**（#5C564C）：來源、日期、說明文字、未收藏的書籤。
+- **Pencil Rule**（#CFC5B2）：分隔虛線。
+- **Control Border**（#B8AD99，深色 #5A5043）：細框按鈕與輸入框邊線，比分隔虛線更清楚。
+- **Tape Underline**（#C69A42）：新聞標題連結的底線。
 - **Correction Red**（#B3261E）：只用在錯誤訊息和刪除按鈕。
-- **Header Ink Bar**（#2B2A27，深色模式 #0F0D0A）：固定頁首的底色，跟下面捲動的牛皮紙分開。
+- **Header Ink Bar**（#242320，深色模式 #100E0C）：固定頁首的底色，跟下面捲動的牛皮紙分開。
 
 ### Named Rules
 **The Tape Rule.** 黃色只能是膠帶：收藏、選取、注意事項。不拿它當按鈕或標題的顏色。
 
-**The Two Themes Rule.** 每個顏色都用 `light-dark()` 成對定義，深色版本是夜裡的同一本剪報簿（#1F1B16 底、#2B2620 紙、#EDE6D8 墨）。不能只寫淺色值。
+**The Two Themes Rule.** 每個顏色都用 `light-dark()` 成對定義，深色版本是夜裡的同一本剪報簿（#181512 底、#231F1A 大頁紙、#2F2922 標題紙條、#F0EAE0 墨）。不能只寫淺色值。
 
 ## Typography
 
@@ -175,7 +181,7 @@ components:
 ## Components
 
 ### 領域面板
-每個領域是一張貼在牛皮紙上的大頁紙（#F5EFE2，深色 #27221C），四周較深的陰影（`0 1px 2px` 加 `0 6px 18px`），領域標題紙條從上緣凸出 14px。標題、總結、精讀、快訊、底部收起鈕都在同一張紙上；收起後只剩一條窄紙條。
+每個領域是一張貼在牛皮紙上的大頁紙（#FAF7F0，深色 #231F1A），四周較深的陰影（`0 1px 2px` 加 `0 6px 18px`），領域標題紙條從上緣凸出 14px。標題、總結、精讀、快訊、底部收起鈕都在同一張紙上；收起後只剩一條窄紙條。
 
 ### 領域標題（Signature）
 像從報紙剪下來的標題：白色紙條上的 900 明體（1.9rem），下緣 3px 雙底線，紙片陰影，向左歪 1°。點整列可以收合；右邊的箭頭在展開時朝上。收合後標題淡到 70%。
@@ -190,7 +196,7 @@ components:
 每個領域最後一顆，靠右，細邊框加向上箭頭和「收起」兩字；收起後頁面捲回這個領域的標題。
 
 ### 頁首
-墨色長條、紙色字，底色滿版、內容跟閱讀欄對齊，下緣一層柔和陰影，固定在最上方。左邊是返回圖示（設定頁、收藏頁）和刊頭，右邊是收藏、設定圖示，都是 44px 圓形按下範圍，各自有讀屏用的文字標籤。
+墨色長條、紙色字，底色滿版、內容跟閱讀欄對齊，下緣一層柔和陰影，固定在最上方。日報頁的「新聞日報」刊頭可點擊，平滑捲回畫面最頂端；設定頁、收藏頁左邊是返回圖示和刊頭，右邊是收藏、設定圖示，都是 44px 按下範圍，各自有讀屏用的文字標籤。
 
 ### 日期膠帶（Signature）
 正在看的那天是一大段黃色紙膠帶（900 明體 2rem，兩端鋸齒撕口，歪 -2°），右邊用 Faded Ink 寫「星期五・05:37 更新」。其他天收成一排半透明白色小膠帶，不換行、可以橫向滑、不旋轉。
@@ -204,7 +210,7 @@ components:
 ## Do's and Don'ts
 
 ### Do:
-- **Do** 把新的內容區塊做成大頁紙（#F5EFE2，Panel 陰影），標題用報紙紙條，區塊裡的項目用虛線分開。
+- **Do** 把新的內容區塊做成大頁紙（#FAF7F0，Panel 陰影），標題用報紙紙條，區塊裡的項目用虛線分開。
 - **Do** 用膠帶表示「被留下來的」東西，例如收藏。
 - **Do** 圖示用同一種 1.8 線寬的 SVG 遮罩，顏色跟著文字。
 - **Do** 每個新顏色都同時給淺色和深色值。

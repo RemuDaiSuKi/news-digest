@@ -30,6 +30,11 @@ function saveView() {
 app.addEventListener("toggle", saveView, true); // toggle 不會冒泡，用捕獲階段
 addEventListener("pagehide", saveView);
 
+document.getElementById("back-to-top")?.addEventListener("click", () => {
+  const behavior = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  scrollTo({ top: 0, behavior });
+});
+
 // 從日報找回 data-url 對應的那則新聞
 function findArticle(url, kind) {
   for (const topic of digest.topics) {

@@ -373,6 +373,17 @@ Source: `SPEC.md`、`tasks/plan.md`
 
 **Files:** `assets/render.js`、`assets/app.js`、`assets/style.css`、`tests/render.test.mjs`、`DESIGN.md`
 
+### T16：配色優化與點標題回頂端（S）（2026-12-19 新增）
+
+**Description:** 用 impeccable 的 colorize 原則優化剪報簿配色，修正淺色書籤／焦點框與深色膠帶文字的 WCAG 對比，拉開牛皮紙底、大頁紙、標題紙條的三層紙張亮度，並讓日報頁頂端懸浮列的「新聞日報」可點擊回到最頂端。
+
+**Acceptance criteria:**
+- [x] 淺深兩套主題的文字、書籤圖示、焦點框與膠帶皆通過 WCAG AA 對比
+- [x] 點日報頁懸浮列的「新聞日報」會捲回畫面最頂端
+- [ ] 使用者在手機上確認新配色和回頂端操作
+
+**Files:** `assets/style.css`、`index.html`、`settings.html`、`favorites.html`、`assets/app.js`、`DESIGN.md`
+
 ### Checkpoint 4（完成）
 - [ ] SPEC.md 的 10 條成功標準逐條打勾
 - [ ] 你確認 V1 完成

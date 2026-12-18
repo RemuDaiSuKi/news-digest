@@ -2,22 +2,24 @@
    顏色用 light-dark() 依 color-scheme 選；設定頁的「外觀」用 data-theme 蓋掉瀏覽器的主題 */
 :root {
   color-scheme: light dark;
-  --ground: light-dark(#E9E0CC, #1F1B16);
-  --paper: light-dark(#FFFDF7, #2B2620);
-  --ink: light-dark(#2B2A27, #EDE6D8);
-  --muted: light-dark(#645C4F, #ADA493);
-  --rule: light-dark(#D8CDB6, #3D362C);
-  --tape: light-dark(#D9A441C0, #B8862FB0);
-  --tape-solid: light-dark(#B8862F, #D9A441);
-  --label: light-dark(#2B2A27, #EDE6D8);
-  --label-ink: light-dark(#F3ECDD, #1F1B16);
-  --link-line: light-dark(#C9A25A, #8E7444);
-  --shadow: light-dark(rgb(60 40 10 / 0.14), rgb(0 0 0 / 0.45));
+  --ground: light-dark(#E4DDD0, #181512);
+  --panel: light-dark(#FAF7F0, #231F1A);
+  --paper: light-dark(#FFFFFF, #2F2922);
+  --ink: light-dark(#1F201E, #F0EAE0);
+  --muted: light-dark(#5C564C, #B2A898);
+  --rule: light-dark(#CFC5B2, #3F382E);
+  --control-border: light-dark(#B8AD99, #5A5043);
+  --tape: light-dark(#E5B84BC8, #D4A13ED8);
+  --tape-ink: light-dark(#1F201E, #181512);
+  --tape-solid: light-dark(#9A6B16, #E0B14A);
+  --label: light-dark(#1F201E, #F0EAE0);
+  --label-ink: light-dark(#F7F3EA, #181512);
+  --link-line: light-dark(#C69A42, #9E7D3E);
+  --shadow: light-dark(rgb(40 32 16 / 0.12), rgb(0 0 0 / 0.48));
   --danger: light-dark(#B3261E, #FF8A80);
-  --panel: light-dark(#F5EFE2, #27221C);
-  --header-bg: light-dark(#2B2A27, #0F0D0A);
-  --header-ink: light-dark(#F3ECDD, #EDE6D8);
-  --header-hover: light-dark(#45433E, #2B2620);
+  --header-bg: light-dark(#242320, #100E0C);
+  --header-ink: light-dark(#F7F3EA, #F0EAE0);
+  --header-hover: light-dark(#3B3934, #2A251F);
   --serif: "Noto Serif TC", "Source Han Serif TC", "Songti TC", "PMingLiU", serif;
   --sans: system-ui, -apple-system, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
   --header-h: 56px;
@@ -41,7 +43,7 @@ body {
   caret-color: var(--tape-solid);
 }
 
-::selection { background: var(--tape); color: var(--ink); }
+::selection { background: var(--tape); color: var(--tape-ink); }
 
 :focus-visible { outline: 2px solid var(--tape-solid); outline-offset: 2px; border-radius: 2px; }
 
@@ -75,6 +77,24 @@ main {
   font-weight: 900;
   letter-spacing: 0.08em;
 }
+
+.site-title {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-left: -4px;
+  padding: 0 4px;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.site-title:hover { opacity: 0.82; }
 
 .site-header .back + h1 { margin-left: 4px; }
 .site-header:has(.back) { padding-left: max(4px, calc((100% - 42rem) / 2 + 4px)); }
@@ -125,7 +145,7 @@ main {
 .today a {
   padding: 2px 20px 4px;
   background: var(--tape);
-  color: var(--ink);
+  color: var(--tape-ink);
   font-family: var(--serif);
   font-size: 2rem;
   font-weight: 900;
@@ -150,7 +170,7 @@ main {
   flex: none;
   min-height: 36px;
   padding: 0 14px;
-  background: light-dark(rgb(255 253 247 / 0.75), rgb(237 230 216 / 0.14));
+  background: light-dark(rgb(255 255 255 / 0.78), rgb(240 234 224 / 0.12));
   color: var(--muted);
   font-size: 0.85rem;
   font-weight: 500;
@@ -265,6 +285,7 @@ main {
   margin: 0 0 12px;
   padding: 2px 10px;
   background: var(--tape);
+  color: var(--tape-ink);
   font-size: 0.9rem;
 }
 
@@ -329,7 +350,7 @@ a[href]:hover { text-decoration-color: var(--ink); }
 button {
   min-height: 44px;
   padding: 6px 14px;
-  border: 1px solid var(--rule);
+  border: 1px solid var(--control-border);
   border-radius: 2px;
   background: transparent;
   color: var(--ink);
@@ -370,7 +391,7 @@ button.fav:hover { color: var(--ink); }
   min-height: 44px;
   margin-bottom: 8px;
   padding: 6px 12px;
-  border: 1px solid var(--rule);
+  border: 1px solid var(--control-border);
   border-radius: 2px;
   color: var(--muted);
   font-size: 0.9rem;
@@ -431,7 +452,7 @@ input,
 select {
   min-height: 44px;
   padding: 10px 12px;
-  border: 1px solid var(--rule);
+  border: 1px solid var(--control-border);
   border-radius: 2px;
   background: var(--paper);
   color: var(--ink);

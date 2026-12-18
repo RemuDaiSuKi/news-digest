@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>收藏｜新聞日報</title>
-  <meta name="theme-color" content="#2B2A27" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0F0D0A" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#242320" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#100E0C" media="(prefers-color-scheme: dark)">
   <script>
     // 外觀設定要在畫面出現前套用，避免先閃一下另一種顏色；設定頁切換時也呼叫 applyTheme
     function applyTheme(theme) {
@@ -15,7 +15,7 @@
       else delete root.dataset.theme;
       for (const m of document.querySelectorAll('meta[name="theme-color"]')) {
         const scheme = root.dataset.theme ?? (m.media.includes("dark") ? "dark" : "light");
-        m.content = scheme === "dark" ? "#0F0D0A" : "#2B2A27";
+        m.content = scheme === "dark" ? "#100E0C" : "#242320";
       }
     }
     try { applyTheme(localStorage.getItem("news-digest.theme")); } catch {}
