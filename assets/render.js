@@ -2,8 +2,9 @@
 // toDom 才轉成真正的元素，而且只用 createElement／createTextNode 和白名單屬性，AI 的文字永遠是純文字。
 
 const TAGS = new Set(["div", "section", "nav", "h2", "p", "ul", "li", "a", "span", "details", "summary", "button"]);
-const ATTRS = new Set(["class", "href", "target", "rel", "aria-current", "aria-label", "type", "data-topic", "open", "aria-pressed", "aria-hidden", "data-url", "data-kind"]);
-const DATE_LINK = /^\?d=\d{4}-\d{2}-\d{2}$/; // 切換日期的站內連結，唯一允許的非 https href
+const ATTRS = new Set(["class", "href", "target", "rel", "aria-current", "aria-label", "type", "data-topic", "open", "aria-pressed", "aria-hidden", "data-url", "data-kind", "id"]);
+const DATE_LINK = /^\?d=\d{4}-\d{2}-\d{2}$/; // 切換日期的站內連結
+const TOPIC_LINK = /^#t-\d+$/; // 今日目錄跳到領域的錨點
 const WEEKDAYS = "日一二三四五六";
 
 export function isSafeUrl(url) {
@@ -54,11 +55,11 @@ function article(a, topicName, kind) {
   );
 }
 
-function renderTopic(topic) {
+function renderTopic(topic, i) {
   const briefs = Array.isArray(topic.briefs) ? topic.briefs : [];
   return h(
     "section",
-    { class: `topic ${topic.tier === "heavy" ? "heavy" : "light"}` },
+    { class: `topic ${topic.tier === "heavy" ? "heavy" : "light"}`, id: `t-${i}` },
     h(
       "details",
       { class: "topic-body", open: "" },
@@ -86,7 +87,7 @@ export function formatDateLine(digest) {
   const [y, m, d] = digest.date.split("-").map(Number);
   const weekday = WEEKDAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
   const time = typeof digest.generated_at === "string" ? digest.generated_at.slice(11, 16) : "";
-  return `${digest.date.replaceAll("-", "/")}（${weekday}）・${time} 更新`;
+  return `星期${weekday}・${time} 更新`;
 }
 
 export function renderDigest(digest) {
@@ -94,7 +95,7 @@ export function renderDigest(digest) {
   return h(
     "div",
     { class: "digest" },
-    h("p", { class: "date-line" }, formatDateLine(digest)),
+    h("nav", { class: "toc", "aria-label": "今日目錄" }, digest.topics.map((t, i) => h("a", { href: `#t-${i}` }, t.name))),
     digest.topics.map(renderTopic),
     suggestions.length
       ? h(
@@ -110,7 +111,7 @@ export function renderDigest(digest) {
                 {},
                 h("span", { class: "suggestion-name" }, s.name),
                 h("span", { class: "reason" }, s.reason),
-                h("button", { type: "button", class: "add-topic", "data-topic": s.name, "aria-label": `加入「${s.name}」` }, "+"),
+                h("button", { type: "button", class: "add-topic", "data-topic": s.name, "aria-label": `加入「${s.name}」` }, "＋ 加入"),
               ),
             ),
           ),
@@ -144,11 +145,13 @@ export function renderNotice(text) {
   return h("p", { class: "notice" }, text);
 }
 
-export function renderDateNav(dates, shown) {
+// 正在看的那天是一大段膠帶，旁邊寫星期和更新時間；其他天收成一排可以橫向滑動的小膠帶
+export function renderDateNav(dates, shown, note = "") {
   return h(
     "nav",
     { class: "date-nav", "aria-label": "切換日期" },
-    dates.map((d) => h("a", d === shown ? { href: `?d=${d}`, "aria-current": "page" } : { href: `?d=${d}` }, shortDate(d))),
+    h("div", { class: "today" }, h("a", { href: `?d=${shown}`, "aria-current": "page" }, shortDate(shown)), note ? h("span", { class: "day-note" }, note) : null),
+    h("div", { class: "past" }, dates.filter((d) => d !== shown).map((d) => h("a", { href: `?d=${d}` }, shortDate(d)))),
   );
 }
 
@@ -157,7 +160,7 @@ export function toDom(node, doc = document) {
   if (!TAGS.has(node.tag)) throw new Error(`不允許的標籤：${node.tag}`);
   const el = doc.createElement(node.tag);
   for (const [key, value] of Object.entries(node.attrs)) {
-    if (!ATTRS.has(key) || (key === "href" && !isSafeUrl(value) && !DATE_LINK.test(value))) continue;
+    if (!ATTRS.has(key) || (key === "href" && !isSafeUrl(value) && !DATE_LINK.test(value) && !TOPIC_LINK.test(value))) continue;
     el.setAttribute(key, value);
   }
   el.append(...node.children.map((c) => toDom(c, doc)));

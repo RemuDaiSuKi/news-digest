@@ -1,4 +1,4 @@
-import { renderDigest, renderDateNav, renderNotice, renderMessage, toDom } from "./render.js";
+import { renderDigest, renderDateNav, renderNotice, renderMessage, toDom, formatDateLine } from "./render.js";
 import { taipeiToday, pickDate, staleNotice } from "./dates.js";
 import { createClient, addTopic, loadToken } from "./topics.js";
 import { FAVORITES_PATH, toEntry, toggleFavorite } from "./favorites.js";
@@ -87,6 +87,9 @@ async function onAddTopic(button) {
 }
 
 app.addEventListener("click", (event) => {
+  // 今日目錄跳到收起來的領域時先展開
+  const tocLink = event.target.closest(".toc a");
+  if (tocLink) document.querySelector(tocLink.getAttribute("href") + " details.topic-body")?.setAttribute("open", "");
   const button = event.target.closest("button");
   if (!button || button.disabled) return;
   if (button.classList.contains("fav")) onFavorite(button);
@@ -120,7 +123,7 @@ try {
   digest = await getJson(`data/digests/${shown}.json`);
   const notice = staleNotice(shown, dates[0], taipeiToday());
   app.replaceChildren(
-    toDom(renderDateNav(dates, shown)),
+    toDom(renderDateNav(dates, shown, formatDateLine(digest))),
     ...(notice ? [toDom(renderNotice(notice))] : []),
     toDom(renderDigest(digest)),
   );

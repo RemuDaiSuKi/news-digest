@@ -64,6 +64,13 @@ describe("renderDigest", () => {
     assert.equal(textOf(all(item, byClass("meta"))[0]), "Reuters · 11/21");
   });
 
+  test("lists every topic in the 今日目錄 and links it to its section", () => {
+    const tree = renderDigest(digest());
+    const [toc] = all(tree, byClass("toc"));
+    assert.deepEqual(all(toc, (n) => n.tag === "a").map((a) => [a.attrs.href, textOf(a)]), [["#t-0", "AI"], ["#t-1", "NBA"]]);
+    assert.deepEqual(all(tree, byClass("topic")).map((s) => s.attrs.id), ["t-0", "t-1"]);
+  });
+
   test("wraps each topic in an open details whose summary is the topic title", () => {
     const [body] = all(renderDigest(digest()), byClass("topic-body"));
     assert.equal(body.tag, "details");
@@ -108,7 +115,7 @@ describe("renderDigest", () => {
     const [button] = all(renderDigest(digest()), byClass("add-topic"));
     assert.equal(button.tag, "button");
     assert.deepEqual(button.attrs, { type: "button", class: "add-topic", "data-topic": "半導體", "aria-label": "加入「半導體」" });
-    assert.equal(textOf(button), "+");
+    assert.equal(textOf(button), "＋ 加入");
   });
 
   test("keeps a title with <script> as plain text", () => {
@@ -143,9 +150,10 @@ describe("renderDigest", () => {
     const d = digest();
     d.topics[0].items[0].url = "javascript:alert(1)";
     d.topics[0].briefs[0].url = "JAVASCRIPT:alert(1)";
-    const links = all(renderDigest(d), (n) => n.tag === "a");
-    assert.equal(links[0].attrs.href, undefined);
-    assert.equal(all(renderDigest(d), byClass("brief"))[0].children[0].attrs.href, undefined);
+    const tree = renderDigest(d);
+    const linkIn = (cls) => all(all(tree, byClass(cls))[0], (n) => n.tag === "a")[0];
+    assert.equal(linkIn("item").attrs.href, undefined);
+    assert.equal(linkIn("brief").attrs.href, undefined);
   });
 
   test("renders the sample digest with all 7 topics", () => {
@@ -155,11 +163,12 @@ describe("renderDigest", () => {
 
 describe("renderDateNav", () => {
   test("links each date with ?d= and marks the one shown", () => {
-    const nav = renderDateNav(["2026-11-22", "2026-11-21"], "2026-11-21");
+    const nav = renderDateNav(["2026-11-22", "2026-11-21"], "2026-11-21", "星期六・06:04 更新");
     const links = all(nav, (n) => n.tag === "a");
-    assert.deepEqual(links.map((a) => [a.attrs.href, textOf(a)]), [["?d=2026-11-22", "11/22"], ["?d=2026-11-21", "11/21"]]);
-    assert.equal(links[1].attrs["aria-current"], "page");
-    assert.equal(links[0].attrs["aria-current"], undefined);
+    assert.deepEqual(links.map((a) => [a.attrs.href, textOf(a)]), [["?d=2026-11-21", "11/21"], ["?d=2026-11-22", "11/22"]]);
+    assert.equal(links[0].attrs["aria-current"], "page");
+    assert.equal(links[1].attrs["aria-current"], undefined);
+    assert.equal(textOf(all(nav, byClass("day-note"))[0]), "星期六・06:04 更新");
   });
 });
 
@@ -173,7 +182,7 @@ describe("renderNotice", () => {
 
 describe("formatDateLine", () => {
   test("shows the date with the weekday and the update time", () => {
-    assert.equal(formatDateLine(digest()), "2026/11/22（日）・06:04 更新");
+    assert.equal(formatDateLine(digest()), "星期日・06:04 更新");
   });
 });
 
@@ -211,6 +220,11 @@ describe("toDom", () => {
   test("drops attributes outside the allow list and unsafe hrefs", () => {
     const el = toDom({ tag: "a", attrs: { href: "javascript:alert(1)", onclick: "alert(1)", class: "x" }, children: [] }, fakeDoc);
     assert.deepEqual(el.attrs, { class: "x" });
+  });
+
+  test("keeps a #t-N topic anchor but drops other fragments", () => {
+    assert.equal(toDom({ tag: "a", attrs: { href: "#t-3" }, children: [] }, fakeDoc).attrs.href, "#t-3");
+    assert.equal(toDom({ tag: "a", attrs: { href: "#x" }, children: [] }, fakeDoc).attrs.href, undefined);
   });
 
   test("keeps a ?d=YYYY-MM-DD date link but drops other relative hrefs", () => {
