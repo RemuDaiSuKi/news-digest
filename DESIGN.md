@@ -17,6 +17,8 @@ colors:
   night-ink: "#EDE6D8"
   night-faded: "#ADA493"
   night-rule: "#3D362C"
+  header-ink-bar: "#2B2A27"
+  night-header-bar: "#0F0D0A"
 typography:
   display:
     fontFamily: "Noto Serif TC, Source Han Serif TC, Songti TC, PMingLiU, serif"
@@ -66,11 +68,12 @@ components:
     padding: "12px 4px 12px 14px"
   date-tab:
     backgroundColor: "{colors.clipping-paper}"
-    textColor: "{colors.press-ink}"
-    padding: "2px 12px"
+    textColor: "{colors.faded-ink}"
+    padding: "2px 16px"
+    height: "36px"
   date-tab-current:
-    backgroundColor: "{colors.press-ink}"
-    textColor: "{colors.label-ink}"
+    backgroundColor: "{colors.masking-tape}"
+    textColor: "{colors.press-ink}"
   button-primary:
     backgroundColor: "{colors.press-ink}"
     textColor: "{colors.clipping-paper}"
@@ -91,7 +94,8 @@ components:
     rounded: "{rounded.pill}"
     size: "44px"
   header:
-    backgroundColor: "{colors.kraft-ground}"
+    backgroundColor: "{colors.header-ink-bar}"
+    textColor: "{colors.label-ink}"
     height: "56px"
 ---
 
@@ -127,6 +131,7 @@ components:
 - **Pencil Rule**（#D8CDB6）：分隔虛線、輸入框邊線。
 - **Tape Underline**（#C9A25A）：新聞標題連結的底線。
 - **Correction Red**（#B3261E）：只用在錯誤訊息和刪除按鈕。
+- **Header Ink Bar**（#2B2A27，深色模式 #0F0D0A）：固定頁首的底色，跟下面捲動的牛皮紙分開。
 
 ### Named Rules
 **The Tape Rule.** 黃色只能是膠帶：收藏、選取、注意事項。不拿它當按鈕或標題的顏色。
@@ -179,10 +184,10 @@ components:
 每個領域最後一顆，靠右，細邊框加向上箭頭和「收起」兩字；收起後頁面捲回這個領域的標籤帶。
 
 ### 頁首
-牛皮紙底、底部一條鉛筆線、固定在最上方。左邊是返回圖示（設定頁、收藏頁）和刊頭，右邊是收藏、設定圖示，都是 44px 圓形按下範圍，各自有讀屏用的文字標籤。
+墨色長條、紙色字，底色滿版、內容跟閱讀欄對齊，下緣一層柔和陰影，固定在最上方。左邊是返回圖示（設定頁、收藏頁）和刊頭，右邊是收藏、設定圖示，都是 44px 圓形按下範圍，各自有讀屏用的文字標籤。
 
-### 日期籤
-白色小紙籤、等寬數字；目前這天換成黑色標籤。
+### 日期膠帶（Signature）
+每個日期是一段撕下來的紙膠帶：兩端鋸齒撕口（clip-path），相鄰兩段一左一右各歪 1° 多。其他天是半透明白膠帶、Faded Ink 字；目前這天是黃色紙膠帶、Press Ink 粗字、放大 1.08 倍歪 -2.5°。
 
 ### 按鈕和輸入框
 主要按鈕是墨色實心、紙色字；次要按鈕透明底、墨色邊框；刪除用 Correction Red 邊框。輸入框用牛皮紙底、鉛筆線邊框。焦點一律是 2px Tape Edge 外框。

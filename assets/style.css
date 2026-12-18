@@ -14,6 +14,9 @@
   --link-line: light-dark(#C9A25A, #8E7444);
   --shadow: light-dark(rgb(60 40 10 / 0.14), rgb(0 0 0 / 0.45));
   --danger: light-dark(#B3261E, #FF8A80);
+  --header-bg: light-dark(#2B2A27, #0F0D0A);
+  --header-ink: light-dark(#F3ECDD, #EDE6D8);
+  --header-hover: light-dark(#45433E, #2B2620);
   --serif: "Noto Serif TC", "Source Han Serif TC", "Songti TC", "PMingLiU", serif;
   --sans: system-ui, -apple-system, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
   --header-h: 56px;
@@ -55,12 +58,12 @@ main {
   display: flex;
   align-items: center;
   gap: 4px;
-  max-width: 42rem;
   height: var(--header-h);
-  margin: 0 auto;
-  padding: 0 8px 0 16px;
-  background: var(--ground);
-  border-bottom: 1px solid var(--rule);
+  /* 底色滿版，內容跟下面的閱讀欄對齊 */
+  padding: 0 max(8px, calc((100% - 42rem) / 2 + 8px)) 0 max(16px, calc((100% - 42rem) / 2 + 16px));
+  background: var(--header-bg);
+  color: var(--header-ink);
+  box-shadow: 0 2px 6px var(--shadow);
 }
 
 .site-header h1 {
@@ -73,7 +76,7 @@ main {
 }
 
 .site-header .back + h1 { margin-left: 4px; }
-.site-header:has(.back) { padding-left: 4px; }
+.site-header:has(.back) { padding-left: max(4px, calc((100% - 42rem) / 2 + 4px)); }
 
 .header-actions { display: flex; gap: 2px; }
 
@@ -83,10 +86,10 @@ main {
   width: 44px;
   height: 44px;
   border-radius: 999px;
-  color: var(--ink);
+  color: inherit;
 }
 
-.icon-link:hover { background: var(--rule); }
+.icon-link:hover { background: var(--header-hover); }
 
 /* 圖示：同一種線寬的 SVG 當遮罩，顏色跟著文字 */
 .icon {
@@ -106,25 +109,39 @@ main {
 .icon-chevron-up { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 15l6-6 6 6'/%3E%3C/svg%3E"); }
 
 /* 日期切換：像夾在頁邊的小紙籤，目前這天是黑色標籤 */
+/* 日期切換：一段段撕下來的紙膠帶，兩端是鋸齒撕口；今天這段是黃色膠帶，其他是半透明的白膠帶 */
 .date-nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin: 16px 0 8px;
+  gap: 10px 6px;
+  margin: 20px 0 8px;
 }
 
 .date-nav a {
-  padding: 2px 12px;
-  background: var(--paper);
-  color: var(--ink);
+  --torn: polygon(0 8%, 6px 0, 0 22%, 5px 36%, 0 50%, 6px 64%, 0 78%, 5px 92%, 0 100%, 100% 100%, calc(100% - 6px) 88%, 100% 74%, calc(100% - 5px) 60%, 100% 46%, calc(100% - 6px) 32%, 100% 18%, calc(100% - 5px) 6%, 100% 0);
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 16px;
+  background: light-dark(rgb(255 253 247 / 0.75), rgb(237 230 216 / 0.14));
+  color: var(--muted);
   font-size: 0.9rem;
   font-weight: 500;
   font-variant-numeric: tabular-nums;
   text-decoration: none;
-  box-shadow: 0 1px 2px var(--shadow);
+  clip-path: var(--torn);
+  transform: rotate(-1.5deg);
 }
 
-.date-nav a[aria-current="page"] { background: var(--label); color: var(--label-ink); }
+.date-nav a:nth-child(even) { transform: rotate(1.2deg); }
+.date-nav a:hover { color: var(--ink); }
+
+.date-nav a[aria-current="page"] {
+  background: var(--tape);
+  color: var(--ink);
+  font-weight: 700;
+  transform: rotate(-2.5deg) scale(1.08);
+}
 
 .notice {
   margin: 8px 0 0;
@@ -134,10 +151,11 @@ main {
   font-size: 0.95rem;
 }
 
+.message { margin-top: 20px; }
+
 .date-line,
 .message {
-  margin-top: 20px;
-  margin: 4px 0 24px;
+  margin-bottom: 24px;
   color: var(--muted);
   font-size: 0.9rem;
   font-variant-numeric: tabular-nums;

@@ -5,6 +5,30 @@ import { FAVORITES_PATH, toEntry, toggleFavorite } from "./favorites.js";
 
 const app = document.getElementById("app");
 let digest = null;
+let shown = null;
+
+// 收合了哪些領域、捲到哪裡，存在這個分頁的 sessionStorage；去設定頁再回來時還原，換一天就不套用
+const VIEW_KEY = "news-digest.view";
+
+function loadView() {
+  try {
+    const view = JSON.parse(sessionStorage.getItem(VIEW_KEY));
+    return view?.date === shown ? view : null;
+  } catch {
+    return null;
+  }
+}
+
+function saveView() {
+  if (!shown) return;
+  const collapsed = [...app.querySelectorAll("details.topic-body:not([open]) h2")].map((h) => h.textContent);
+  try {
+    sessionStorage.setItem(VIEW_KEY, JSON.stringify({ date: shown, collapsed, scrollY: Math.round(scrollY) }));
+  } catch {} // 不能存只是回來時全部展開
+}
+
+app.addEventListener("toggle", saveView, true); // toggle 不會冒泡，用捕獲階段
+addEventListener("pagehide", saveView);
 
 // 從日報找回 data-url 對應的那則新聞
 function findArticle(url, kind) {
@@ -92,7 +116,7 @@ async function loadFavorites() {
 try {
   const { dates } = await getJson("data/index.json");
   if (!dates?.length) throw new Error("還沒有任何日報");
-  const shown = pickDate(dates, new URLSearchParams(location.search).get("d"));
+  shown = pickDate(dates, new URLSearchParams(location.search).get("d"));
   digest = await getJson(`data/digests/${shown}.json`);
   const notice = staleNotice(shown, dates[0], taipeiToday());
   app.replaceChildren(
@@ -100,6 +124,13 @@ try {
     ...(notice ? [toDom(renderNotice(notice))] : []),
     toDom(renderDigest(digest)),
   );
+  const view = loadView();
+  if (view) {
+    for (const details of app.querySelectorAll("details.topic-body")) {
+      if (view.collapsed.includes(details.querySelector("h2").textContent)) details.open = false;
+    }
+    scrollTo(0, view.scrollY);
+  }
   loadFavorites()
     .then((d) => markFavorites(new Set(d.favorites.map((f) => f.url))))
     .catch(() => {}); // 讀不到收藏只是書籤不亮，日報照常顯示
