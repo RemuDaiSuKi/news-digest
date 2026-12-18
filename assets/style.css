@@ -186,18 +186,20 @@ main {
 
 .topic-head::-webkit-details-marker { display: none; }
 
-/* 領域名稱像一條貼歪一點的黑色標籤帶 */
+/* 領域名稱像從報紙剪下來的標題：白紙條上的大明體，下面一條雙底線 */
 .topic h2 {
   margin: 0;
-  padding: 2px 14px 4px;
-  background: var(--label);
-  color: var(--label-ink);
+  padding: 6px 16px 8px;
+  background: var(--paper);
+  color: var(--ink);
+  border-bottom: 3px double var(--ink);
+  box-shadow: 0 1px 2px var(--shadow), 0 3px 8px var(--shadow);
   font-family: var(--serif);
-  font-size: 1.6rem;
+  font-size: 1.9rem;
   font-weight: 900;
-  line-height: 1.3;
+  line-height: 1.25;
   letter-spacing: 0.04em;
-  transform: rotate(-1.2deg);
+  transform: rotate(-1deg);
 }
 
 .topic-head::after {
