@@ -1,0 +1,202 @@
+---
+name: 新聞日報
+description: 一個人的繁中晨間剪報簿
+colors:
+  kraft-ground: "#E9E0CC"
+  clipping-paper: "#FFFDF7"
+  press-ink: "#2B2A27"
+  faded-ink: "#645C4F"
+  pencil-rule: "#D8CDB6"
+  masking-tape: "#D9A441"
+  tape-edge: "#B8862F"
+  tape-underline: "#C9A25A"
+  label-ink: "#F3ECDD"
+  correction-red: "#B3261E"
+  night-ground: "#1F1B16"
+  night-paper: "#2B2620"
+  night-ink: "#EDE6D8"
+  night-faded: "#ADA493"
+  night-rule: "#3D362C"
+typography:
+  display:
+    fontFamily: "Noto Serif TC, Source Han Serif TC, Songti TC, PMingLiU, serif"
+    fontSize: "1.6rem"
+    fontWeight: 900
+    lineHeight: 1.3
+    letterSpacing: "0.04em"
+  masthead:
+    fontFamily: "Noto Serif TC, Source Han Serif TC, Songti TC, PMingLiU, serif"
+    fontSize: "1.35rem"
+    fontWeight: 900
+    letterSpacing: "0.08em"
+  body:
+    fontFamily: "system-ui, -apple-system, Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif"
+    fontSize: "17px"
+    fontWeight: 400
+    lineHeight: 1.75
+  headline:
+    fontFamily: "system-ui, -apple-system, Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif"
+    fontSize: "17px"
+    fontWeight: 700
+    lineHeight: 1.75
+  label:
+    fontFamily: "system-ui, -apple-system, Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif"
+    fontSize: "0.82rem"
+    fontWeight: 400
+    fontFeature: "tnum"
+rounded:
+  paper: "0px"
+  control: "2px"
+  pill: "999px"
+spacing:
+  xs: "4px"
+  sm: "8px"
+  md: "16px"
+  lg: "32px"
+components:
+  topic-label:
+    backgroundColor: "{colors.press-ink}"
+    textColor: "{colors.label-ink}"
+    typography: "{typography.display}"
+    padding: "2px 14px 4px"
+  clipping:
+    backgroundColor: "{colors.clipping-paper}"
+    textColor: "{colors.press-ink}"
+    rounded: "{rounded.paper}"
+    padding: "12px 4px 12px 14px"
+  date-tab:
+    backgroundColor: "{colors.clipping-paper}"
+    textColor: "{colors.press-ink}"
+    padding: "2px 12px"
+  date-tab-current:
+    backgroundColor: "{colors.press-ink}"
+    textColor: "{colors.label-ink}"
+  button-primary:
+    backgroundColor: "{colors.press-ink}"
+    textColor: "{colors.clipping-paper}"
+    rounded: "{rounded.control}"
+    padding: "8px 14px"
+  button-secondary:
+    backgroundColor: "{colors.clipping-paper}"
+    textColor: "{colors.press-ink}"
+    rounded: "{rounded.control}"
+    padding: "8px 14px"
+  bookmark:
+    textColor: "{colors.faded-ink}"
+    size: "44px"
+  bookmark-saved:
+    textColor: "{colors.tape-edge}"
+  icon-link:
+    textColor: "{colors.press-ink}"
+    rounded: "{rounded.pill}"
+    size: "44px"
+  header:
+    backgroundColor: "{colors.kraft-ground}"
+    height: "56px"
+---
+
+# Design System: 新聞日報
+
+## Overview
+
+**Creative North Star: "早晨的剪報簿"**
+
+每天早上翻開一本自己的剪報簿：牛皮紙頁上，領域名稱是一條貼歪一點的黑色標籤帶，當天的總結直接寫在頁面上，每則新聞是一張剪下來的白色紙片，想留下的就多貼一條黃色紙膠帶。整個介面只有紙、墨和膠帶三種材料，靠它們分出層次，不靠漸層、玻璃或彩色色塊。
+
+這是一個閱讀頁面。剪報簿的世界只出現在外框：頁首、標籤帶、紙片的邊緣和陰影、膠帶。閱讀欄保持安靜：正常的內文字級、足夠的對比、一欄到底，不旋轉紙片、不在文字後面放任何花樣。拒絕的樣子：一般新聞 App 的白底圓角卡片、彩色分類標籤、拍立得或手帳式的可愛裝飾。
+
+**Key Characteristics:**
+- 牛皮紙底、白色紙片、黑色標籤帶、黃色紙膠帶。
+- 收藏用膠帶表示，不用顏色。
+- 頁首固定在最上方，只有圖示。
+- 深色模式是夜裡的剪報簿：深褐底、暗紙片、淺墨色字。
+
+## Colors
+
+整套顏色是紙、墨、膠帶：低彩度的米褐色系，唯一帶點顏色的是黃色紙膠帶。
+
+### Primary
+- **Masking Tape**（#D9A441，以約 75% 不透明度疊在紙上）：收藏的膠帶、選取文字、注意事項的底色。
+- **Tape Edge**（#B8862F）：已收藏的書籤圖示、焦點框。
+
+### Neutral
+- **Kraft Ground**（#E9E0CC）：頁面底色和頁首。
+- **Clipping Paper**（#FFFDF7）：新聞紙片、設定面板、日期籤。
+- **Press Ink**（#2B2A27）：內文、標題，以及黑色標籤帶的底色。
+- **Faded Ink**（#645C4F）：來源、日期、說明文字、未收藏的書籤。
+- **Pencil Rule**（#D8CDB6）：分隔虛線、輸入框邊線。
+- **Tape Underline**（#C9A25A）：新聞標題連結的底線。
+- **Correction Red**（#B3261E）：只用在錯誤訊息和刪除按鈕。
+
+### Named Rules
+**The Tape Rule.** 黃色只能是膠帶：收藏、選取、注意事項。不拿它當按鈕或標題的顏色。
+
+**The Two Themes Rule.** 每個顏色都用 `light-dark()` 成對定義，深色版本是夜裡的同一本剪報簿（#1F1B16 底、#2B2620 紙、#EDE6D8 墨）。不能只寫淺色值。
+
+## Typography
+
+**Display Font:** 明體（Noto Serif TC → Source Han Serif TC → Songti TC → 新細明體），只用在刊頭和領域標籤帶，900 字重，像印在標籤上的粗字。
+**Body Font:** 裝置內建的黑體（system-ui → Noto Sans TC → PingFang TC → 微軟正黑體），所有閱讀內容都用它。
+
+### Hierarchy
+- **Masthead**（900，1.35rem，字距 0.08em）：頁首的「新聞日報」「設定」「收藏」。
+- **Display**（900，1.6rem，行高 1.3）：領域標籤帶。
+- **Headline**（700，17px）：新聞標題連結，加 2px 膠帶色底線、偏移 5px。
+- **Body**（400，17px，行高 1.75，總結最寬 65ch）：總結和一句話說明（一句話說明為 0.95rem）。
+- **Label**（400，0.82rem，等寬數字）：來源和日期。
+
+## Layout
+
+單欄，最寬 42rem 置中，左右各 16px。頁首 56px 高、固定在最上方，捲動定位會預留頁首高度。每個領域之間隔 32px，紙片之間隔 14px。所有可點的東西至少 44×44px。
+
+## Elevation & Depth
+
+只有一種深度：紙片貼在牛皮紙上。紙片、面板和日期籤用同一組柔和陰影；頁面本身是平的。
+
+**Shadow Vocabulary**
+- **Clipping**（`0 1px 2px rgb(60 40 10 / 0.14), 0 3px 8px rgb(60 40 10 / 0.14)`）：新聞紙片、延伸推薦、設定面板。
+- **Tab**（`0 1px 2px rgb(60 40 10 / 0.14)`）：日期籤。
+
+### Named Rules
+**The Paper Rule.** 深度只來自「紙貼在紙上」。不用玻璃、模糊、彩色光暈或硬邊位移陰影。
+
+## Shapes
+
+紙片是剪刀剪的直角（0px）。按鈕和輸入框幾乎是直角（2px）。只有圖示按鈕的按下範圍和「+」加入鈕是圓的。標籤帶和設定面板標題稍微旋轉（-1° 到 -1.2°），內文和紙片不旋轉。
+
+## Components
+
+### 領域標籤帶（Signature）
+黑色標籤帶上的反白明體大字，向左歪 1.2°。點整列可以收合；右邊的箭頭在展開時朝上。收合後標籤帶淡到 70%。
+
+### 新聞紙片
+白色紙片，左邊是標題、一句話說明、來源日期，右邊是書籤鈕。快訊是內距較小的細紙條，標題用 500 字重。
+
+### 收藏膠帶與書籤鈕（Signature）
+書籤鈕 44×44px：沒收藏是空心、Faded Ink；收藏後實心、Tape Edge，紙片上緣中間多貼一條 72×18px、歪 -2° 的黃色紙膠帶。
+
+### 底部收起鈕
+每個領域最後一顆，靠右，細邊框加向上箭頭和「收起」兩字；收起後頁面捲回這個領域的標籤帶。
+
+### 頁首
+牛皮紙底、底部一條鉛筆線、固定在最上方。左邊是返回圖示（設定頁、收藏頁）和刊頭，右邊是收藏、設定圖示，都是 44px 圓形按下範圍，各自有讀屏用的文字標籤。
+
+### 日期籤
+白色小紙籤、等寬數字；目前這天換成黑色標籤。
+
+### 按鈕和輸入框
+主要按鈕是墨色實心、紙色字；次要按鈕透明底、墨色邊框；刪除用 Correction Red 邊框。輸入框用牛皮紙底、鉛筆線邊框。焦點一律是 2px Tape Edge 外框。
+
+## Do's and Don'ts
+
+### Do:
+- **Do** 把新的內容區塊做成白色紙片（#FFFDF7）貼在牛皮紙（#E9E0CC）上，用 Clipping 陰影。
+- **Do** 用膠帶表示「被留下來的」東西，例如收藏。
+- **Do** 圖示用同一種 1.8 線寬的 SVG 遮罩，顏色跟著文字。
+- **Do** 每個新顏色都同時給淺色和深色值。
+
+### Don't:
+- **Don't** 旋轉或裝飾閱讀中的文字和紙片，世界感只放在標籤帶、頁首和膠帶。
+- **Don't** 加圓角卡片、彩色分類標籤、漸層文字或玻璃效果。
+- **Don't** 用 emoji 或 Unicode 符號當圖示。
+- **Don't** 從外部載入字型（會變成外部服務，要先問使用者）。
