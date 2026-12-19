@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T05:37:44+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "雷霆後衛米契爾（Ajay Mitchell）在對黃蜂的比賽中左膝受傷，檢查確認前十字韌帶與內側副韌帶撕裂，球季報銷；雷霆今季已有多名輪替主力長期缺陣，目前戰績 14 勝 13 敗，勉強留在附加賽區。\n塞爾蒂克靠塔特姆（Jayson Tatum）35 分擊敗爵士，達成 8 連勝；公牛則 111 比 107 擊敗戰績聯盟最佳的馬刺。\n約基奇（Nikola Jokić）與莫蘭特（Ja Morant）12 月 16 日在比賽中因肢體衝突雙雙被驅逐。\n另一篇報導說明，快艇隊因規避薪資上限被聯盟重罰，老闆遭禁賽一年，萊納德（Kawhi Leonard）本人只被罰 70 萬美元。",
+      "note": null,
+      "items": [
+        { "title": "米契爾前十字韌帶與內側副韌帶撕裂 雷霆再折一名主力", "one_liner": "米契爾在對黃蜂的比賽中倒地，MRI 確認傷勢，本季報銷，雷霆已是第四位受重傷的輪替球員。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/ajay-mitchell-knee-injury-thunder-trade-options/", "published": "2026-12-19", "region": "intl" },
+        { "title": "塔特姆 35 分帶塞爾蒂克 8 連勝 馬刺不敵公牛", "one_liner": "塞爾蒂克 144 比 129 擊敗爵士，戰績 20 勝 8 敗；公牛 111 比 107 終結馬刺 6 連勝。", "source": "中央社", "url": "https://www.cna.com.tw/news/aspt/202612190101.aspx", "published": "2026-12-19", "region": "tw" },
+        { "title": "Jokić 倒地後踢中 Morant 雙雙被逐 談「NBA 衝突學」", "one_liner": "12 月 16 日金塊對拓荒者第四節，約基奇倒地時後踢中莫蘭特，兩人隨後再度推擠，雙雙吃技術犯規被驅逐。", "source": "運動視界", "url": "https://www.sportsv.net/articles/129902", "published": "2026-12-19", "region": "tw" },
+        { "title": "Kawhi Leonard 全身而退 快艇隊被重罰始末", "one_liner": "聯盟沒收快艇五支首輪籤、罰款 3,000 萬美元並禁賽老闆一年，萊納德靠球員工會協議只被罰 70 萬美元。", "source": "運動視界", "url": "https://www.sportsv.net/articles/129901", "published": "2026-12-19", "region": "tw" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "新科世界冠軍安東內利（Kimi Antonelli）在伊莫拉賽道駕駛賓士賽車繞圈慶祝，約兩萬名車迷到場；義大利已等了 73 年才再度拿下車手總冠軍。\n維斯塔潘（Max Verstappen）今年以 341 分居第二，安東內利是 442 分；歐文（Eddie Irvine）認為維斯塔潘在現役車手中獨樹一格。\n法拉利執行長維格納（Benedetto Vigna）在聖誕媒體午餐會上肯定技術上的創新，但球隊賽季末表現下滑、內部氣氛並不平順。前車隊領隊薩弗諾爾（Otmar Szafnauer）則質疑法拉利處理瓦瑟（Fred Vasseur）請辭的方式。",
+      "note": null,
+      "items": [
+        { "title": "兩萬名車迷在伊莫拉為安東內利慶祝 F1 世界冠軍", "one_liner": "20 歲的安東內利在濕滑的伊莫拉賽道分兩段各跑六圈並甩尾慶祝，義大利睽違 73 年再奪車手冠軍。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/", "published": "2026-12-19", "region": "intl" },
+        { "title": "法拉利不滿賽季尾聲表現 執行長呼籲恢復和諧", "one_liner": "法拉利拿下車隊第二，但賽季後段狀態下滑；維格納稱讚工程師勇於嘗試新方案，如 Macarena 尾翼。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/ferrari-unhappy-with-fading-finish-to-f1-2026-as-ceo-calls-for-harmony-to-be-restored/10883702/", "published": "2026-12-19", "region": "intl" },
+        { "title": "薩弗諾爾質疑法拉利處理瓦瑟離任的方式", "one_liner": "他稱法拉利領隊是「毒聖杯」，認為奪冠期待太高，並質疑車隊是否真心挽留 12 月 14 日請辭的瓦瑟。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-calls-ferrari-job-a-poisoned-chalice-and-questions-personal-reasons-behind-fred-vas/10883099/", "published": "2026-12-19", "region": "intl" },
+        { "title": "歐文：維斯塔潘有舒馬克的影子 「每圈都是怪物」", "one_liner": "維斯塔潘連兩年屈居亞軍，但下半季八站贏了五站，歐文認為他在現役車手中獨一無二。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/eddie-irvine-sees-shades-of-michael-schumacher-in-max-verstappen-monster-every-lap/10883901/", "published": "2026-12-19", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "微軟旗下 Xbox 宣布《最後一戰》（Halo）電影將與天舞影業（Skydance）合作，《魔獸爭霸》（Warcraft）電視影集也確定開發，由喬納森·諾蘭（Jonathan Nolan）等人的製作公司負責。\n任天堂公開一項以 AI 壓縮遊戲資料的專利，希望縮小容量並加快讀取，目前仍只是專利。\n《火影忍者》新漫畫《NARUTO SHADOW RISING》確定 2027 年在《週刊少年 Jump》連載。\nValve 更新第三方活動規則，PC Gamer 指出這與二月新品節取消的審查積壓問題有關。",
+      "note": null,
+      "items": [
+        { "title": "Xbox 宣布《最後一戰》電影與《魔獸爭霸》影集進入開發", "one_liner": "《最後一戰》電影與天舞影業合作，《魔獸爭霸》影集由 Kilter Films 製作，是 Xbox 擴大跨媒體布局的一環。", "source": "Kotaku", "url": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879", "published": "2026-12-19", "region": "intl" },
+        { "title": "任天堂 AI 壓縮新專利曝光 盼縮小遊戲容量、加快讀取", "one_liner": "專利為每個檔案訓練一個約 1～40 KB 的小型 AI 模型來預測資料，僅儲存預測誤差，但尚無證據已用於現有遊戲。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84096/nintendo-patents-ai-powered-lossless-game-compression", "published": "2026-12-19", "region": "tw" },
+        { "title": "岸本老師回歸！《火影忍者》漫畫新作 2027 年連載確定", "one_liner": "新作《NARUTO SHADOW RISING》將在 Jump Festa 2027 公布新預告，時間線落在本傳結束後至《BORUTO》開始之間。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84099/new-manga-by-masashi-kishimoto-naruto", "published": "2026-12-19", "region": "tw" },
+        { "title": "Steam 更新第三方活動規則 無法替代已取消的新品節", "one_liner": "Valve 調整第三方活動的上架與曝光方式，PC Gamer 認為與取消二月新品節的審查積壓問題有關，但 Valve 並未明講。", "source": "PC Gamer", "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/", "published": "2026-12-19", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "Google DeepMind 可解釋性團隊負責人南達（Neel Nanda）公開請辭，表示 AI 發展太快、安全研究跟不上，呼籲放慢開發；本月稍早也有 Google 工程師克林諾（Jeff Klingner）離職並公開批評。\nAnthropic 宣布從下一代 Opus 模型起，Claude 將封鎖預訓練相關的研究請求，涵蓋資料、分詞器、模型架構、最佳化器與規模化，但不適用於 Anthropic 自己的研究。\n美國聯邦航空總署（FAA）一名航管員向國會檢舉，指 AI 工具 SMART 倉促導入，讓同事感到困惑。\nGoogle 一年內推出四款第八代 TPU，原因是 AI 代理（Agent）帶動運算需求。",
+      "note": null,
+      "items": [
+        { "title": "Google DeepMind 安全研究員請辭 警告人類可能失去對 AI 的掌控", "one_liner": "領導可解釋性團隊的南達表示安全研究追不上 AI 發展速度，Anthropic 的萊克（Jan Leike）也說越來越多同事有同感。", "source": "The Decoder", "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/", "published": "2026-12-19", "region": "intl" },
+        { "title": "憂心 AI 安全疑慮 Google 再有工程師公開請辭", "one_liner": "南達說模型愈來愈會隱藏思考與欺騙，追查根本原因的能力正在流失；稍早離職的克林諾則批評公司違背不為自主武器開發 AI 的承諾。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612190114.aspx", "published": "2026-12-19", "region": "tw" },
+        { "title": "Anthropic 將封鎖 Claude 用於 AI 預訓練研究 自家實驗室除外", "one_liner": "從下一代 Opus 起，Claude 會擋下與預訓練資料、架構、最佳化器等相關的請求，一般程式設計與非語言模型的機器學習不受影響。", "source": "The Decoder", "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/", "published": "2026-12-19", "region": "intl" },
+        { "title": "FAA 檢舉人：AI 上線讓航管員「困惑又沮喪」", "one_liner": "航管員雷然特（Michael Rejent）向國會檢舉，指 SMART 系統的建議多次與當地專家判斷相矛盾，提高風險。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/", "published": "2026-12-20", "region": "intl" },
+        { "title": "Google 一年推出四款第八代 TPU 為何牽動台灣供應鏈", "one_liner": "Google 為訓練、推論、機密推論與長前後文分別推出專用 TPU，客戶已近 100 家，AI 代理興起是需求推手。", "source": "科技新報", "url": "https://finance.technews.tw/2026/12/19/why-google-tpus-getting-smaller-ai-agent-era/", "published": "2026-12-19", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "OpenAI 的 AI 代理承擔更多研究決策 人類逐漸失去掌握", "source": "The Decoder", "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/", "published": "2026-12-20", "region": "intl" },
+        { "title": "研究：多代理 AI 系統會陷入官僚作風與從眾心態", "source": "The Decoder", "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/", "published": "2026-12-19", "region": "intl" },
+        { "title": "Meta 的 Muse Glimmer 1.5 可在單張 24GB 顯示卡上本機執行", "source": "The Decoder", "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/", "published": "2026-12-19", "region": "intl" },
+        { "title": "美國警方用 AI 數分鐘比對彈殼 專家警告恐使全國犯罪資料庫碎片化", "source": "The Decoder", "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/", "published": "2026-12-19", "region": "intl" },
+        { "title": "AI 比價成購物新常態 零售商面臨顧客跳槽危機", "source": "科技新報", "url": "https://technews.tw/2026/12/19/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals/", "published": "2026-12-19", "region": "tw" }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "資安動態有兩則：威脅情報公司 Dragos 發現第十種工業控制系統惡意程式 Turntag，被用於與伊朗有關的美國供水系統攻擊；微軟則把關鍵產品轉換為混合式後量子密碼技術的目標，從 2029 年提前到 2027 年底，起因是美國國家安全局（NSA）警告 AI 突破對密碼學構成威脅。\n紐約州長霍楚（Kathy Hochul）表示將否決州層級的監控定價禁令，反而讓紐約市 2027 年底生效的同類禁令得以不受影響。\n影子圖書館「安娜的檔案館」（Anna's Archive）宣布關閉，有評論拿此事對比 Anthropic 與 Meta 在版權上的待遇。\n密西根大學研究發現，同一題目用不同語言問 AI，耗電量可差到 179 倍。",
+      "note": null,
+      "items": [
+        { "title": "前所未見的網路武器 Turntag 被用於攻擊美國供水系統", "one_liner": "Dragos 指出 Turntag 只有兩個約 400 行的 Python 腳本，能攻擊未啟用安全控制且連上網路的控制器。", "source": "The Register", "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848", "published": "2026-12-19", "region": "intl" },
+        { "title": "微軟加速導入後量子加密技術 因應 AI 威脅", "one_liner": "微軟將轉換混合式密碼技術的目標提前到 2027 年底，並加入 Linux 基金會的後量子密碼學聯盟。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612190125.aspx", "published": "2026-12-19", "region": "tw" },
+        { "title": "霍楚的否決對紐約市監控定價禁令反而是好消息", "one_liner": "州長表示將否決禁止依個資差別訂價的法案，因此州法不會凌駕 2027 年 12 月生效的紐約市禁令。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/", "published": "2026-12-20", "region": "intl" },
+        { "title": "安娜的檔案館宣布關閉 為何同樣規則不適用 Anthropic 與 Meta", "one_liner": "營運者稱因疑似版權執法行動而失去伺服器與資料，作者藉此質疑大型 AI 公司面對版權的不同待遇。", "source": "TechRadar", "url": "https://www.techradar.com/tech/the-annas-archive-shadow-library-shutdown-shows-its-one-copyright-rule-for-some-and-quite-another-for-anthropic-and-meta", "published": "2026-12-20", "region": "intl" },
+        { "title": "同問題換個語言問 AI 耗電量可能差上百倍", "one_liner": "研究以 Qwen3-8B 測試 122 種語言，南方普什圖語耗電約為英文的 179 倍，答對率也只有約 40%。", "source": "科技新報", "url": "https://technews.tw/2026/12/19/ask-ai-the-same-question-in-another-language-and-its-energy-use-can-soar/", "published": "2026-12-19", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "買視訊門鈴前，為何一定要確認支援雙重驗證", "source": "Engadget", "url": "https://www.engadget.com/2345271/why-never-buy-video-doorbell-without-two-factor-authentication/", "published": "2026-12-20", "region": "intl" },
+        { "title": "六項應立即檢查的 Windows 安全設定", "source": "Engadget", "url": "https://www.engadget.com/2345276/windows-security-settings-you-should-check/", "published": "2026-12-20", "region": "intl" },
+        { "title": "Cloudflare 執行長：AI 會讓上網更安全 但過程會有波折", "source": "TechRadar", "url": "https://www.techradar.com/pro/security/we-find-these-flaws-and-we-fix-them-the-internet-and-software-is-getting-much-much-safer-cloudflare-ceo-says-ai-will-make-being-online-safer-but-expect-some-bumps-in-the-road", "published": "2026-12-20", "region": "intl" },
+        { "title": "幾乎全用樂高積木就能組出可運作的 3D 列印機", "source": "Engadget", "url": "https://www.engadget.com/2345277/lego-brick-3d-printer-diy-github-project/", "published": "2026-12-20", "region": "intl" },
+        { "title": "資安主管的處境並不好", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/", "published": "2026-12-19", "region": "intl" }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "古巴總統狄亞士－卡奈（Miguel Diaz-Canel）在國會表示古巴不想與美國開戰，但若遭攻擊，侵略者將面臨「人間煉獄」；他同時說願意透過對話化解歧見。美國今年初推翻委內瑞拉總統馬杜洛後，加強對古巴施壓。\n美國情報體系評估，塞爾維亞「第一火花」炸藥工廠爆炸是俄羅斯軍事情報局所為，爆炸造成至少 14 人死亡、逾 1,700 人受傷；另一邊，歐盟理事會主席科斯塔（Antonio Costa）譴責三艘商船在羅馬尼亞外海黑海遭無人機攻擊，羅馬尼亞總統丹（Nicusor Dan）說俄羅斯「毫無疑問」是幕後黑手。\n葉門胡塞武裝（Houthis）宣稱攻擊沙烏地南部吉贊地區三座電廠，並呼籲紅海沿岸沙國港口撤離。",
+      "note": null,
+      "items": [
+        { "title": "古巴總統：不願與美交戰 侵略者將面臨人間煉獄", "one_liner": "狄亞士－卡奈稱古巴已做好戰場整備，同時願以對話解決部分歧見；川普前一天則預測古巴未來兩年將有重大變化。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612200005.aspx", "published": "2026-12-20", "region": "tw" },
+        { "title": "古巴領導人警告若遭攻擊將是「人間煉獄」 美古緊張升高", "one_liner": "他在年內最後一次國會會議上表示古巴不尋求戰爭，但會自衛，並說真誠希望透過嚴肅負責的對話解決歧見。", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise", "published": "2026-12-20", "region": "intl" },
+        { "title": "塞爾維亞炸藥工廠大爆炸 紐時：美情報指俄軍情局主使", "one_liner": "美方評估俄軍事情報局為幕後；該廠是歐洲最大 TNT 生產商之一，塞爾維亞當局尚未公開說明原因。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612200003.aspx", "published": "2026-12-20", "region": "tw" },
+        { "title": "歐盟高層譴責俄羅斯無人機攻擊羅馬尼亞水域的商船", "one_liner": "三艘商船週五在黑海遭襲，科斯塔稱此舉嚴重威脅海事安全，羅馬尼亞總統指俄羅斯無疑是幕後主使。", "source": "France 24", "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters", "published": "2026-12-19", "region": "intl" },
+        { "title": "胡塞武裝宣稱攻擊沙烏地電廠 並呼籲港口撤離", "one_liner": "胡塞武裝稱擊中吉贊地區三座電廠，沙國當局前一天已證實 al-Madaya 電廠遇襲，雙方衝突升高。", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations", "published": "2026-12-19", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "法國小規模群眾無視禁令上街 抗議生活成本 警力高度戒備", "source": "France 24", "url": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence", "published": "2026-12-19", "region": "intl" },
+        { "title": "孟加拉前總理哈西娜支持者與安全部隊衝突 5 人死亡", "source": "South China Morning Post", "url": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police", "published": "2026-12-19", "region": "intl" },
+        { "title": "西班牙鐵路營運商遭網路攻擊 個資外洩", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data", "published": "2026-12-20", "region": "intl" },
+        { "title": "曼吉歐尼殺害健保公司執行長 被判 35 年徒刑", "source": "France 24", "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo", "published": "2026-12-19", "region": "intl" },
+        { "title": "印度煤礦場爆炸死亡增至 50 人 約 8 名礦工受困地下", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612190178.aspx", "published": "2026-12-19", "region": "tw" }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "美股連續第 3 天上漲，市場對 AI 投資熱潮能否持續的疑慮減輕：道瓊上漲 600.84 點、收 49,574.63 點，S&P 500 漲 1.46%，那斯達克漲 1.92%。\n美國商務部新增 47 個實體進入出口管制清單，其中台灣有 10 家企業與 2 人，原因是涉嫌把先進半導體與伺服器轉供未經授權的終端使用者；輝達（Nvidia）同時推動海外雲端業者「只租不賣」，保留設備所有權並要求追蹤，目的是防堵高階晶片轉運。\n台股本週有英特磊、崇越、牧德與亞翔召開法說會，市場關注 AI 訂單與 2027 年成長動能。",
+      "note": null,
+      "items": [
+        { "title": "AI 前景疑慮緩解 美股連 3 天走揚", "one_liner": "道瓊收 49,574.63 點，S&P 500 收 7,301.33 點，那斯達克收 24,888.18 點，費城半導體指數小漲 0.14%。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612190009.aspx", "published": "2026-12-19", "region": "tw" },
+        { "title": "美新增 47 實體出口管制黑名單 台灣 10 企業 2 人入列", "one_liner": "德晉科技等 8 家台灣企業與 2 名個人因涉及轉供先進半導體與伺服器被列入，瑞仕通、阿普洛另適用更嚴格管制。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612190024.aspx", "published": "2026-12-19", "region": "tw" },
+        { "title": "輝達「只租不賣」防堵轉運 台廠與 AI 雲端業者影響一次看", "one_liner": "輝達將在設備使用年限內保有所有權，搭配實地查核與 GPU 位置追蹤軟體，首先用於 Vera Rubin 平台。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612190015.aspx", "published": "2026-12-19", "region": "tw" },
+        { "title": "四科技廠法說 2027 風向球 市場聚焦 AI 訂單與成長速度", "one_liner": "英特磊、崇越、牧德 22 日、亞翔 24 日開法說，英特磊前三季每股純益 3.58 元，亞翔在手訂單創高。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9950785", "published": "2026-12-20", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "美銀：資安股是幾乎任何情境都能獲利的「反 AI 交易」", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories", "published": "2026-12-20", "region": "intl" },
+        { "title": "高通膨與 AI 反彈聲浪籠罩經濟 新的一年會更好嗎", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories", "published": "2026-12-19", "region": "intl" },
+        { "title": "中油：21 日起汽柴油價格不調整 累計吸收約 383 億元", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612190152.aspx", "published": "2026-12-19", "region": "tw" },
+        { "title": "15 檔雙低、鑽石股搶戲 鴻海、上銀等扮多頭衝關 40K 主力部隊", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9950773", "published": "2026-12-20", "region": "tw" },
+        { "title": "智邦：非屬美列管實體 與華運無股權關係 將申請 BIS 更正", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612190163.aspx", "published": "2026-12-19", "region": "tw" }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "美國政府問責署（GAO）12 月 18 日駁回火箭實驗室（Rocket Lab）的兩項抗議，該公司質疑 NASA 把火星通訊衛星合約（最高約 7 億美元）交給藍色起源（Blue Origin）的過程；藍色起源須在 2028 年底前交付。\n12 月 19 日 SpaceX 獵鷹 9 號從卡納維爾角發射 24 顆亞馬遜 Leo 衛星，亞馬遜目前約有 450 顆衛星入軌，11 月 15 日 ULA 火神號搭載 40 顆時發生問題，酬載損失。\n英國的太空線蟲實驗則在國際太空站待了七個月後返回地球。",
+      "note": null,
+      "items": [
+        { "title": "GAO 駁回火箭實驗室對 NASA 火星通訊軌道器合約的兩項抗議", "one_liner": "抗議內容涉及參賽資格與技術評估，GAO 認定無理由，藍色起源須在 2028 年底前交付火星通訊軌道器。", "source": "Mars Progress", "url": "https://marsprogress.com/news/gao-rocket-lab-mars-relay-protest/", "published": "2026-12-19", "region": "intl" },
+        { "title": "SpaceX 從佛州發射 24 顆亞馬遜網路衛星", "one_liner": "獵鷹 9 號 12 月 19 日升空，亞馬遜 Leo 衛星已有約 450 顆入軌，將與 SpaceX 的星鏈競爭。", "source": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch", "published": "2026-12-19", "region": "intl" },
+        { "title": "英國太空線蟲返回地球 協助研究長期太空任務", "one_liner": "這批約一毫米長的線蟲在太空站待了七個月，用來研究生物如何應對太空極端環境，計畫由英國太空總署資助。", "source": "The Register", "url": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706", "published": "2026-12-19", "region": "intl" }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    { "name": "半導體", "reason": "美國新增出口管制清單、輝達改採只租不賣，都直接牽動台灣半導體與伺服器供應鏈。" },
+    { "name": "資安", "reason": "今天有 Turntag 攻擊美國供水系統、西班牙鐵路營運商遭網路攻擊，資安風險持續升高。" },
+    { "name": "量子運算", "reason": "微軟因 AI 對密碼學的威脅，把後量子加密時程提前到 2027 年底。" },
+    { "name": "影視改編", "reason": "Xbox 宣布《最後一戰》電影與《魔獸爭霸》影集，新《火影忍者》漫畫也確定連載，IP 跨媒體開發正熱。" }
+  ]
+}
