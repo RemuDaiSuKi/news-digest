@@ -1,6 +1,16 @@
 {
   "favorites": [
     {
+      "url": "https://www.cna.com.tw/news/aspt/202612120077.aspx",
+      "title": "塞爾提克擊敗馬刺奪 NBA 盃　溫班亞馬再度冠軍夢碎",
+      "one_liner": "塞爾提克以 94 比 84 勝馬刺，喬治 22 分，塔特姆（Jayson Tatum）14 分 18 籃板 7 助攻獲選 MVP。",
+      "source": "中央社",
+      "published": "2026-12-12",
+      "topic": "NBA",
+      "kind": "item",
+      "saved_at": "2026-12-19T11:53:33+08:00"
+    },
+    {
       "url": "https://www.ithome.com.tw/news/181422",
       "title": "Google 發表首款全雙工模型 Gemini Live Duplex 1",
       "one_liner": "模型能同時看、聽、講，使用者可隨時插話；Google 也將 Gemini Live 1 推向全球，支援 70 多種語言。",
@@ -11,5 +21,5 @@
       "saved_at": "2026-12-18T21:55:20+08:00"
     }
   ],
-  "updated_at": "2026-12-19T09:53:33+08:00"
+  "updated_at": "2026-12-19T11:53:33+08:00"
 }
