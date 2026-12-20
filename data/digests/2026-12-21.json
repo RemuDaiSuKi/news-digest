@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T05:37:30+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "NBA 調查認定公鹿與後衛崔蘭特（Gary Trent Jr.）規避薪資上限，公鹿被罰款 1500 萬美元、失去 2031 與 2032 年首輪選秀籤，總經理霍斯特（Jon Horst）停職，崔蘭特的 4 年合約縮為 1 年。評論認為公鹿的管理問題早在事件之前就存在，球團需要整頓。\n拉斯維加斯王牌的威爾森（A'ja Wilson）則透露已與熱火的阿德巴約（Bam Adebayo）訂婚，並將迎接第一個孩子。",
+      "note": null,
+      "items": [
+        { "title": "規避薪資上限遭重罰　NBA 公鹿失兩支首輪籤、罰 4.96 億", "one_liner": "公鹿與崔蘭特被認定以折價合約換取未來更高薪的承諾而違規，公鹿失去兩支首輪籤並罰款，崔蘭特合約減為 1 年。", "source": "中央社", "url": "https://www.cna.com.tw/news/aspt/202612200054.aspx", "published": "2026-12-20", "region": "tw" },
+        { "title": "公鹿在被抓到作弊之前就管理不善，現在需要全面整頓", "one_liner": "評論指出聯盟過去曾重罰灰狼規避薪資上限，公鹿的問題不只這一次違規，整個球團需要改革。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/bucks-gary-trent-jr-salary-cap-circumvention-jon-horst-mismanagement/", "published": "2026-12-20", "region": "intl" },
+        { "title": "WNBA 五屆 MVP 威爾森與阿德巴約訂婚　將迎來首胎", "one_liner": "威爾森在 Vogue 專訪中透露已訂婚並懷孕，表示有信心兼顧母親身分與籃球生涯。", "source": "中央社", "url": "https://www.cna.com.tw/news/aspt/202612200075.aspx", "published": "2026-12-20", "region": "tw" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "法拉利車隊代理領隊維尼亞（Benedetto Vigna）在瓦瑟（Fred Vasseur）請辭後，表示車隊必須做得更好、回到以贏球為目標。前哈斯車隊老闆史坦納（Guenther Steiner）則懷疑麥拉倫領隊史黛拉（Andrea Stella）會轉往法拉利。\n皮亞斯崔（Oscar Piastri）說 2027 年的新車不會神奇地解決所有問題，2027 年季前測試訂在 2 月 24 至 27 日。",
+      "note": null,
+      "items": [
+        { "title": "2027 年 F1 季前測試：日期與重點資訊", "one_liner": "2027 年季前測試將於 2 月 24 至 27 日在巴林賽道舉行，只有 4 天，比 2026 年法規大改時的 9 天少。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/", "published": "2026-12-20", "region": "intl" },
+        { "title": "法拉利執行長希望車隊在 2027 年改進的三件事", "one_liner": "代理領隊維尼亞說，2026 年成績暴露出需要改進的地方，車隊必須回到以贏球為目標。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/three-things-ferraris-ceo-wants-the-scuderia-to-improve-on-in-2027/10883910/", "published": "2026-12-20", "region": "intl" },
+        { "title": "史坦納質疑史黛拉會離開麥拉倫轉任法拉利領導職", "one_liner": "瓦瑟 12 月 14 日請辭後，史坦納在播客節目中表示不看好史黛拉回到法拉利。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/guenther-steiner-doubts-andrea-stella-will-return-to-ferrari-never-forget-that-he-was-let-go/10883816/", "published": "2026-12-20", "region": "intl" },
+        { "title": "皮亞斯崔：麥拉倫 2027 年賽車不會「神奇地」解決我所有問題", "one_liner": "皮亞斯崔 2026 年未奪下分站冠軍，排名第七、落後隊友諾里斯 84 分，他說縮小差距仍主要靠自己努力。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/oscar-piastri-under-no-illusion-mclarens-2027-f1-car-will-magically-solve-all-my-problems/10884058/", "published": "2026-12-20", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "獨立開發者 Rozz Games 表示，有人用 ChatGPT 複製了他耗時五年多的賽車遊戲並免費上架，他打算在 2027 年 1 月底推出 1.0 版後，於 2 月退出遊戲業。\n《活俠傳》團隊宣布 2027 年春季推出第二張錄音室專輯，並加開台灣場與亞洲巡迴。\nPearl Abyss 的《DokeV》睽違多年釋出新預告，確認 2028 年發售；Xbox 則宣布將把《Halo》拍成電影、《Warcraft》拍成影集。",
+      "note": null,
+      "items": [
+        { "title": "賽車獨立遊戲遭 AI 複製　開發者：受夠了，我要退出遊戲業", "one_liner": "Rozz Games 說有人用 ChatGPT 複製他的《SPGP Super Polygon Grand Prix》並免費上架，他計畫 2027 年 2 月退出遊戲業，但會持續支援遊戲。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84117/indie-game-developer-sees-5-years-of-work-cloned-by-ai", "published": "2026-12-20", "region": "tw" },
+        { "title": "《活俠傳》武俠音樂會第二張專輯春季推出　追加台灣場與亞洲巡迴", "one_liner": "團隊在首賣會上宣布 2027 年春季推出第二張錄音室專輯與音樂會影音商品，並首度進軍海外辦亞洲巡演。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84113/legend-of-mortal-album-launch-2027-asia-tour", "published": "2026-12-20", "region": "tw" },
+        { "title": "Pearl Abyss 的類 GTA 生物收集遊戲睽違 5 年現身，確認 2028 年發售", "one_liner": "《DokeV》釋出新預告，世界中有只有孩子看得見的精靈「dokebi」，遊戲仍在開發中並預定 2028 年發售。", "source": "PC Gamer", "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/", "published": "2026-12-21", "region": "intl" },
+        { "title": "Halo 影集與 Warcraft 電影無下文，Xbox 宣布改拍 Halo 電影與 Warcraft 影集", "one_liner": "Xbox Wire 宣布將開發首部《Halo》劇場電影與《Warcraft》電視影集，影集由 Kilter Films 的強納森·諾蘭等人擔任執行製作。", "source": "PC Gamer", "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/", "published": "2026-12-20", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "OpenAI 的放款機構要求更嚴格的條件，希望貸款期限從五年縮短為三年，反映外界對其信用的疑慮；OpenAI 同時宣稱內部模型提出千禧年大獎難題之一「BSD 猜想」的證明，但尚未經同儕審查。\nMeta 的 AI 助理 Muse 推出「興趣」連接器，最快 3 月 31 日起用對話摘要投放個人化廣告。\n微軟執行長納德拉（Satya Nadella）警告 AI 讓攻擊者占上風。Anthropic 則宣布從下一代 Opus 起封鎖 LLM 預訓練相關研究。",
+      "note": null,
+      "items": [
+        { "title": "放款機構對 OpenAI 收緊條件，不願再給五年期貸款", "one_liner": "據金融時報報導，放款機構要求貸款三年到期並在租約屆滿前還清，OpenAI 沒有主要信評機構評級也使融資成本更高。", "source": "The Decoder", "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/", "published": "2026-12-21", "region": "intl" },
+        { "title": "Muse「興趣」分享對話摘要，串聯 Instagram、Facebook 個人化廣告", "one_liner": "Meta 的個人 AI Agent 新增可自行選擇啟用的連接器，只分享興趣摘要而非整段對話，最快 3 月 31 日起用於廣告。", "source": "科技新報", "url": "https://technews.tw/2026/12/20/meta-introduces-the-muse-interests-connector/", "published": "2026-12-20", "region": "tw" },
+        { "title": "微軟執行長納德拉警告：AI 讓網路攻擊者占上風，呼籲實驗室優先做防禦", "one_liner": "納德拉在 LinkedIn 貼文說，AI 找出漏洞的速度讓攻擊者比防守方修補得更快，只需一則訊息給 AI 代理就能發動過去需國家級資源的攻擊。", "source": "The Decoder", "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/", "published": "2026-12-21", "region": "intl" },
+        { "title": "Anthropic 下一代 Claude Opus 封鎖預訓練研究，防範 AI 研發失控", "one_liner": "Anthropic 將從下一代 Opus 起封鎖與大型語言模型預訓練相關的研究請求，被擋下時會自動改用較早版本的模型。", "source": "科技新報", "url": "https://infosecu.technews.tw/2026/12/20/anthropic-expands-its-safeguards-for-ai-research/", "published": "2026-12-20", "region": "tw" },
+        { "title": "OpenAI 宣稱內部 AI 模型解開另一道數學未解難題", "one_liner": "OpenAI 說內部模型提出了 BSD 猜想弱形式的證明，已在 GitHub 公開 Lean 形式化版本與自然語言版本，後者尚未經同儕審查。", "source": "The Decoder", "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/", "published": "2026-12-20", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "尼爾·勞倫斯：AI 現在幾乎能處理人類做過的所有抽象演繹思考", "source": "The Decoder", "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/", "published": "2026-12-20", "region": "intl" },
+        { "title": "科技公司利用服務條款阻擋獨立 AI 測試", "source": "The Decoder", "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/", "published": "2026-12-20", "region": "intl" },
+        { "title": "中國「世界人工智慧合作組織」在上海正式運作", "source": "The Decoder", "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/", "published": "2026-12-20", "region": "intl" },
+        { "title": "簡單的 AI 代理在偵測軟體邏輯錯誤上勝過複雜分析工具", "source": "The Decoder", "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/", "published": "2026-12-20", "region": "intl" },
+        { "title": "AI 在百萬篇論文發現 500 篇數據造假，將亂數生成資料充當真實數據", "source": "科技新報", "url": "https://technews.tw/2026/12/20/blacklight-finds-500-papers-presenting-random-numbers-as-measured-data/", "published": "2026-12-20", "region": "tw" }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "美國參議院一致通過加強晶片出口管制的法案，起因於輝達（Nvidia）執行長黃仁勳捲入的風波，法案要送眾議院表決。華碩董事長施崇棠說，華碩已主動暫停出貨到美國列管的東南亞 D:1 國家，並把產能優先給歐美雲端客戶。\n另一方面，參議員霍利（Josh Hawley）提出 AI 資料中心暫停興建一年的法案；Anthropic 同意替資料中心業者 TeraWulf 的 52.5 億美元債券負擔部分利息；MIT 研究則發現 SpaceX 的 Colossus 2 資料中心排放的氮氧化物能從衛星觀測到。",
+      "note": null,
+      "items": [
+        { "title": "美國參議院通過新的晶片出口管制", "one_liner": "參議院一致通過整合 AI Overwatch Act、Chip Security Act 與 Match Act 的法案，目的是阻止最強的 AI 晶片出口到中國，法案還需眾議院表決。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/", "published": "2026-12-21", "region": "intl" },
+        { "title": "施崇棠：華碩主動暫停出貨至美國出口管制東南亞 D:1 國家", "one_liner": "施崇棠澄清並非輝達暫停對華碩出貨，而是華碩針對東南亞 D:1 國家主動暫停出貨並申請核准，產能優先供應歐美雲端客戶。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612200140.aspx", "published": "2026-12-20", "region": "tw" },
+        { "title": "霍利提議全國暫停興建 AI 資料中心，直到幫助承擔高電費的美國家庭", "one_liner": "霍利的法案要求資料中心若未滿足五項條件（包括保護電費用戶、負擔水電成本），就停工一年。", "source": "TechRadar", "url": "https://www.techradar.com/pro/us-senator-josh-hawley-proposes-nationwide-moratorium-on-ai-data-centers-until-help-can-be-given-to-american-families-who-bear-the-burden-of-high-utility-bills", "published": "2026-12-21", "region": "intl" },
+        { "title": "Anthropic 同意負擔資料中心房東部分債券利息", "one_liner": "TeraWulf 為肯塔基州資料中心發行 52.5 億美元高風險債券，Anthropic 同意負擔超過年利率 8.6% 的利息部分，並將長期承租該設施。", "source": "TechRadar", "url": "https://www.techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing", "published": "2026-12-21", "region": "intl" },
+        { "title": "SpaceX 一座 AI 資料中心的污染多到從太空都看得到", "one_liner": "MIT 研究人員用 NASA 的 TEMPO 衛星發現，孟菲斯 Colossus 2 在 2026 年 1 月啟用後氮氧化物排放明顯增加。", "source": "TechRadar", "url": "https://www.techradar.com/pro/one-ai-data-center-belonging-to-spacex-produced-enough-pollution-to-be-seen-from-space", "published": "2026-12-21", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "蘋果宣布 iPhone 6S Plus 與 iPhone XS Max 正式列為「過時」", "source": "TechRadar", "url": "https://www.techradar.com/phones/iphone/goodbye-iphone-6s-plus-classic-apple-smartphone-officially-branded-obsolete-but-the-iphone-6s-lives-on-after-11-year-run", "published": "2026-12-20", "region": "intl" },
+        { "title": "新型鋰離子電池石墨有望讓電池 4 分鐘充飽", "source": "TechRadar", "url": "https://www.techradar.com/science/scientists-develop-a-new-lithium-ion-battery-graphite-that-could-see-batteries-fully-charged-in-just-4-minutes-and-theyd-cost-less-too", "published": "2026-12-20", "region": "intl" },
+        { "title": "廣受好評的 Apple 裝置管理工具 iMazing 推出 3.7 版，首度支援 Android", "source": "科技新報", "url": "https://technews.tw/2026/12/20/digidna-imazing-3-7/", "published": "2026-12-20", "region": "tw" },
+        { "title": "明明買了高速 SSD 卻越傳越慢？大檔寫入「中途驟降」背後的真相", "source": "科技新報", "url": "https://technews.tw/2026/12/20/why-ssd-speed-drops-large-files/", "published": "2026-12-20", "region": "tw" },
+        { "title": "Go 與 Rust 怎麼選：PlanetScale 工程師給建議", "source": "The Register", "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840", "published": "2026-12-20", "region": "intl" }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "黎巴嫩真主黨（Hezbollah）支持者在貝魯特舉行數週來最大規模的反政府示威，起因是政府把查扣的真主黨武器案送交法院；示威結束後有支持者遭槍擊，至少一人死亡。\n美國參議院以 56 比 42 擋下國防授權法案，離 60 票門檻差 4 票，可能打斷自 1961 年起年年通過的紀錄。\n伊朗為緩解天然氣短缺，宣布 22 日政府機關停擺一天。\n教宗良十四世（Leo XIV）歡迎俄烏耶誕停火，希望能促成永久和平。法國則有兩名青少年因涉嫌策劃攻擊政治人物與媒體被調查。",
+      "note": null,
+      "items": [
+        { "title": "真主黨支持者湧入貝魯特參加反政府抗議", "one_liner": "示威是真主黨與政府權力角力中數週來最大規模，起因是政府將查扣的真主黨武器案送交國家安全法院，法國 24 報導示威後有支持者遭槍擊、至少一死。", "source": "NPR", "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest", "published": "2026-12-20", "region": "intl" },
+        { "title": "美國防授權法案參院受阻　恐 65 年來首度無法過關", "one_liner": "參院以 56 比 42 未能通過付諸審議的提案，差 60 票門檻 4 票；同日參院另以 73 比 25 通過外國情報監聽法第 702 條延長案。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612200157.aspx", "published": "2026-12-20", "region": "tw" },
+        { "title": "緩解天然氣短缺　伊朗宣布 22 日政府機關停擺一天", "one_liner": "伊朗內閣決議 22 日政府機關與國營機構停止辦公，大學改線上授課，伊朗自 2 月底中東戰爭爆發後天然氣危機更嚴重。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612210003.aspx", "published": "2026-12-21", "region": "tw" },
+        { "title": "教宗歡迎俄烏耶誕停火　籲實現持久和平", "one_liner": "教宗良十四世在主日祈禱後表示，希望停火能為永久停火鋪路；俄烏將在 12 月 24 日至 1 月 8 日間進行三次各 48 小時的停火。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612200150.aspx", "published": "2026-12-20", "region": "tw" },
+        { "title": "法國內政部長：已阻止鎖定政治人物與媒體的攻擊計畫", "one_liner": "兩名 17 歲與 18 歲青少年 11 月 18 日被捕，因涉嫌參與策劃攻擊的恐怖組織被正式調查，內政部長稱他們屬「暴力虛無主義」圈子。", "source": "法國 24", "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets", "published": "2026-12-20", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "俄羅斯在烏克蘭造成 4 死，基輔以無人機與飛彈攻擊克里米亞刻赤大橋", "source": "South China Morning Post", "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles", "published": "2026-12-21", "region": "intl" },
+        { "title": "以色列突襲約旦河西岸，逾 60 名巴勒斯坦人被捕", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss", "published": "2026-12-21", "region": "intl" },
+        { "title": "聯合國表示，蘇丹流離失所者營地遭無人機攻擊，數十人死亡", "source": "France 24", "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says", "published": "2026-12-21", "region": "intl" },
+        { "title": "智利因有毒物質外洩河川，暫停英美資源集團銅礦運作", "source": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss", "published": "2026-12-21", "region": "intl" },
+        { "title": "約旦處決 9 名被判恐怖主義罪的人", "source": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss", "published": "2026-12-21", "region": "intl" }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "台股 2026 年在 AI 浪潮下一度逼近 5 萬點（最高 49,968 點），之後急轉直下，18 日收 38,437 點，較高點回檔逾 2 成。法人現在預期年底有作帳行情，把指數目標上修到 40,000 至 42,000 點。\n外資今年累計賣超逾 3.5 兆元、創單年新高，對台積電的持股比重降到 67.39%，是 2005 年 12 月以來新低，市場對此看法分歧。\n摩根士丹利指出，輝達伺服器若改成只租不賣，可能有利鴻海、緯創，不利華碩、技嘉等。\n國泰世華網銀則偵測到外部異常嘗試登入，暫時關閉部分身分驗證功能。",
+      "note": null,
+      "items": [
+        { "title": "暖身封關行情　台股多頭氣勢增溫　內資集氣衝 40K", "one_liner": "外資轉淡靜後由內資接手，多家法人把年終作帳的指數目標由 4 萬點上修至 40,000 至 42,000 點。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9952052", "published": "2026-12-21", "region": "tw" },
+        { "title": "台股今年狂飆逼近 5 萬點大關後急殺　史上最大漲跌點紀錄接連改寫", "one_liner": "指數今年最高觸及 49,968 點、漲幅逾 7 成，7 月 17 日單日重挫 2,953.71 點創紀錄，18 日收 38,437 點。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612200070.aspx", "published": "2026-12-20", "region": "tw" },
+        { "title": "外資持股台積探低　引發市場多空論戰", "one_liner": "外資今年賣超台股逾 3.5 兆元，台積電持股比重 67.39%；樂觀派看到回補空間，保守派擔心賣壓未止。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9952097", "published": "2026-12-21", "region": "tw" },
+        { "title": "大摩：輝達只租不賣　有利鴻海、緯創", "one_liner": "輝達對特定區域型雲端業者，擬在 Vera Rubin 系統使用年限內保有所有權，大摩認為這有利鴻海、緯創，但尚未見美國政府接受。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9952100", "published": "2026-12-21", "region": "tw" },
+        { "title": "國泰世華證實網銀遭異常登入　部分身分驗證功能暫時關閉", "one_liner": "銀行說外部嘗試登入皆失敗，已加強監控與客服量能，待確認安全後再恢復服務。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612200061.aspx", "published": "2026-12-20", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "美光如何成為美國最賺錢的公司之一：三張圖看懂", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories", "published": "2026-12-20", "region": "intl" },
+        { "title": "股市能否上演 18 年來未見的耶誕奇蹟？", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories", "published": "2026-12-20", "region": "intl" },
+        { "title": "股市剛衝出修正區間，為何對多頭其實是壞消息", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories", "published": "2026-12-20", "region": "intl" },
+        { "title": "豐興：資訊系統遭網攻已啟動防禦，暫未發現資料外洩", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612200164.aspx", "published": "2026-12-20", "region": "tw" },
+        { "title": "台塑石化：21 日起汽柴油不漲價", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612200079.aspx", "published": "2026-12-20", "region": "tw" }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "SpaceX 預定進行星艦第 16 次試飛，將再度嘗試同一次任務中回收上下兩節火箭，若成功將是首次完整回收軌道發射系統。\n美國國會通過的 NASA 授權法案納入「台美太空援助法案」內容，要求 NASA 與台灣擴大民用太空合作。",
+      "note": "今日相關新聞較少",
+      "items": [
+        { "title": "SpaceX 星艦第 16 次試飛　再拚上下節完整回收", "one_liner": "發射窗口自美東時間 20 日下午 4 時起 75 分鐘，備用日為 21 日、22 日與 1 月 4 日；上月任務中上節成功被接住，助推器改為濺落墨西哥灣。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612200058.aspx", "published": "2026-12-20", "region": "tw" },
+        { "title": "美國會通過 NASA 授權法案　促擴大台美民用太空合作", "one_liner": "參眾兩院通過的法案納入「台美太空援助法案」，涵蓋大氣研究、衛星計畫與科學教育等合作，待川普簽署後生效。", "source": "公視新聞", "url": "https://news.pts.org.tw/article/840783", "published": "2026-12-20", "region": "tw" }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    { "name": "半導體", "reason": "外資持股台積電降至近 21 年新低，美國參議院也通過新的晶片出口管制。" },
+    { "name": "資安", "reason": "國泰世華網銀出現異常登入，納德拉也警告 AI 讓攻擊者占上風。" },
+    { "name": "中東局勢", "reason": "貝魯特真主黨大規模示威，伊朗又因天然氣短缺讓政府機關停擺一天。" },
+    { "name": "能源", "reason": "霍利提議暫停興建 AI 資料中心，理由是電費負擔；Colossus 2 的排放也引發關注。" },
+    { "name": "動漫", "reason": "今天多部動畫如《SPY×FAMILY》第四季、《膽大黨》第三季公布 2027 年播出時間。" }
+  ]
+}
