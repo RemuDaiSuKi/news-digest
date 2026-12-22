@@ -1,6 +1,16 @@
 {
   "favorites": [
     {
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "title": "Anthropic 推出具強化3D能力的新版 Sonnet 與 Opus",
+      "one_liner": "5.6版強化程式與法律等商業任務，定價不變，並新增可編輯、匯出的「3D build」成品。",
+      "source": "TechCrunch",
+      "published": "2026-12-22",
+      "topic": "AI",
+      "kind": "item",
+      "saved_at": "2026-12-22T18:01:12+08:00"
+    },
+    {
       "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
       "title": "OpenAI 發表 GPT-Ada：可加速遊戲開發的實驗性模型",
       "one_liner": "GPT-Ada 是 OpenAI Voyager 早期體驗計畫的首個模型，能生成可編輯的3D世界，兩週內做出兩款遊戲。",
@@ -21,5 +31,5 @@
       "saved_at": "2026-12-18T21:55:20+08:00"
     }
   ],
-  "updated_at": "2026-12-22T17:59:14+08:00"
+  "updated_at": "2026-12-22T18:01:12+08:00"
 }
