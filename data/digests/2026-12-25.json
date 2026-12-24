@@ -1,0 +1,573 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T05:41:09+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "塞爾蒂克延長賽以107比104擊退拓荒者，拿下10連勝，戰績22勝8負，領先東區第2名熱火2場勝差。\n柯瑞生涯得分突破2萬7000分，成為史上第15人，但勇士以109比114輸給快艇，近6戰5敗。雷霆方面，McCain 趁傷兵潮取得上場機會。",
+      "note": null,
+      "items": [
+        {
+          "title": "塞爾蒂克延長賽擊敗拓荒者奪10連勝",
+          "one_liner": "塔特姆在第4節最後3秒上籃追平並在延長賽拿5分，塞爾蒂克以107比104獲勝，本季戰績22勝8負。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aspt/202612240287.aspx",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "柯瑞生涯破2萬7000分，勇士仍輸快艇",
+          "one_liner": "柯瑞上半場達成生涯2萬7000分，成為NBA史上第15人，全場拿32分，但勇士以109比114落敗。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aspt/202612240177.aspx",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "從新人王熱門到被交易，McCain 在雷霆重生",
+          "one_liner": "McCain 因傷勢和定位問題從76人被交易到雷霆，趁球隊傷兵潮取得機會，近期對鵜鶘拿下22分。",
+          "source": "運動視界",
+          "url": "https://www.sportsv.net/articles/129960",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "為 NBA 每支球隊想一份聖誕願望",
+          "one_liner": "CBS Sports 以聖誕節為題，替30支球隊各列一項願望，內容包括大型交易與球員健康。",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/nba-christmas-wish-list-2026/",
+          "published": "2026-12-24",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "法拉利領隊 Vasseur 12月14日請辭，據報前紅牛領隊 Horner 願意在沒有股權的情況下接任，執行長 Vigna 暫時代理。\n2026賽季回顧陸續出爐：凱迪拉克首季墊底，哈斯靠 Bearman 在阿布達比拿下第10名，保住車隊第七。分析師 Collins 則認為，引擎升級制度讓紅牛的對手在政治上占了便宜。",
+      "note": null,
+      "items": [
+        {
+          "title": "Horner 放寬股權要求，法拉利尋找 Vasseur 接班人",
+          "one_liner": "Vasseur 請辭後，據報 Horner 願意不要股權就接受法拉利的挑戰，董事長 Elkann 正設法延攬他。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "Bernie Collins：紅牛對手在政治上做得好，拿到引擎升級",
+          "one_liner": "ADUO 制度下賓士多一次升級，法拉利、奧迪、本田各兩次，紅牛動力單元沒有，Collins 認為對手手腕高明。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769/",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "2026賽季回顧：凱迪拉克首季墊底",
+          "one_liner": "新加入的凱迪拉克成績排在車隊最後，Motorsport.com 認為首季表現尚可，但離頂端仍遠。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-debutant-cadillac-stalls-after-respectable-debut/10884851/",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "哈斯第七名只說明了一半的故事",
+          "one_liner": "Bearman 在阿布達比拿第10名，讓哈斯以車隊第七領先奧迪與威廉斯；技術總監 De Zordo 認為整體是正面的一季。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/why-haass-seventh-place-tells-only-half-the-story-of-its-2026-season/10884756/",
+          "published": "2026-12-24",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "Epic 公告禁止在公開島嶼用 AI 工具代打《要塞英雄》，違規可能停權；美國聯邦貿易委員會（FTC）另外發出逾4800萬美元退款給美國玩家。\nBungie 宣布2027年把多數資源投入《天命》相關計畫，並持續支援《馬拉松》。\nValve 的《Deadlock》推出67項聖誕主題道具，排位玩家有意見，其他玩家多半喜歡。",
+      "note": null,
+      "items": [
+        {
+          "title": "《要塞英雄》警告用AI代打會被封",
+          "one_liner": "Epic 22日公告，在公開島嶼使用 Skydive 等 AI 工具對戰視同作弊，可能停權；創作者仍可用 AI 測試自己未公開的島嶼。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/84188/fortnite-warns-ai-players-could-get-banned",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "Bungie：2027年多數資源投入《天命》新計畫",
+          "one_liner": "產品負責人 Josh Deane 表示將恢復《天命2》先前移除的內容並打造未來體驗，同時繼續支援《馬拉松》。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/84191/destiny-related-projects-will-take-up-majority-of-bungie-in-2027",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "《Deadlock》聖誕更新帶來67項主題道具",
+          "one_liner": "限時商人 Broker 回歸，提供67種免費但附隨機減益的聖誕道具，排位玩家不滿，其他玩家多半叫好。",
+          "source": "Kotaku",
+          "url": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "《要塞英雄》玩家再拿到逾4800萬美元退款",
+          "one_liner": "FTC 依2022年與 Epic 的和解發出退款，玩家在 Reddit 分享收到約10至200多美元。",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+          "published": "2026-12-25",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "OpenAI 執行長 Altman 呼籲美國成立新的聯邦機構，只監管最強的 AI 實驗室，要求系統遵守共同能力上限並提出安全論證。\nGoogle 推出資安防禦用的 Gemini Helium for cyber，只開放給核准帳號。\nChatGPT 與 Codex 新增文字轉音訊功能，待辦軟體 Things 也開始支援 MCP，可讓 Claude、ChatGPT 建立待辦。\n華爾街日報報導，有研究人員用 AI 代理人發現阿里巴巴文件以假名標示美國禁止出口的 Nvidia 晶片。",
+      "note": null,
+      "items": [
+        {
+          "title": "Altman 提議成立聯邦機構監管最強 AI",
+          "one_liner": "Altman 說模型在某些方面已比人聰明，新機構應只管可能造成災難性危害的系統，要求遵守能力上限與安全論證。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "Google 推出資安防禦模型 Gemini Helium for cyber",
+          "one_liner": "可並行協調多個子代理人，在 CWE-Bench v2 得分70.5%，接近 Neon 的70.7%，成本約為一半，僅限核准帳號使用。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "ChatGPT 與 Codex 可把文字提示轉成立體聲音訊",
+          "one_liner": "可生成音效、環境音、器樂與合成人聲並疊加，不支援歌曲與聲音複製，已開放全球付費方案網頁與桌面版。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "待辦軟體 Things 支援 ChatGPT 與 Claude",
+          "one_liner": "Things 公開測試支援模型脈絡協定（MCP），AI 應用可建立待辦、整理專案並讀取清單內容。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "AI 代理人發現阿里巴巴文件以假名標示 Nvidia 禁運晶片",
+          "one_liner": "研究人員用上萬個 AI 代理人發現，文件中的「L20D」規格與 Nvidia B300 相符，疑似為遮掩而改名；Nvidia 與阿里巴巴未回應。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181633",
+          "published": "2026-12-24",
+          "region": "tw"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Claude Code 創作者 Boris Cherny 如何改變自己使用工具的方式",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "Anthropic 要求 Claude 補助申請者放棄類似獨立研究的主張",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "數學家呼籲抵制 Anthropic 研究員，批評其花費數百萬的證明是「Leanslop」",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "Claude Code 怎麼用更有效率？Boris Cherny 親授 12 項實戰技巧",
+          "source": "科技新報",
+          "url": "https://technews.tw/2026/12/24/boris-cherny-s-tips-for-using-claude-code-in-2026/",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "AI 讓人陷入極端的未來衝擊",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "published": "2026-12-24",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "阿姆斯特丹地方法院裁定 Meta 必須立即停止在荷蘭銷售智慧眼鏡，理由是容易偷拍；法院也禁止儲存荷蘭居民的錄影或用來訓練 AI，違規最高罰1000萬歐元。\nRoblox 與德州達成7500萬美元和解，必須加強兒童保護措施；美國 FCC 則禁止 DJI「換牌」的無人機與相機進口及銷售，業者有60天下架。\n交通部同意特斯拉在台灣路測 TAD，預定12月28日開始；SK Hynix 規畫2027年投入100億美元到外部管理的 AI 與半導體基金。",
+      "note": null,
+      "items": [
+        {
+          "title": "荷蘭禁售 Meta 智慧眼鏡",
+          "one_liner": "法院認為眼鏡的設計與不夠可靠的錄影指示燈，讓人更容易偷拍；Meta 若不遵守，1月18日起每天罰10萬歐元。",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "Roblox 付7500萬美元與德州和解兒童安全訴訟",
+          "one_liner": "須加強年齡驗證、限制成人與兒童的交流，並增加防範誘騙與性剝削的保護措施。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "FCC 禁止「換牌」DJI 無人機與相機進口及銷售",
+          "one_liner": "涵蓋 Xtra 相機、八家無人機公司產品與 XAG 零件，零售商有60天下架，已購買的消費者仍可繼續使用。",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "特斯拉 FSD 改名 TAD 在台灣展開道路測試",
+          "one_liner": "交通部12月24日同意測試計畫，預定12月28日起在四條路線上路，目標2027年第一季完成測試。",
+          "source": "科技新報",
+          "url": "https://technews.tw/2026/12/24/tesla-fsd-in-taiwan-tad-road-test/",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "SK Hynix 擬投入100億美元於 AI 擴張",
+          "one_liner": "監管文件顯示，這筆資金將在2027年分季投入外部管理的 AI 與半導體基金，細節不多。",
+          "source": "The Register",
+          "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+          "published": "2026-12-25",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Tesla 首度向外部客戶交付 Cybercab",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "Microsoft：更強的密碼學是防範 AI 加強型網攻的關鍵，將抗量子產品目標延到2027年底",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/pro/security/this-new-ai-risk-solidifies-the-need-to-move-to-pqc-more-quickly-microsoft-says-stronger-cryptography-could-be-the-key-to-staying-safe-from-ai-boosted-cyberattacks",
+          "published": "2026-12-25",
+          "region": "intl"
+        },
+        {
+          "title": "尚未修補的 Windows SMB 漏洞，請先套用緩解措施",
+          "source": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+          "published": "2026-12-25",
+          "region": "intl"
+        },
+        {
+          "title": "三星新任行動事業主管：將以現有 Galaxy 用戶為先",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "ServiceNow AI 平臺沙箱逃逸漏洞已遭利用，攻擊者無須登入就可能執行任意程式碼",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181640",
+          "published": "2026-12-24",
+          "region": "tw"
+        }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "美中宣布把貿易休兵再延長六個月到2027年7月10日，維持低關稅並放寬出口限制；另一方面，美國國會21日通過晶片出口管制法案，限制中國取得先進晶片，輝達的中國業務因此添變數。\n美國斡旋的48小時聖誕停火大致維持，但俄烏互控違規，終戰談判仍僵持。\n橫跨美國的風暴造成超過25萬戶斷電，聖誕出行大亂。\n巴基斯坦西北部的葬禮遭自殺炸彈攻擊，死亡增至27人。",
+      "note": null,
+      "items": [
+        {
+          "title": "美中同意將貿易休兵延長六個月",
+          "one_liner": "休兵延到2027年7月10日，雙方維持低關稅並放寬稀土等出口限制，中國商務部已證實。",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "美國擴大晶片出口管制，輝達中國業務添變數",
+          "one_liner": "據英國金融時報報導，法案可能衝擊阿里巴巴、騰訊等中國企業，輝達已停止向中國出貨 H200 晶片。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612240286.aspx",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "俄烏聖誕停火大致維持但互控違規",
+          "one_liner": "這是假期前後規畫的三次48小時停火的第一次，澤倫斯基稱多數前線平靜，普廷說雙方大致遵守。",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+          "published": "2026-12-25",
+          "region": "intl"
+        },
+        {
+          "title": "猛烈風暴造成美國逾25萬戶聖誕前斷電",
+          "one_liner": "橫跨美國的風暴從週日襲擊西岸，聖誕夜上午仍有超過25萬用戶停電，恰逢假期出行高峰。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas",
+          "published": "2026-12-25",
+          "region": "intl"
+        },
+        {
+          "title": "巴基斯坦葬禮自殺炸彈攻擊死亡增至27人",
+          "one_liner": "事件發生在西北部開柏普赫圖赫瓦省開柏地區，另有37人受傷，目前尚無團體宣稱犯案。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612240325.aspx",
+          "published": "2026-12-24",
+          "region": "tw"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "馬來西亞執政聯盟分裂 國家元首諭令內閣留任穩定政局",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612240340.aspx",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "日擬擴大與那國島軍事部署 因應中國潛在威脅",
+          "source": "公視新聞",
+          "url": "https://news.pts.org.tw/article/841540",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "馬克宏在與伊朗總統通話中譴責德黑蘭對法國的「敵意行動」",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "秘魯與聖嬰現象有關的土石流死亡人數升至61人",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "黎巴嫩總理譴責暴亂者，真主黨為聖誕節暫停抗議",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters",
+          "published": "2026-12-25",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "美股聖誕夜縮短交易時間，美中延長貿易休兵提振市場，道瓊上漲0.86%收50539.15點，標普500漲0.71%，那斯達克漲0.63%，費城半導體則跌0.90%。\n台股24日大漲768點收38,040點，法人認為要重返4萬點仍須過升息預期、美債殖利率與晶片法三關；股王信驊24日重挫9.1%跌破萬元，高盛把目標價下修至18,900元。\n南韓2026年因AI熱潮帶動股市與社會改變。\n比特幣今年重挫近五成，可能首度連兩年下跌。",
+      "note": null,
+      "items": [
+        {
+          "title": "美中延長貿易休兵提振市場，美股耶誕夜多收高",
+          "one_liner": "四大指數中三大收漲，道瓊漲432.69點，費城半導體指數下跌88.01點。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612250006.aspx",
+          "published": "2026-12-25",
+          "region": "tw"
+        },
+        {
+          "title": "台股拚重返40K，先過升息、美債、晶片法三關",
+          "one_liner": "台股24日收38,040點，法人提醒核心PCE創三年新高、10年期美債殖利率在5%之上，以及AI晶片出口管制法案是主要變數。",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9961373",
+          "published": "2026-12-25",
+          "region": "tw"
+        },
+        {
+          "title": "股王信驊失守萬元，高盛下修目標價",
+          "one_liner": "信驊連跌五日、24日收9,650元，高盛目標價降至18,900元但維持買進，瑞銀維持10,000元與中立。",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9961338",
+          "published": "2026-12-25",
+          "region": "tw"
+        },
+        {
+          "title": "從 KOSPI 熱潮到 K-pop AI：AI 如何改變2026年的南韓",
+          "one_liner": "AI 觸及南韓市場、政治與教育，晶片員工領到巨額獎金，但也引發通膨擔憂；政府推出全民 AI 服務。",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "比特幣首見連兩年下跌，「四年週期」面臨考驗",
+          "one_liner": "比特幣今年來跌近五成，聯準會升息預期與量子運算疑慮可能壓抑機構買盤，11月美國比特幣ETF淨流出62億美元。",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=300b7d93-a810-409b-8e39-9247c513faaa",
+          "published": "2026-12-24",
+          "region": "tw"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "《日股》風險偏好回升惟追價力道不強，日經收漲0.70%",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=62e33a0a-5847-40c9-aac0-aba03aff58e4",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "房市冷 美11月新屋銷售年減26%、下探四年新低",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a9328855-0581-4cbc-be95-f49fd55464ca",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "美汽柴油價雙創同期新高 開車族荷包失血",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=fc958410-df7e-485a-872d-6a8c764eeaf2",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "麥可貝瑞大買博通：輝達霸權式微、營收將爆發",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0f3bbf10-212f-4ad9-a290-f48993fd7894",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "SpaceX 可望成為 AI 基礎建設的最大貢獻者，這些股票可能受惠",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+          "published": "2026-12-25",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "國際太空站（ISS）外部冷卻迴路週一意外關閉，兩名太空人聖誕夜出艙更換故障冷卻泵，NASA 說可能需要三次太空漫步，下一次在週六。\n旅行家1號在11月17日停止回傳資料後，NASA 參考1981年的類似紀錄修復，已恢復傳送資料。\n好奇號12月23日成為在火星表面運作最久的任務。\nSpaceX 則承認曾因未經授權的無人機用途而降低烏克蘭軍方的 Starlink 速度。",
+      "note": null,
+      "items": [
+        {
+          "title": "ISS 太空人聖誕夜出艙更換故障冷卻泵",
+          "one_liner": "加拿大的 Kutryk 與 NASA 的 Menon 出艙，這是NASA 認為更換外部冷卻迴路可能需要的三次太空漫步中的第一次。",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "NASA 參考1981年紀錄，修復旅行家1號",
+          "one_liner": "旅行家1號自11月17日起停止傳回資料，工程師依1981年類似故障的處理程序修復，已恢復傳送資料。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ait/202612240116.aspx",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "好奇號超越機會號，成為火星表面運作最久的任務",
+          "one_liner": "好奇號已運作5112個火星日，比機會號多一天，行駛距離仍略少於機會號的28.06英里。",
+          "source": "The Register",
+          "url": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
+          "published": "2026-12-24",
+          "region": "intl"
+        },
+        {
+          "title": "SpaceX 稱因未經授權的無人機用途而限制烏克蘭 Starlink",
+          "one_liner": "SpaceX 說已解除速度限制並向國會簡報；先前澤倫斯基抱怨限速影響攔截俄羅斯無人機。",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+          "published": "2026-12-24",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "動漫",
+      "tier": "light",
+      "summary": "「膽大黨 Animation Works 展」12月25日起在華山展出，劇場版《鏈鋸人 蕾潔篇》主題快閃店同日在西門開張。\n日本秋田書店開放《刃牙》漫畫分鏡的二次創作，符合規範可營利。\n台灣角川則公開2027台北國際動漫節的首賣新書陣容，共38款新刊。",
+      "note": null,
+      "items": [
+        {
+          "title": "膽大黨 Animation Works 展12/25華山登場",
+          "one_liner": "展覽自12月25日到2027年4月6日在華山1914文創園區，介紹 Science SARU 的動畫製作資料，並有台灣站限定場景。",
+          "source": "巴哈姆特 GNN",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=317468",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "《鏈鋸人 蕾潔篇》PLAZA 主題店西門快閃",
+          "one_liner": "12月25日至2027年1月8日在西門地下市6號店鋪，販售台灣先行商品與望月けい聯名圖素的商品。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/84198/chainsaw-man-plaza-themovie-rezearc-in-ximen",
+          "published": "2026-12-25",
+          "region": "tw"
+        },
+        {
+          "title": "《刃牙》開放漫畫名場面二次創作",
+          "one_liner": "秋田書店透過角川的 CSP 計畫開放漫畫分鏡的梗圖與解說剪輯，符合規定可透過平台機制營利，動畫影音與音樂不在內。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/84189/akita-shoten-kadokawa-baki-manga-meme-guidelines-monetization",
+          "published": "2026-12-24",
+          "region": "tw"
+        },
+        {
+          "title": "台灣角川公布2027台北國際動漫節首賣新書陣容",
+          "one_liner": "共38款新刊，含輕小說與漫畫及特裝版，將於2027年1月28日在動漫節會場登場。",
+          "source": "巴哈姆特 GNN",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=317478",
+          "published": "2026-12-24",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    {
+      "name": "半導體",
+      "reason": "美國通過晶片出口管制法案、SK Hynix 規畫投入100億美元，晶片供應鏈是今天多則新聞的核心。"
+    },
+    {
+      "name": "資安",
+      "reason": "Google 推出 Gemini Helium for cyber，Windows SMB 漏洞與 ServiceNow 漏洞也在今天受到關注。"
+    },
+    {
+      "name": "自駕車",
+      "reason": "交通部同意特斯拉在台灣路測 TAD，Tesla 也首度向外部客戶交付 Cybercab。"
+    },
+    {
+      "name": "加密貨幣",
+      "reason": "比特幣今年重挫近五成，可能首度連兩年下跌，「四年週期」受到質疑。"
+    },
+    {
+      "name": "氣候與天災",
+      "reason": "橫跨美國的風暴造成逾25萬戶斷電，秘魯與聖嬰現象有關的土石流死亡人數升至61人。"
+    }
+  ]
+}
