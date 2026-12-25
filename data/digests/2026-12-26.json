@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T05:37:45+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "耶誕大戰中，馬刺擊敗尼克，溫班亞馬（Wembanyama）拿下 41 分，包括最後 63 秒的 8 分。尼克同一時間與中鋒湯斯（Towns）談妥 4 年 2.2 億美元的延長合約，但球隊本季戰績為 15 勝 15 敗。\n另一邊，詹姆斯出脫未來籃球聯盟（FBL）持股，保住與耐吉（Nike）的終身合約。",
+      "note": null,
+      "items": [
+        { "title": "NBA 耶誕大戰贏家與輸家：溫班亞馬帶領馬刺擊敗尼克", "one_liner": "馬刺雖然投籃失準、狐狸（Fox）缺陣，仍靠溫班亞馬 41 分和關鍵的四分打逆轉尼克；湯斯因犯規離場。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/", "published": "2026-12-25", "region": "intl" },
+        { "title": "NBA 尼克與湯斯達協議 4 年 2.2 億美元續約至 2031 年", "one_liner": "31 歲的湯斯在平安夜敲定延長合約，結束數月談判僵局；尼克目前 15 勝 15 敗，在東區排第 7。", "source": "中央社", "url": "https://www.cna.com.tw/news/aspt/202612250105.aspx", "published": "2026-12-25", "region": "tw" },
+        { "title": "詹姆斯出脫新興青少年聯賽持股 保住 Nike 終身合約", "one_liner": "耐吉表示詹姆斯已賣出 FBL 持股並不再與該聯盟有關，將繼續擔任終身代言人；杜蘭特則已結束與耐吉近 20 年的合作。", "source": "中央社", "url": "https://www.cna.com.tw/news/aspt/202612250010.aspx", "published": "2026-12-25", "region": "tw" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "2026 賽季收尾，各方開始檢討與展望。國際汽聯（FIA）官員坦承新技術規則比預期複雜，而紅牛（Red Bull）在賽季後段追上，後 13 站拿下 5 勝，前車手史坦納（Steiner）看好他們 2027 年的表現。\n另一方面，阿斯頓馬丁（Aston Martin）與本田（Honda）合作的第一年相當艱難；法拉利的漢米爾頓（Hamilton）則被評論員形容為孤軍奮戰。",
+      "note": null,
+      "items": [
+        { "title": "布倫德爾：漢米爾頓在法拉利是「Team Lewis 的獨角戲」", "one_liner": "布倫德爾（Brundle）認為漢米爾頓沒有帶著自己的班底進法拉利，今年雖贏過勒克萊爾（Leclerc）、排名第 5，卻只能單打獨鬥。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/martin-brundle-lewis-hamilton-has-been-a-one-man-show-in-team-lewis-at-ferrari/10884780/", "published": "2026-12-26", "region": "intl" },
+        { "title": "FIA 檢討 2026 年規則：「比我們希望的複雜得多」", "one_liner": "FIA 單座賽車總監坦承能量管理規則造成不少困難，賽季中已推動調整，但整體情況沒有外界說的那麼糟。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884868/", "published": "2026-12-25", "region": "intl" },
+        { "title": "史坦納解釋為何紅牛領導層大洗牌可能在 2027 年見效", "one_liner": "史坦納押注紅牛明年表現；韋斯塔潘（Verstappen）後 13 站得分 250 分，高於冠軍安東內利（Antonelli）的 238 分。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/guenther-steiner-puts-his-money-on-max-bull-over-mercedes-for-2027-after-red-bulls-post-horner-reset/10884295/", "published": "2026-12-25", "region": "intl" },
+        { "title": "F1 2026 回顧：阿斯頓馬丁與本田合作的惡夢開局", "one_liner": "賽季前測試就暴露振動與動力不足問題，前三站僅一輛車完賽，紐維（Newey）直言問題拖累各方面表現。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/", "published": "2026-12-25", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "耶誕期間的遊戲消息偏向新作與經典作品。《惡靈古堡 安魂曲》（Resident Evil Requiem）的劇情 DLC 將以單一新角色為主，克里斯不可操作；《白色相簿2》強化版預計 3 月推出並首度支援繁體中文。\n另外，《星際大戰：舊共和國武士》（Knights of the Old Republic）重製版延宕多年，《樂高賽車》（Lego Racers）則由粉絲重製並新增 4 條賽道。",
+      "note": null,
+      "items": [
+        { "title": "文字冒險神作《白色相簿2》推出強化版 首度支援繁體中文", "one_liner": "《WHITE ALBUM2 Visual Enhanced》收錄全系列內容與追加劇情，預計 3 月 24 日登陸 Steam 和 Switch，僅 Steam 版支援繁體中文。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84203/white-album2-visual-enhanced-first-details", "published": "2026-12-25", "region": "tw" },
+        { "title": "《惡靈古堡 安魂曲》DLC 暗示克里斯不能操作 盼玩家愛上新兵「尖齒」", "one_liner": "製作人表示「史班瑟的迴響」採單一主角設計，聚焦獵狼小隊年輕隊員尖齒，時間點接在《惡靈古堡 村莊》之後。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84197/resident-evil-requiem-echoes-of-spencer-dlc-canine-chris-redfield-playable-protagonist", "published": "2026-12-25", "region": "tw" },
+        { "title": "《樂高賽車》問世近 30 年後獲得全新賽道", "one_liner": "1999 年的《樂高賽車》今年有粉絲重製版，部分原開發者也參與，加入了四條全新賽道。", "source": "Kotaku", "url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486", "published": "2026-12-26", "region": "intl" },
+        { "title": "《舊共和國武士》重製版花 5 年才重新露面，Saber 執行長稱原開發商「負擔過大」", "one_liner": "TGA 預告後，Saber 執行長說明專案曾由 Aspyr 負責、後轉交 Mad Head Studios（現 Saber Serbia）。", "source": "PC Gamer", "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/", "published": "2026-12-25", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "AI 代理人（agent）的能力與風險同時被檢視。Google DeepMind 的新基準測試顯示，最好的模型仍有近三分之一的日常任務失敗；微軟則發現駭客已把大量攻擊工作交給 AI 代理人，一名駭客 5 天的推論成本估計僅 30 美元。反過來，Anthropic 的開源掃描工具在兩個月內通報逾 1.2 萬個高風險或重大漏洞，維護者已修補 4,378 個。\n監管與法規方面，阿特曼（Altman）呼籲美國成立聯邦機構監管 AI，荷蘭法院則下令 Meta 立即停售 AI 智慧眼鏡。",
+      "note": null,
+      "items": [
+        { "title": "Google DeepMind 新基準：頂尖 AI 代理人仍有近三分之一日常任務失敗", "one_liner": "MultiVerse 基準在 Gmail、Slack 等模擬服務中測試 12 個模型，最好的模型也有近三分之一任務失敗。", "source": "The Decoder", "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/", "published": "2026-12-25", "region": "intl" },
+        { "title": "微軟揭露 AI 代理人網攻手法，5 天網攻推論成本僅 30 美元", "one_liner": "微軟分析曝露的駭客伺服器，發現有案例由一個 AI 代理人指揮 14 個代理人，人類只負責設定目標與時程。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181673", "published": "2026-12-25", "region": "tw" },
+        { "title": "Anthropic 以 AI 掃描開源軟體兩個月，協助修補逾 4,300 個高風險與重大漏洞", "one_liner": "OSS Scanner 共通報 12,253 個高風險或重大漏洞，修補率 36%，目前已有 594 個專案加入。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181668", "published": "2026-12-25", "region": "tw" },
+        { "title": "OpenAI 執行長示警 AI 發展已到轉捩點 籲美國政府加強監管", "one_liner": "阿特曼表示模型在某些重要方面已比人類聰明，重申應成立聯邦機構監管 AI，並稱 OpenAI 已主動放慢提升能力的速度。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612250070.aspx", "published": "2026-12-25", "region": "tw" },
+        { "title": "荷蘭法院下令 Meta 立即停售 AI 智慧眼鏡", "one_liner": "阿姆斯特丹法院禁止 Meta 在荷蘭繼續銷售並處理荷蘭居民的錄影，2027 年 1 月 18 日起違規每天罰 10 萬歐元，上限 1,000 萬歐元。", "source": "The Decoder", "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/", "published": "2026-12-25", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "FlashCUA：OpenAI Skydive 電腦操作的快速開源替代方案", "source": "The Decoder", "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/", "published": "2026-12-26", "region": "intl" },
+        { "title": "輝達開源 nano-code2video 代理人，將程式碼轉成可編輯 3D 場景", "source": "The Decoder", "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/", "published": "2026-12-26", "region": "intl" },
+        { "title": "OpenAI 說明個人資料如何影響 ChatGPT 的網路搜尋結果", "source": "The Decoder", "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/", "published": "2026-12-25", "region": "intl" },
+        { "title": "Google 公布 AI 代理人行為的多層次監督架構，攻擊成功率降至原本的四分之一", "source": "iThome", "url": "https://www.ithome.com.tw/news/181678", "published": "2026-12-25", "region": "tw" },
+        { "title": "研究：與 AI 對話五分鐘，29% 受試者放棄錯誤信念", "source": "科技新報", "url": "https://technews.tw/2026/12/25/just-5-minutes-with-ai-changed-nearly-1-in-3-peoples-minds/", "published": "2026-12-25", "region": "tw" }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "晶片管制與資安是今天的科技主軸。美國國會通過的晶片管制法案牽連荷蘭艾司摩爾（ASML），該公司打算遊說修改，以保住在中國約 1 億美元設備的維修權；同時《紐約時報》報導，美超微（Super Micro）員工涉嫌協助中國買家取得受管制的輝達（Nvidia）晶片，涉及約 25 億美元交易。\n資安方面，韓國海關懷疑遭 AI 駭客入侵，可能外洩約 86 萬人個資。\n另外，輝達 App 的臭蟲會造成 SSD 異常寫入，X 也開放免費用戶發布長文。",
+      "note": null,
+      "items": [
+        { "title": "美通過 AI 晶片管制案牽連艾司摩爾 擬遊說爭取中國設備維修權", "one_liner": "艾司摩爾不滿 MATCH 法案，計畫遊說國會修改，爭取能繼續維修價值 1 億美元的設備，並改採逐案申請許可。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612250018.aspx", "published": "2026-12-25", "region": "tw" },
+        { "title": "紐時：美超微是輝達最老盟友 如今疑成晶片走私中國後門", "one_liner": "報導指美超微員工涉嫌協助中國買家取得受管制晶片，約兩年間涉及價值 25 億美元的伺服器與晶片交易。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612250026.aspx", "published": "2026-12-25", "region": "tw" },
+        { "title": "韓國海關疑遭 AI 駭客入侵，恐釀約 86 萬人個資外洩", "one_liner": "韓國關稅廳 22 日偵測到異常存取，可能外洩姓名、出生日期等資料，已成立應變小組並預計通知當事人。", "source": "科技新報", "url": "https://infosecu.technews.tw/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/", "published": "2026-12-25", "region": "tw" },
+        { "title": "Nvidia App 臭蟲導致消費端 SSD 異常寫入，單次開機寫入量達 157GB", "one_liner": "截圖後重開機會讓覆蓋層反覆重寫約 5.3MB 的索引檔，有用戶回報重寫約 3 萬次。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181675", "published": "2026-12-25", "region": "tw" },
+        { "title": "X 免費用戶現在也能發布長文章", "one_liner": "長文功能原本僅限認證組織與 Premium+ 訂閱者，現在開放給免費用戶。", "source": "Engadget", "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/", "published": "2026-12-25", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "GitHub Copilot 支援在 JetBrains IDE 排程執行 AI 任務，並正式提供 AI 輔助核准功能", "source": "iThome", "url": "https://www.ithome.com.tw/news/181679", "published": "2026-12-25", "region": "tw" },
+        { "title": "Rust 1.101 開放逐一設定函式最佳化策略，兼顧執行速度與程式碼大小", "source": "iThome", "url": "https://www.ithome.com.tw/news/181676", "published": "2026-12-25", "region": "tw" },
+        { "title": "駭客利用 AI 串連多個漏洞攻擊 PaperCut 列印管理系統，原廠籲立即封鎖外部存取", "source": "iThome", "url": "https://www.ithome.com.tw/news/181677", "published": "2026-12-25", "region": "tw" },
+        { "title": "日本行政系統 My Number 遭駭，恐 30 萬人個資外洩", "source": "科技新報", "url": "https://infosecu.technews.tw/2026/12/25/japan-my-number-system-hack-data-leak/", "published": "2026-12-25", "region": "tw" },
+        { "title": "Google 位於烏拉圭、耗資 8.5 億美元的新資料中心採用全新冷卻系統", "source": "TechRadar", "url": "https://www.techradar.com/pro/googles-new-usd850-million-uruguay-data-center-sports-an-all-new-cooling-system-which-could-help-with-emission-woes-going-forward", "published": "2026-12-26", "region": "intl" }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "俄烏 48 小時耶誕停火即將結束，雙方互控違規，俄方稱烏方違反逾 3000 次；芬蘭同時表示，擊落的物體極可能是俄羅斯空射巡航飛彈，但沒有跡象顯示俄方蓄意針對芬蘭。\n中東方面，美國總統川普再度警告伊朗，科威特則指控無人機攻擊來自伊拉克境內，這是本週第二度遇襲。\n另外，民主剛果首都金夏沙暴雨造成至少 115 人死亡。",
+      "note": null,
+      "items": [
+        { "title": "俄烏 48 小時耶誕停火進入尾聲 雙方互控違反協議", "one_liner": "大規模攻擊雖減少，但雙方仍互指違規；俄方拒絕延長停火，新年前夕與東正教耶誕節各有一次兩日停火。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612250224.aspx", "published": "2026-12-25", "region": "tw" },
+        { "title": "芬蘭表示可能擊落一枚武裝的俄羅斯巡航飛彈", "one_liner": "總統史塔布（Stubb）說物體疑為 Kh-101 飛彈，在領空停留約 35 分鐘後被擊落，芬蘭已召見俄國大使。", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss", "published": "2026-12-25", "region": "intl" },
+        { "title": "科威特指控無人機攻擊來自伊拉克境內 警告危險升級", "one_liner": "科威特要求伊拉克阻止領土成為敵對行動基地；22 日該國也曾遭飛彈與無人機攻擊，伊朗革命衛隊稱目標是美軍愛國者系統。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612260004.aspx", "published": "2026-12-25", "region": "tw" },
+        { "title": "川普再度威脅伊朗，戰爭 2027 年前景如何？", "one_liner": "川普在耶誕夜廣播中表示，伊朗若不與華府合作，將不會「存在太久」。", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss", "published": "2026-12-25", "region": "intl" },
+        { "title": "民主剛果首都金夏沙暴雨成災 至少 115 人死亡、12 人失蹤", "one_liner": "連日豪雨引發洪水與山崩，死亡者集中在西部丘陵地區，當地排水系統不佳加劇災情。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612260005.aspx", "published": "2026-12-26", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "秘魯泥石流死亡人數升至 73 人，仍有多人失蹤", "source": "France 24", "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains", "published": "2026-12-26", "region": "intl" },
+        { "title": "奈及利亞耶誕節食物發放活動發生踩踏 至少 19 死 12 傷", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612260002.aspx", "published": "2026-12-26", "region": "tw" },
+        { "title": "教宗良十四世耶誕文告 籲世人正視 AI 風險與全球戰火", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612250228.aspx", "published": "2026-12-25", "region": "tw" },
+        { "title": "孟加拉前總理哈西娜不顧死刑判決，打算返國", "source": "France 24", "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence", "published": "2026-12-25", "region": "intl" },
+        { "title": "皮拉德將成為首位女性聯合國秘書長，但僅為暫時", "source": "NPR", "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily", "published": "2026-12-25", "region": "intl" }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "台股今年截至 24 日累計上漲 31.34%，封關日收在 37,209 點以上就能創下連四年漲逾 20% 的紀錄；法人預期 AI 消息面仍主導盤勢，但大戶與外資觀望。\n美中同意把貿易休戰延長 6 個月，不過美國晶片出口管制法案讓市場保持謹慎，亞股收盤互有漲跌；分析師認為管制對台積電直接影響有限，應留意中國與東南亞客戶占比較高的台廠。\n另外，戰爭推升燃料價格，使能源進口國今年多付 6800 億美元。",
+      "note": null,
+      "items": [
+        { "title": "台股年漲三成 拚擴大戰果 六利多助威", "one_liner": "台股封關前剩四個交易日，法人預期在美股耶誕行情與國安基金護盤銀彈等利多下，挑戰全年漲幅新高。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9962826", "published": "2026-12-26", "region": "tw" },
+        { "title": "美中延長貿易休戰 亞股收盤互有漲跌", "one_liner": "耶誕假期使交易量偏低，東京與上海收黑、曼谷小漲，香港和首爾休市。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612250165.aspx", "published": "2026-12-25", "region": "tw" },
+        { "title": "分析：美晶片管制對台積電影響有限 留意台廠客戶結構", "one_liner": "台積電第 3 季北美客戶占營收 79%、中國客戶僅 5%；合規成本主要影響營業利益率而非毛利率。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612250032.aspx", "published": "2026-12-25", "region": "tw" },
+        { "title": "戰爭推升燃料成本 能源進口國今年多付 6800 億美元", "one_liner": "研究指伊朗戰爭與烏克蘭攻擊煉油廠推高價格，歐盟、中國與印度負擔最重，美國是最大受惠國。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612250231.aspx", "published": "2026-12-25", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "耶誕節交投清淡 日股微幅收跌", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612250132.aspx", "published": "2026-12-25", "region": "tw" },
+        { "title": "17 檔外資認錯回補 南亞、聯發科等業績亮眼", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9962843", "published": "2026-12-26", "region": "tw" },
+        { "title": "日本 5 年砸 754 億開發深海稀土 力拚 2031 年度商業化", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612250203.aspx", "published": "2026-12-25", "region": "tw" },
+        { "title": "台灣大尾牙登場 蔡明忠再喊年營收拚兆元", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612250245.aspx", "published": "2026-12-25", "region": "tw" },
+        { "title": "就市論勢／AI 基建、半導體鏈吸睛", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9962657", "published": "2026-12-25", "region": "tw" }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "太空與 AI 的關係愈來愈近。報導稱 SpaceX 預計 2027 年採購約 2,500 億美元的輝達晶片，分析師認為它可能成為推動 AI 產業的重要買家；馬斯克也談到要在太空軌道打造太陽能驅動的 AI。\n國際太空站冷卻泵故障，太空人平安夜出艙更換；NASA 則加速推進 MoonFall 月球無人機計畫。",
+      "note": null,
+      "items": [
+        { "title": "SpaceX 成 AI 基建關鍵推手，分析師看好 2027 年帶動 AI 概念股", "one_liner": "傑富瑞（Jefferies）分析師指出，若 SpaceX 達成 10GW 資料中心目標，規模將接近整體市場的 40%。", "source": "科技新報", "url": "https://technews.tw/2026/12/25/spacex-ai-infrastructure-driver-2027-stocks/", "published": "2026-12-25", "region": "tw" },
+        { "title": "馬斯克將在太空軌道打造太陽驅動 AI", "one_liner": "馬斯克在播客中表示太陽能量轉化的智慧可比人類高出數千兆倍，SpaceX 正著手打造位於軌道的太陽能驅動數位智慧。", "source": "科技新報", "url": "https://technews.tw/2026/12/25/musk-solar-powered-ai-space-orbit/", "published": "2026-12-25", "region": "tw" },
+        { "title": "國際太空站冷卻泵故障 太空人平安夜出艙漫步維修", "one_liner": "兩名太空人出艙 6 個多小時，拆除 4 條管線中的 2 條，因固定夾卡住，其餘工作留待下次。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612250023.aspx", "published": "2026-12-25", "region": "tw" },
+        { "title": "NASA 加速推進「MoonFall」計畫，2028 年底派三架自主無人機偵察月球南極", "one_liner": "無人機以火箭跳躍移動，首架預計 2027 年 12 月進行環境測試，將搭乘藍色起源新葛倫火箭升空。", "source": "科技新報", "url": "https://technews.tw/2026/12/25/announced-in-march-this-year-nasas-moonfall-drones-have-already-begun-to-take-shape/", "published": "2026-12-25", "region": "tw" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "動漫",
+      "tier": "light",
+      "summary": "《科學超電磁砲》第 4 季定名《科學超電磁砲 F》，特報預告美琴等人將從封鎖超能力的監獄脫逃，播出時間尚未公開。\n台北同時有兩檔動畫展：《排球少年!!》動畫 10 週年紀念展在松山文創園區，《膽大黨 Animation Works 展》在華山 1914 文創園區。",
+      "note": null,
+      "items": [
+        { "title": "《科學超電磁砲》動畫第 4 季定名《科學超電磁砲 F》 公開特報", "one_liner": "特報以「脫獄」為主題，美琴放話會一路打爆過去；動畫播出時間尚未公開。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84207/certain-scientific-railgun-f-season-4-anime-trailer-prison-break", "published": "2026-12-26", "region": "tw" },
+        { "title": "《排球少年!!》動畫 10 週年紀念展松菸熱血登場", "one_liner": "展期自 12 月 25 日至 2027 年 3 月 28 日，入場者可獲得隨機角色貼紙，並有沉浸式影音劇場。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84202/haikyu-animation-10th-anniversary-immersive-exhibition-2026-in-taipei", "published": "2026-12-25", "region": "tw" },
+        { "title": "台北《膽大黨 Animation Works 展》12/25 登場", "one_liner": "日本巡迴後的海外首站，展期至 2027 年 4 月 6 日，以製作幕後和沉浸式劇情回顧為主。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84201/dandadan-animation-works-exhibition-taipei-2026-december", "published": "2026-12-25", "region": "tw" }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    { "name": "半導體", "reason": "美國晶片出口管制法案牽連艾司摩爾與台廠，也影響輝達晶片供應。" },
+    { "name": "資安", "reason": "微軟揭露 AI 代理人網攻手法，韓國海關也疑遭 AI 駭客入侵。" },
+    { "name": "能源", "reason": "戰爭使能源進口國今年多付 6800 億美元，市場關注燃料成本。" },
+    { "name": "稀土", "reason": "日本投入深海稀土開發，中國也考慮因晶片法案限制稀土出口。" }
+  ]
+}
