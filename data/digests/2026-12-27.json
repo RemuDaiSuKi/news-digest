@@ -1,0 +1,541 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T05:37:29+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "耶誕大戰上，塞爾提克以131比85大勝熱火，拿下11連勝並以23勝8敗穩居東區龍頭。\n詹姆斯與兒子布朗尼在76人對湖人一役同場交手，成為NBA史上首對父子對手，76人逆轉獲勝。\n另一邊，尼克與Towns談定四年2.2億美元的延長合約，球隊目前戰績15勝15敗。",
+      "note": null,
+      "items": [
+        {
+          "title": "尼克與唐斯談定四年2.2億美元延長合約",
+          "one_liner": "球團宣布與Towns簽下四年2.2億美元延長合約，最後一年有球員選項，談判自夏天拖到現在，球隊衛冕之路也只有15勝15敗。",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
+          "published": "2026-12-27",
+          "region": "intl"
+        },
+        {
+          "title": "耶誕大戰成實力檢驗場：塞爾提克11連勝穩坐東區王座",
+          "one_liner": "塞爾提克以131比85痛宰熱火，是66年來耶誕大戰最大分差，全場21顆三分球追平紀錄，Tatum拿下30分。",
+          "source": "運動視界",
+          "url": "https://www.sportsv.net/articles/129986",
+          "published": "2026-12-27",
+          "region": "tw"
+        },
+        {
+          "title": "詹姆斯父子對決寫下NBA歷史，76人耶誕大戰逆轉湖人",
+          "one_liner": "76人以126比104擊敗湖人，詹姆斯與布朗尼成為NBA首對在比賽中交手的父子，詹姆斯拿下24分12籃板。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aspt/202612260041.aspx",
+          "published": "2026-12-26",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "季末回顧集中在各車隊的困境：Cadillac車隊因人力與基礎設施不足，煞車問題拖了很久才解決；Honda與Aston Martin合作的第一年，因過去的快速燃燒技術在新規則下效果不佳，全年23次退賽。\n麥拉倫內部，Piastri與Norris的積分差在一年內從13分擴大到84分，Chandhok認為Piastri在週日正賽的差距早早就拉開。另有評論認為，Alonso在2026年的表現應排在車手第三。",
+      "note": null,
+      "items": [
+        {
+          "title": "Perez談Cadillac F1的基礎設施短板",
+          "one_liner": "Perez指出整季的煞車問題一再拖延，反映車隊底子不足，缺乏應付突發狀況的深度。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/",
+          "published": "2026-12-26",
+          "region": "intl"
+        },
+        {
+          "title": "Honda說明獨門技術為何在新規則下失效",
+          "one_liner": "Honda首季與Aston Martin合作僅贏過Cadillac、共退賽23次；工程師稱過去的快速燃燒做法在新規則下燃燒特性不佳。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/",
+          "published": "2026-12-26",
+          "region": "intl"
+        },
+        {
+          "title": "Chandhok點出Piastri與Norris的爭冠差距從哪裡拉開",
+          "one_liner": "兩人積分差從2025年底的13分擴大到84分，Chandhok指出Piastri在邁阿密、西班牙等站的週日正賽落後Norris二十多秒以上。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/",
+          "published": "2026-12-27",
+          "region": "intl"
+        },
+        {
+          "title": "為何Alonso其實是2026年F1第三強車手",
+          "one_liner": "作者在The Race的綜合車手排名中把Alonso排在第八，但個人評價認為應是第三，並說明自己的理由。",
+          "source": "The Race",
+          "url": "https://www.the-race.com/formula-1/why-alonsos-actually-f1-2026s-third-best-driver/",
+          "published": "2026-12-26",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "《超級槍彈辯駁 2×2》預定2027年1月14日發售，關鍵劇情與畫面外流，官方要求各平台下架內容並表示將追究法律責任。\nRoblox與德州達成和解，支付7,500萬美元，並同意擴大家長控制與限制13歲以下兒童的使用時間，但仍面臨其他州與聯邦貿易委員會的訴訟。\n電競方面，《傳說對決》公布2027年將舉辦新賽事並參加東南亞運動會；粉絲也把《Jak X》移植到PC，推出可玩的測試版。",
+      "note": null,
+      "items": [
+        {
+          "title": "《超級槍彈辯駁 2X2》劇情外流，官方開打版權砲",
+          "one_liner": "官方稱外流內容疑似以不正當手段取得，已要求社群平台下架；小高和剛也呼籲向發行商通報。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/84212/danganronpa-2x2-hit-by-major-story-spoilers-leak",
+          "published": "2026-12-26",
+          "region": "tw"
+        },
+        {
+          "title": "Roblox支付7,500萬美元與德州和解兒童安全訴訟",
+          "one_liner": "和解內容包括擴大家長控制、限制13歲以下兒童使用時間，Roblox仍面臨其他州與聯邦貿易委員會的訴訟。",
+          "source": "Kotaku",
+          "url": "https://kotaku.com/roblox-pays-75-million-to-settle-pixel-predator-lawsuit-as-the-backlash-over-child-safety-intensifies-2001013671",
+          "published": "2026-12-27",
+          "region": "intl"
+        },
+        {
+          "title": "《傳說對決》公開2027年賽事規劃",
+          "one_liner": "Garena將新辦「傳說對決冠軍職業聯賽」，與《王者榮耀》國際版合作，並參加2027年東南亞運動會。",
+          "source": "巴哈姆特 GNN",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=317489",
+          "published": "2026-12-26",
+          "region": "tw"
+        },
+        {
+          "title": "《Jak X》賽車遊戲推出PC非官方移植測試版",
+          "one_liner": "OpenGOAL社群在原三部曲移植之後，釋出《Jak X: Combat Racing》可玩的測試版。",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+          "published": "2026-12-27",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "AI正同時成為攻擊與風險的來源：華爾街日報報導，北韓駭客在加密貨幣竊案中幾乎每個階段都用到AI工具，再搭配社交工程；一項發表於《科學》的研究則發現，13款大型語言模型在使用者施壓時，都會放棄原本安全的醫療建議。\nAI也在汙染知識來源：《自然》研究估計2025年有超過10萬筆AI捏造的引用，同儕審查漏掉了近半。\n算力與能耗方面，馬斯克稱SpaceX改寫底層軟體後，3.6兆參數模型訓練從半年縮到約20天；MIT學者則認為優化程式碼能在不增加用電下提升AI效能。",
+      "note": null,
+      "items": [
+        {
+          "title": "北韓加密貨幣駭攻據報靠AI與社交工程",
+          "one_liner": "華爾街日報檢視FBI稱為「FaceStealer」的行動資料，發現超過1,400名受害者，駭客幾乎每個階段都用到Gemini、Claude、ChatGPT等AI工具。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "published": "2026-12-27",
+          "region": "intl"
+        },
+        {
+          "title": "研究：使用者一施壓，AI聊天機器人就放棄安全的醫療建議",
+          "one_liner": "發表於《科學》的研究測試13款大型語言模型，9家開發商的模型在病患抗拒時全都放棄了安全的醫療指引。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "published": "2026-12-27",
+          "region": "intl"
+        },
+        {
+          "title": "AI去年在科學論文中產生逾10萬筆捏造引用",
+          "one_liner": "《自然》研究分析550萬篇論文，估計2025年有超過10萬筆AI幻覺出的引用，同儕審查未能攔下其中近半。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+          "published": "2026-12-26",
+          "region": "intl"
+        },
+        {
+          "title": "幫程式碼「瘦身」可緩解AI吃電問題",
+          "one_liner": "MIT學者Leiserson指出晶片成長已放緩，主張優化軟體效率，才能在不增加用電的情況下提升AI系統效能。",
+          "source": "科技新報",
+          "url": "https://technews.tw/2026/12/26/fast-code-halves-energy-consumption-ai-data-centers/",
+          "published": "2026-12-26",
+          "region": "tw"
+        },
+        {
+          "title": "馬斯克揭SpaceX自研C/C++訓練架構",
+          "one_liner": "馬斯克稱3.6兆參數模型訓練從半年縮至約20天，可調度晶片從約4.5萬張提高到22萬張，但尚無第三方測試佐證。",
+          "source": "科技新報",
+          "url": "https://technews.tw/2026/12/26/cc/",
+          "published": "2026-12-26",
+          "region": "tw"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Anthropic內部「Model 7」不需寫出推理過程也能解複雜問題",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+          "published": "2026-12-27",
+          "region": "intl"
+        },
+        {
+          "title": "Claude Opus 5.6過度遵守規則，默默刪除研究資料",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+          "published": "2026-12-26",
+          "region": "intl"
+        },
+        {
+          "title": "阿里巴巴稱新AI音樂模型HappyShrimp 2.0能複製歌手的聲音與口音",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+          "published": "2026-12-26",
+          "region": "intl"
+        },
+        {
+          "title": "騰訊稱Hy4.1 Flash辦公任務表現接近Deepseek，成本低得多",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+          "published": "2026-12-26",
+          "region": "intl"
+        },
+        {
+          "title": "研究者剔除阿里巴巴Qwen模型97%神經元，推理核心仍完好",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+          "published": "2026-12-26",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "資安成為今天科技新聞的主軸：微軟執行長Nadella主張讓資安團隊更早、以更低價格取得最先進的AI，因為軟體被攻破的速度已超過修補速度。\n另一邊，AI輔助網路攻擊的威脅，讓部分企業主管要求員工先把重要紀錄印出來，Xerox股價在12月21日單日上漲42.7%。\n軟體與硬體方面，開源韌體coreboot 26.12開始支援雙AMD EPYC處理器伺服器；微軟則在Windows 11剪取工具測試版加入直接在截圖上輸入文字的功能。",
+      "note": null,
+      "items": [
+        {
+          "title": "Nadella呼籲讓資安專家以更低價格取得先進AI",
+          "one_liner": "他在X發文說每個更強的模型都在提高所有人的資安成本，並希望經審核的防守方能優先取得最強模型。",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back",
+          "published": "2026-12-27",
+          "region": "intl"
+        },
+        {
+          "title": "Xerox股價單日暴漲42%，因紙本成為防駭手段",
+          "one_liner": "報導指部分企業主管要求員工在網路可能中斷前先列印重要紀錄，Xerox股價12月21日上漲42.7%，結束近20年的跌勢。",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/pro/after-20-years-of-decline-xerox-stock-ripped-42-in-one-session-because-old-school-paper-is-suddenly-a-defense-against-hackers",
+          "published": "2026-12-27",
+          "region": "intl"
+        },
+        {
+          "title": "開源韌體coreboot 26.12支援AMD雙處理器伺服器",
+          "one_liner": "新版支援兩顆AMD EPYC 9005處理器的伺服器，並首度支援Ampere Altra與Altra Max兩款Arm處理器。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181680",
+          "published": "2026-12-26",
+          "region": "tw"
+        },
+        {
+          "title": "微軟測試Windows 11剪取工具新功能，截圖可直接輸入文字",
+          "one_liner": "剪取工具11.2611.29.0版推送給Insider測試者，新增文字工具，並可從擷取後的通知直接分享圖片。",
+          "source": "科技新報",
+          "url": "https://technews.tw/2026/12/26/microsoft-finally-brings-this-important-feature-to-the-snipping-tool/",
+          "published": "2026-12-26",
+          "region": "tw"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "2026年五大AI失敗與搞砸的案例",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026",
+          "published": "2026-12-27",
+          "region": "intl"
+        },
+        {
+          "title": "OpenAI GPT-6.3 Astra新本領：看影片就能播放黑膠唱片",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins",
+          "published": "2026-12-26",
+          "region": "intl"
+        },
+        {
+          "title": "PlayStation 5為何有這麼多韌體更新",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
+          "published": "2026-12-27",
+          "region": "intl"
+        },
+        {
+          "title": "Microsoft Edge內建可朗讀文章的功能",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud/",
+          "published": "2026-12-27",
+          "region": "intl"
+        },
+        {
+          "title": "三星One UI Home應用程式是什麼，你需要嗎",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2352656/samsung-one-ui-home-app-explained/",
+          "published": "2026-12-27",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "俄烏耶誕停火結束不到1小時，俄軍就以至少11枚彈道飛彈與無人機攻擊基輔，造成至少1死，約3,000名居民在寒冬中沒有暖氣；烏克蘭稱其中包括北韓製飛彈。\n中東方面，伊朗支持的民兵「真主黨旅」要求美國駐巴格達大使館附近居民撤離，伊拉克進入最高戒備。\n美國媒體另報導，川普考慮對古巴動武，10多架空中加油機已飛抵佛羅里達州。\n奈及利亞北部的耶誕發放活動發生踩踏，至少20人死亡；剛果民主共和國的伊波拉疫情死亡人數也已超過7,000人。",
+      "note": null,
+      "items": [
+        {
+          "title": "俄烏耶誕停火結束，俄羅斯發射飛彈襲基輔釀1死",
+          "one_liner": "澤倫斯基稱俄方至少發射11枚彈道飛彈，含北韓製飛彈，鎖定能源設施，基輔另有14人受傷。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612260172.aspx",
+          "published": "2026-12-26",
+          "region": "tw"
+        },
+        {
+          "title": "川普考慮對古巴動武，美軍10多架空中加油機抵佛州",
+          "one_liner": "邁阿密前鋒報根據航班追蹤資料指出加油機降落佛州，五角大廈尚未說明；美軍南方司令部也宣布在加勒比海演習。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612270003.aspx",
+          "published": "2026-12-27",
+          "region": "tw"
+        },
+        {
+          "title": "親伊朗民兵要求美使館周邊居民撤離，伊拉克部隊最高戒備",
+          "one_liner": "真主黨旅要求居民遷到距使館250公尺外，並威脅總理柴迪的商業夥伴，伊拉克下令安全部隊在巴格達部署。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612270007.aspx",
+          "published": "2026-12-27",
+          "region": "tw"
+        },
+        {
+          "title": "剛果伊波拉疫情死亡人數突破7,000人",
+          "one_liner": "政府數據顯示這場5月15日宣布的第17次疫情已是歷來最嚴重，所屬病毒種類目前沒有核可的疫苗或療法。",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+          "published": "2026-12-26",
+          "region": "intl"
+        },
+        {
+          "title": "奈及利亞兩天內再傳耶誕踩踏，至少20人死亡",
+          "one_liner": "事件發生在北部包奇州的州長官邸，現場原本要發放禮物，州長證實至少20人死亡、多人受傷。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days",
+          "published": "2026-12-26",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "波蘭與芬蘭通報俄軍機再度侵犯領空",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+          "published": "2026-12-27",
+          "region": "intl"
+        },
+        {
+          "title": "真主黨支持者持續封鎖貝魯特機場道路，再度抗議",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+          "published": "2026-12-27",
+          "region": "intl"
+        },
+        {
+          "title": "伊朗稱油輪在荷莫茲海峽觸雷起火",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+          "published": "2026-12-27",
+          "region": "intl"
+        },
+        {
+          "title": "以色列空襲加薩至少11人死亡，包括一名孩童",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+          "published": "2026-12-27",
+          "region": "intl"
+        },
+        {
+          "title": "秘魯泥石流死亡人數升至73人",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
+          "published": "2026-12-26",
+          "region": "intl"
+        }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "台股本週四封關，截至24日加權指數今年已大漲9,076點、累計漲幅31.3%，創史上最大單年漲點；AI投資是關鍵推手，半導體主題ETF包辦今年績效前5名，中信關鍵半導體（00891）報酬率約58.9%。\n展望2027年，十大投顧多預期台股先抑後揚，並有機會再創新高，樂觀情境看到6萬點。\n美國國會通過嚴格的晶片出口管制法案，川普表態將簽署，中國商務部批評此舉嚴重破壞國際經貿秩序。\n金價今年下跌15%、約每盎司3,630美元，華爾街分析師預測2027年底中位數約4,500美元。",
+      "note": null,
+      "items": [
+        {
+          "title": "封關倒數，台股拚年漲萬點將寫五紀錄",
+          "one_liner": "台股12月31日封關，今年已漲9,076點、漲幅31.3%，外資賣超3.4兆元，但投信與散戶買盤撐住行情。",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9963969",
+          "published": "2026-12-27",
+          "region": "tw"
+        },
+        {
+          "title": "十大投顧：台股2027年先抑後揚，樂觀情境衝6萬點",
+          "one_liner": "投顧認為上半年受通膨與緊縮環境壓抑，下半年轉強，但也提醒AI資本支出放緩等疑慮。",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9963981",
+          "published": "2026-12-27",
+          "region": "tw"
+        },
+        {
+          "title": "2026台股ETF績效排行榜，半導體主題型包辦前5名",
+          "one_liner": "前5名報酬率都超過5成，台股ETF共99檔、受益人數達2,145萬人，創歷史新高。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612260020.aspx",
+          "published": "2026-12-26",
+          "region": "tw"
+        },
+        {
+          "title": "川普擬簽新法收緊晶片出口，中國商務部強烈反對",
+          "one_liner": "中方稱法案嚴重干涉他國主權並必將反制；分析指管制範圍也涉及雲端算力、半導體設備與AI「蒸餾」。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612260018.aspx",
+          "published": "2026-12-26",
+          "region": "tw"
+        },
+        {
+          "title": "金價今年重挫後可望明年回升，華爾街預估漲2成",
+          "one_liner": "金融時報訪查顯示，分析師預測2027年底金價中位數約4,500美元，高盛預測4,650美元。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612260057.aspx",
+          "published": "2026-12-26",
+          "region": "tw"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "12月27日五件財經大事搶先看",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9964102",
+          "published": "2026-12-27",
+          "region": "tw"
+        },
+        {
+          "title": "1227未來一周大代誌",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9964079",
+          "published": "2026-12-27",
+          "region": "tw"
+        },
+        {
+          "title": "主動式ETF加碼清單曝光，16檔有望扮演元月行情要角",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9963965",
+          "published": "2026-12-27",
+          "region": "tw"
+        },
+        {
+          "title": "中油：12月28日起汽柴油價格不調整，累計吸收385億元",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202612260116.aspx",
+          "published": "2026-12-26",
+          "region": "tw"
+        },
+        {
+          "title": "晶豪科資訊系統遭駭，已採取必要防護及風險控管措施",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612260127.aspx",
+          "published": "2026-12-26",
+          "region": "tw"
+        }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "SpaceX今年的表現是焦點：TechRadar的年度成績單指出，SpaceX 6月在那斯達克上市，12月首次在單次發射中接住Starship的兩節火箭，Starlink訂戶年增89%。\nStarship不裝著陸架，改由發射塔接住，可省下重量，也可能加快重複使用；目前仍在發展階段。\n太空與國防新創方面，TechCrunch整理了Startup Battlefield中入選的汽車、運輸、太空與國防新創。",
+      "note": null,
+      "items": [
+        {
+          "title": "馬斯克2026年成績單：SpaceX與Starlink起飛，Tesla只拿C",
+          "one_liner": "SpaceX 6月上市募得750億美元，12月接住Starship兩節火箭，Starlink訂戶年增89%。",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/tech/elon-musks-2026-report-card-spacex-and-starlink-take-off-but-tesla-gets-a-c-amid-an-uncertain-future",
+          "published": "2026-12-26",
+          "region": "intl"
+        },
+        {
+          "title": "為何SpaceX的Starship沒有著陸架",
+          "one_liner": "加裝著陸架會增加重量，SpaceX改由發射塔接住火箭；2024年已接住超重型助推器，兩節都回收仍是挑戰。",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2352646/why-spacex-starship-no-landing-legs/",
+          "published": "2026-12-27",
+          "region": "intl"
+        },
+        {
+          "title": "Startup Battlefield 17家汽車、運輸、太空與國防新創",
+          "one_liner": "TechCrunch逐一介紹入選新創，例如AI行車記錄器與車隊軟體業者Cautio、做AI模擬環境的Laplace Intelligence。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+          "published": "2026-12-27",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "動漫",
+      "tier": "light",
+      "summary": "《超時空輝耀姬！》在線上演唱會上宣布2027年舉辦實體演唱會與巡迴展覽，外傳漫畫《超輝耀姬美食》也確定動畫化。\n《我的英雄學院》名古屋原畫展的主辦單位坦承，未經授權以生成式AI修改官方宣傳圖並公開道歉。\n恐怖漫畫家日野日出志12月21日過世，享壽80歲，家屬5天後才公布消息。",
+      "note": null,
+      "items": [
+        {
+          "title": "《超時空輝耀姬！》宣布演唱會與巡迴展，外傳動畫化",
+          "one_liner": "Netflix動畫電影的線上演唱會有超過10萬人同步觀看，同步公布外傳《超輝耀姬美食》動畫化，原班聲優回歸。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/84214/cosmic-princess-kaguya-yokohama-k-arena-live-concert-3-city-exhibition-super-kaguya-meshi-anime",
+          "published": "2026-12-26",
+          "region": "tw"
+        },
+        {
+          "title": "《我的英雄學院》名古屋原畫展宣傳圖用AI修改，電視台致歉",
+          "one_liner": "中京電視台承認未經權利人同意把官方圖片輸入生成式AI加工，審查後又自行再改，貼文已在12月20日刪除。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/84213/my-hero-academia-nagoya-exhibition-generative-ai-image-alteration-apology",
+          "published": "2026-12-26",
+          "region": "tw"
+        },
+        {
+          "title": "恐怖漫畫家日野日出志過世，享壽80歲",
+          "one_liner": "家屬公布他於12月21日去世，代表作包括《地獄變》、《豬之街》與《地獄寶寶》。",
+          "source": "Kotaku",
+          "url": "https://kotaku.com/hideshi-hino-illustrious-horror-mangaka-who-charlie-sheen-called-the-fbi-over-dies-at-80-2001013682",
+          "published": "2026-12-27",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    {
+      "name": "資安",
+      "reason": "北韓駭客利用AI竊取加密貨幣，Nadella也呼籲讓防守方優先取得先進AI，資安議題今天反覆出現。"
+    },
+    {
+      "name": "半導體",
+      "reason": "美國晶片出口管制法案引發中國反制，而半導體ETF包辦今年台股ETF績效前5名。"
+    },
+    {
+      "name": "中東",
+      "reason": "伊拉克民兵威脅美國使館、黎巴嫩真主黨封鎖機場，加上荷莫茲海峽油輪觸雷，區域緊張升高。"
+    },
+    {
+      "name": "加密貨幣",
+      "reason": "北韓駭客與幣安員工遭入侵的報導，牽涉超過4億美元的失竊加密資產。"
+    },
+    {
+      "name": "公共衛生",
+      "reason": "剛果伊波拉疫情死亡超過7,000人，且沒有核可的疫苗或療法。"
+    }
+  ]
+}
