@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T05:37:39+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "獨行俠20歲的佛萊格（Cooper Flagg）單場拿下41分、15助攻，逆轉太陽，成為NBA史上達成此數據的最年輕球員。\n金塊的狄羅森（DeMar DeRozan）在比賽中被換下後直接離場，缺席聖誕大戰，雙方傳出討論分道揚鑣；交易截止日為2月11日，尼克則被報導在找替補中鋒。",
+      "note": null,
+      "items": [
+        { "title": "獨行俠20歲佛萊格41分15助攻 創NBA史上最年輕紀錄", "one_liner": "佛萊格在第3節後段落後14分的情況下帶隊逆轉太陽，成為史上最年輕單場至少40分、15助攻的球員。", "source": "中央社", "url": "https://www.cna.com.tw/news/aspt/202612270105.aspx", "published": "2026-12-27", "region": "tw" },
+        { "title": "五週前還是英雄，五週後賽中離場：DeMar DeRozan 與金塊的 26 場錯配", "one_liner": "狄羅森本季全數從板凳出發，與約基奇（Nikola Jokic）同場時金塊進攻效率下滑，最後在比賽中離場。", "source": "運動視界", "url": "https://www.sportsv.net/articles/129987", "published": "2026-12-27", "region": "tw" },
+        { "title": "NBA傳聞：尼克尋找替補中鋒、勇士靜觀其變，以及狄羅森在金塊的未來", "one_liner": "報導指尼克正在尋找替補中鋒，取代米契爾·羅賓森（Mitchell Robinson）的位置，距離2月11日交易截止日愈來愈近。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-warriors-nuggets-demar-derozan/", "published": "2026-12-28", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "奧迪（Audi）首個F1賽季表現中規中矩，澳洲站由博托萊托（Gabriel Bortoleto）拿下第9名開出紅盤，下一次得分要到英國站，最後與哈斯（Haas）的車隊積分差距只有3分。哈斯位居第7算是超額表現，但兩輛賽車表現不一致的問題讓車隊付出不小代價。\n維斯塔潘（Max Verstappen）透露，賽季初他很認真想過引退，並形容新引擎規則是「加強版Formula E」。",
+      "note": null,
+      "items": [
+        { "title": "F1 2026回顧：奧迪平穩但不亮眼的首個賽季", "one_liner": "奧迪在澳洲站拿下首分，下一次得分要等到英國站，賽季尾聲追近哈斯但仍差3分。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/", "published": "2026-12-27", "region": "intl" },
+        { "title": "維斯塔潘2026年到底有多接近退出F1", "one_liner": "維斯塔潘說賽季初常認真考慮退休，並向家人和經紀人表示這可能是最後一年。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/", "published": "2026-12-27", "region": "intl" },
+        { "title": "哈斯數百萬美元問題的真正原因", "one_liner": "哈斯兩輛賽車表現不一致，影響約等同數百萬美元的研發投入，也造成連續八場沒有得分。", "source": "The Race", "url": "https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem/", "published": "2026-12-27", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "Sonic系列的源始碼外流，原作者中裕司（Yuji Naka）回應說「真的很丟臉」。\n美國急診醫師學會公開信要求Rockstar刪除《GTA6》中的醫院暴力內容。\n《勝利女神：妮姬》PC啟動器連到非官方管理的網域，營運團隊已更新換成官方網域，並表示未發現程式遭竄改。",
+      "note": null,
+      "items": [
+        { "title": "美國急診醫師學會公開信致Rockstar 要求刪除《GTA6》醫院暴力內容", "one_liner": "學會代表3.8萬名從業人員，對遊戲第一章醫院槍戰感到震驚與失望，並向Rockstar提出三項要求。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84228/acep-call-on-rockstar-to-remove-hospital-violence-from-gta-6", "published": "2026-12-28", "region": "tw" },
+        { "title": "中裕司回應《音速小子》原始碼外流：「真的太丟臉了」", "one_liner": "遊戲保存團體取得音速小子1、2等作品原始碼，中裕司看到檔案流出後表示相當尷尬。", "source": "Kotaku", "url": "https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938", "published": "2026-12-28", "region": "intl" },
+        { "title": "《勝利女神：妮姬》PC啟動器連上非官方管理網域 營運緊急調查阻斷連線", "one_liner": "資安研究者發現啟動器連到12月24日才註冊的網域，官方更新後改用自家網域，初步未發現程式遭竄改。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84220/nikke-pc-launcher-unauthorized-domain-security-investigation", "published": "2026-12-27", "region": "tw" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "Google表示將為Gemini加上防護，避免模型被用來破解廣泛使用的加密機制，此前外界對加密安全的疑慮曾引發比特幣等加密貨幣大幅下跌。\nOpenAI宣稱AI證明了千禧年大獎難題之一「BSD猜想」的較強版本，距離12月19日提出較弱版本的證明只隔數天，兩者都還要獨立驗證。\n皮尤（Pew）調查顯示，預期AI對社會帶來負面影響的美國人從2月的40%升到45%。\n新創Fermion Research把264億參數模型壓縮到約4.8GB，可在16GB記憶體的MacBook Air上本機執行。",
+      "note": null,
+      "items": [
+        { "title": "Google表示將為Gemini加上防護，避免削弱密碼學", "one_liner": "Google說要防止最新Gemini模型被用來破解廣泛使用的加密機制，延續近期對加密安全威脅的討論。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/", "published": "2026-12-28", "region": "intl" },
+        { "title": "OpenAI稱AI已解出千禧年大獎難題的較強版本", "one_liner": "OpenAI在GitHub公布BSD猜想較強版本的證明，同時強調兩份證明都還需要獨立審查。", "source": "The Decoder", "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/", "published": "2026-12-27", "region": "intl" },
+        { "title": "美國民眾對AI態度轉冷，調查：30歲以下成反彈主力，逾七成批發展過快", "one_liner": "皮尤調查指出45%美國人預期AI對社會有負面影響，認為傷害環境的比例升到52%。", "source": "科技新報", "url": "https://technews.tw/2026/12/27/us-ai-perception-negative-youth-environment-jobs/", "published": "2026-12-27", "region": "tw" },
+        { "title": "264億參數AI模型壓縮到4.8GB，MacBook Air也能跑", "one_liner": "Neutrino-2由Inkling-2-Mini壓縮而成，生成速度最高每秒102.1個Token。", "source": "科技新報", "url": "https://technews.tw/2026/12/27/llm-zip/", "published": "2026-12-27", "region": "tw" },
+        { "title": "「無毒投毒」：只改訓練提示就能在AI模型植入後門", "one_liner": "研究者只在部分使用者問題前加上「hey」這類詞，就在微調時植入後門，且沒有更動任何回答。", "source": "The Decoder", "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/", "published": "2026-12-27", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "騰訊Hy World 3可把文字或圖片轉成可編輯的3D世界", "source": "The Decoder", "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/", "published": "2026-12-27", "region": "intl" },
+        { "title": "Pangram的AI偵測器沒有想像中可靠，新測試顯示", "source": "The Decoder", "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/", "published": "2026-12-27", "region": "intl" },
+        { "title": "AI硬體尚未亮相，OpenAI已著手布局實體零售", "source": "科技新報", "url": "https://ccc.technews.tw/2026/12/27/openai-retail-store/", "published": "2026-12-27", "region": "tw" },
+        { "title": "教人型機器人走路該靠物理還是資料？UCLA教授：兩派各有價值", "source": "科技新報", "url": "https://technews.tw/2026/12/27/the-fight-over-how-to-teach-a-robot-to-walk/", "published": "2026-12-27", "region": "tw" },
+        { "title": "「被蒸餾」有錢拿！成千上萬人頭戴攝影機，訓練機器人幹活", "source": "科技新報", "url": "https://infosecu.technews.tw/2026/12/27/thousands-of-india-workers-are-helping-ai-firms-train-robots-to-replace-them/", "published": "2026-12-27", "region": "tw" }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "英國電信業者沃達豐（Vodafone）表示，12月22日的網路攻擊讓不到2.5萬名客戶的有限資料外洩。\n英國《星期日泰晤士報》報導，犯罪集團基納罕集團（Kinahan Cartel）被指透過中間人以10萬美元現金賄賂輝達（Nvidia）員工，輝達正在調查。\n日本氣象廳說蘋果與微軟提供的氣象預報涉及未經許可，兩家公司12月24日已取得許可。\nTechRadar專欄則認為PC玩家在2026年過得很辛苦，2027年可能更糟。",
+      "note": null,
+      "items": [
+        { "title": "沃達豐表示網路攻擊影響「部分客戶的有限資料」", "one_liner": "12月22日的攻擊讓未獲授權的第三方取得部分客戶資料，受影響客戶不到2.5萬人，公司已通報執法與監管機關。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/", "published": "2026-12-28", "region": "intl" },
+        { "title": "英媒：輝達中東供應鏈疑遭滲透 犯罪集團行賄員工換晶片", "one_liner": "據報導有人經由中間人付10萬美元現金給輝達員工，目前不清楚該集團是否已取得晶片，輝達正在調查。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612270159.aspx", "published": "2026-12-27", "region": "tw" },
+        { "title": "iPhone天氣預報在日本竟涉無照經營？", "one_liner": "日本氣象廳指出蘋果與微軟的預報服務涉及未經許可，兩家公司已在12月24日取得許可。", "source": "科技新報", "url": "https://technews.tw/2026/12/27/iphone-apple-weather-japan/", "published": "2026-12-27", "region": "tw" },
+        { "title": "輝達的2026年失控，PC玩家2027年還得繼續買單", "one_liner": "作者認為對PC玩家而言，2026年的GeForce顯示卡市場一路惡化，2027年恐怕更難熬。", "source": "TechRadar", "url": "https://www.techradar.com/computing/gpu/nvidias-rollercoaster-2026-almost-went-off-the-rails-and-i-think-pc-gamers-will-continue-to-pay-the-price-in-2027", "published": "2026-12-27", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "2027年預期推出的所有新iPhone", "source": "Engadget", "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/", "published": "2026-12-28", "region": "intl" },
+        { "title": "亞太地區在高度網路警戒中結束2026年", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/", "published": "2026-12-28", "region": "intl" },
+        { "title": "三星將在CES 2027展出世界首款1100 Hz QD-OLED電競螢幕", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84226/samsung-display-to-unveil-the-first-1100hz-qd-oled-for-monitors-at-ces-2027", "published": "2026-12-27", "region": "tw" },
+        { "title": "傳AMD Zen 6桌上型處理器或於2027第三季推出，推估單核性能成長近20%", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84217/amd-zen-6-ryzen-desktop-processors-to--launch-at-q3-2027", "published": "2026-12-28", "region": "tw" },
+        { "title": "英特爾Core Ultra 系列4前景看好，但Nova Lake-S要成功還需要對的推動", "source": "TechRadar", "url": "https://www.techradar.com/computing/cpu/intel-vs-amd-in-2027-could-shape-the-future-of-computing-but-will-team-blues-ultra-series-4-be-enough", "published": "2026-12-28", "region": "intl" }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "美軍在加勒比海動作不斷，外傳川普政府考慮對古巴動武，民主黨議員與部分共和黨議員反對，共和黨參議員保羅（Rand Paul）也公開表態。\n塞爾維亞總統大選，學生運動推出的賽契奇（Radomir Saicic）據報大幅領先，官方結果尚未公布。\n以色列擊斃真主黨（Hezbollah）參謀長伊薩（Bilal Abu Issa），隔天又空襲黎巴嫩東部。\n川普宣布將以行政命令禁止美國匯款至索馬利亞，但未提出證據。\n剛果民主共和國的伊波拉疫情確診已超過1.4萬例。",
+      "note": null,
+      "items": [
+        { "title": "川普政府考慮對古巴動武 民主黨議員齊聲反對", "one_liner": "美軍在加勒比海集結，軍艦現身古巴外海，多位議員表示國會未授權動武。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612280008.aspx", "published": "2026-12-28", "region": "tw" },
+        { "title": "塞爾維亞總統大選 學生運動宣布自家候選人高票當選", "one_liner": "65歲的化學教授賽契奇被學運陣營宣布得票86.6%，但官方尚未公布結果。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612280007.aspx", "published": "2026-12-28", "region": "tw" },
+        { "title": "以色列在黎巴嫩攻擊中擊斃真主黨軍事首長", "one_liner": "以軍表示空襲目標是真主黨參謀長伊薩，地點在貝魯特東南方，是數月來離首都最近的一次攻擊。", "source": "NPR", "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon", "published": "2026-12-27", "region": "intl" },
+        { "title": "川普宣布將下令 全面禁止美國匯款至索馬利亞", "one_liner": "川普稱將以行政命令禁止匯款，並指控匯回的錢流入罪犯與激進份子手中，但未提出證據。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612280004.aspx", "published": "2026-12-28", "region": "tw" },
+        { "title": "剛果伊波拉確診病例超過1.4萬例，政府表示", "one_liner": "疫情自5月宣布以來累計14,001例、7,066人死亡，病原為尚無核准疫苗的本迪布焦病毒。", "source": "NPR", "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says", "published": "2026-12-27", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "加勒比海共同體表態願斡旋古巴與美國的緊張局勢", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions", "published": "2026-12-28", "region": "intl" },
+        { "title": "俄羅斯空襲造成烏克蘭至少12人死亡，鄰國通報領空遭侵入", "source": "France 24", "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions", "published": "2026-12-28", "region": "intl" },
+        { "title": "喀麥隆法國饒舌歌手演唱會前體育場踩踏，至少21人死亡", "source": "France 24", "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert", "published": "2026-12-27", "region": "intl" },
+        { "title": "哈西娜面臨孟加拉政府的逮捕威脅", "source": "France 24", "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government", "published": "2026-12-27", "region": "intl" },
+        { "title": "蘇丹宣布衣索比亞為侵略國，指控其發動攻擊", "source": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks", "published": "2026-12-28", "region": "intl" }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "台股24日收在38,040點，專家認為在國家隊護盤、集團與法人年底作帳等五大助力下，封關前有機會回到4萬點。國安基金可運用額度由5,000億元擴增到1兆元的案子已初審通過。\n外資上周買超704.8億元，投信賣超123.8億元。美股24日多收高，但費城半導體指數下跌0.9%，台指期夜盤跌299點，投顧提醒晶片出口管制是變數；SK海力士則宣布開始生產HBM4E，與三星競爭。\n金管會認為銀行把股票、ETF市值算進DBR 22倍並不妥，已請銀行公會統一算法。",
+      "note": null,
+      "items": [
+        { "title": "台股五大助力衝刺年終行情 力拚4萬點亮麗封關", "one_liner": "投顧點出丙種結帳賣壓告一段落、國家隊護盤與法人作帳等五大助力，預期年終有機會攻上4萬至4.2萬點。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9965246", "published": "2026-12-28", "region": "tw" },
+        { "title": "台股外資回補助攻封關行情 連兩周買超 掃貨金控股", "one_liner": "外資連兩周買超，上周買超704.8億元，投信則賣超123.8億元，呈現土洋對作。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9965252", "published": "2026-12-28", "region": "tw" },
+        { "title": "SK海力士開始生產HBM4E 迎戰三星追趕", "one_liner": "SK海力士說新一代8層堆疊HBM4E已開始生產，與三星競相爭取AI資料中心的需求。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612270025.aspx", "published": "2026-12-27", "region": "tw" },
+        { "title": "美股多收高台指期夜盤跌 投顧：晶片管制添變數", "one_liner": "費城半導體指數下跌0.9%、台指期夜盤跌299點，投顧指出晶片出口管制是年底重要變數。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612270030.aspx", "published": "2026-12-27", "region": "tw" },
+        { "title": "金管會：ETF算入DBR 22倍不妥 盼統一風險控管算法", "one_liner": "金管會認為少數銀行把股票與ETF納入DBR 22倍計算並不適當，請銀行公會發函統一做法。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612270065.aspx", "published": "2026-12-27", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "股市尚未見底，但我為什麼仍然買進", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories", "published": "2026-12-28", "region": "intl" },
+        { "title": "歷史數據顯示股市2027年再度上漲的機率為74.1%", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories", "published": "2026-12-27", "region": "intl" },
+        { "title": "華爾街年底的最大隱憂：聖誕行情會連續第4年缺席嗎？", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories", "published": "2026-12-27", "region": "intl" },
+        { "title": "不必太擔心大盤崩跌，但這兩個熱門類股又另當別論", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories", "published": "2026-12-27", "region": "intl" },
+        { "title": "台灣超越中國成美國第3大進口來源 近一年達9.7兆元", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612270017.aspx", "published": "2026-12-27", "region": "tw" }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "國際太空站的外部冷卻迴路在12月21日意外停擺，兩名太空人24日出艙未能完成維修，27日再度出艙更換故障冷卻泵，必要時可能還有第3次。\n美國太空軍司令提名人米勒（David Miller）則在參議院表示，軍方保有對機密衛星通訊網路的決策權，即使其中關鍵部分由SpaceX開發。",
+      "note": "今日相關新聞較少",
+      "items": [
+        { "title": "國際太空站太空人再度出艙漫步 繼續更換冷卻泵", "one_liner": "梅農與庫特里克24日出艙超過6小時仍未修好，27日再次出艙，這是人類第288次太空漫步。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612270168.aspx", "published": "2026-12-27", "region": "tw" },
+        { "title": "川普提名的太空軍司令人選：軍方掌控Starshield，不是SpaceX", "one_liner": "米勒說太空數據網路由政府掌控，該網路含SpaceX透過Starshield開發的240顆衛星，參議員謝希恩（Jeanne Shaheen）則質疑馬斯克的影響力。", "source": "TechRadar", "url": "https://www.techradar.com/pro/trumps-pick-to-lead-space-force-says-the-us-military-is-in-charge-of-starshield-not-spacex-might-elon-musk-have-something-to-say-about-that", "published": "2026-12-28", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "動漫",
+      "tier": "light",
+      "summary": "漫畫改編動畫《學生會也有洞！》確定推出家機遊戲版，平台、發售日與類型都還沒公布。動畫最終回已在台灣時間12月27日凌晨播出，尚未宣布是否製作第二季。",
+      "note": "今日相關新聞較少",
+      "items": [
+        { "title": "《學生會也有洞！》家機遊戲化確定 動畫最終回完整片尾動畫公開中", "one_liner": "ENTERGRAM宣布推出遊戲版，原作單行本累計銷量截至11月已突破300萬本。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84222/seitokai-ni-mo-ana-wa-aru-console-game-adaptation-confirmed", "published": "2026-12-27", "region": "tw" }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    { "name": "資安", "reason": "沃達豐遭網路攻擊、輝達供應鏈疑遭滲透，以及Google為Gemini加上密碼學防護，都和資安有關。" },
+    { "name": "半導體", "reason": "SK海力士開始生產HBM4E、三星追趕，晶片出口管制也被投顧視為年底變數。" },
+    { "name": "中東局勢", "reason": "以色列擊斃真主黨參謀長後又空襲黎巴嫩東部，局勢持續升高。" },
+    { "name": "公共衛生", "reason": "剛果伊波拉疫情確診已超過1.4萬例，且目前沒有核准的疫苗。" },
+    { "name": "加密貨幣", "reason": "Gemini防護相關報導提到，外界對加密安全的疑慮曾引發比特幣等加密貨幣大幅下跌。" }
+  ]
+}
