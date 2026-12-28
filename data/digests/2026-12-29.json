@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T05:37:34+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "金塊與 DeMar DeRozan 同意解約，他在金塊出賽 26 場、場均 9.8 分，Aaron Gordon 交易引進多名前鋒後被擠出輪值。\n同樣離開金塊的 Peyton Watson 在騎士場均 11.0 分，三分命中率從 41.1% 掉到 29.5%，騎士數據顯示他打四號位時效果較好。\n火箭的 Amen Thompson 減少持球後，三分命中率升到 40.9%；尼克斯的 Josh Hart 仍盼延長合約，但本季是生涯最差的一季。",
+      "note": null,
+      "items": [
+        { "title": "金塊釋出 DeRozan，37 歲老將面臨尋找新東家", "one_liner": "DeRozan 在金塊 26 場場均 9.8 分，Gordon 交易引進多名前鋒後被擠出輪值，雙方同意解約。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/", "published": "2026-12-29", "region": "intl" },
+        { "title": "離開 Jokic 就現形？Watson 轉戰騎士效率暴跌", "one_liner": "Watson 本季場均 11.0 分，三分命中率由 41.1% 降到 29.5%，打四號位時騎士淨效率值反而較好。", "source": "運動視界", "url": "https://www.sportsv.net/articles/130010", "published": "2026-12-28", "region": "tw" },
+        { "title": "Amen Thompson 開始投進三分球，火箭期待的模樣成形", "one_liner": "隨 VanVleet 回歸，Thompson 少持球多切入，三分命中率升至 40.9%，真實命中率 63.2%。", "source": "運動視界", "url": "https://www.sportsv.net/articles/130006", "published": "2026-12-28", "region": "tw" },
+        { "title": "Josh Hart 仍盼與尼克斯延長合約，笑說可能「免費打球」", "one_liner": "Hart 是尼克斯可延約球員中最棘手的一位，本季是生涯最差，球隊另握有 2,200 萬美元球隊選項。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/josh-hart-knicks-extension-play-for-free/", "published": "2026-12-28", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "紅牛在賽季結束後再續約技術總監 Pierre Wache 與紅牛福特動力部門負責人 Ben Hodgkinson，合約預計至少到 2030 年左右，與 Verstappen 和 Mekies 看齊。\nHamilton 的 Mission 44 基金會發表報告，指出 F1 缺乏數據來評估多元化成效。\n前法拉利青訓主管說明 Antonelli 為何沒留在法拉利；Perez 則說在 Cadillac 的良好環境讓他展現真正實力。",
+      "note": null,
+      "items": [
+        { "title": "紅牛再留住兩名關鍵人物：技術總監 Wache 與動力部門主管 Hodgkinson", "one_liner": "兩人原本就有合約，但已重新談定，預計至少續留到 2030 年左右，與 Verstappen、Mekies 的合約相近。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www", "published": "2026-12-29", "region": "intl" },
+        { "title": "Hamilton 的 Mission 44 指 F1 缺乏數據評估多元化成果", "one_liner": "基金會成立五週年報告呼籲 F1 追蹤誰加入、誰晉升、誰留下，並把人才投資移出成本上限。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www", "published": "2026-12-29", "region": "intl" },
+        { "title": "前法拉利青訓主管釐清「法拉利錯過 Antonelli」傳聞", "one_liner": "Rivola 表示 Antonelli 當年才 10 歲、還沒到能打 F4 的年紀，他曾協助其進入青訓計畫但時機不合。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www", "published": "2026-12-28", "region": "intl" },
+        { "title": "Perez 在 Cadillac 學到意想不到的一課", "one_liner": "Perez 說身邊有良好環境與支持帶來信心，過去自己低估了環境對車手的重要性。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www", "published": "2026-12-28", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "Sony 的 PlayStation 全球隱私政策新增可用玩家個人資料開發與訓練 AI 的條款，玩家目前無法在帳號設定中單獨拒絕。\n程式設計師 Mikola Lysenko 借助 AI 找出《超級瑪利歐兄弟》的任意程式碼執行漏洞，工具輔助速通約 56.8 秒觸發結局，但並非真人操作紀錄。\n《寶可夢 Winds and Waves》早期開發影片外流，引發戰鬥系統討論；初代《音速小子》原始碼也被保存團體公開。",
+      "note": null,
+      "items": [
+        { "title": "Sony 在 PlayStation 隱私政策加入 AI 條款", "one_liner": "新政策允許用玩家個資開發與最佳化 AI 工具，玩家無法單獨拒絕，也未列明哪些資料會用於訓練。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84255/playstation-privacy-policy-personal-data-ai-machine-learning-training-opt-out", "published": "2026-12-28", "region": "tw" },
+        { "title": "AI 協助找出《超級瑪利歐兄弟》漏洞，57 秒直衝結局", "one_liner": "Lysenko 利用 AI 輔助搜尋，工具輔助速通約 56.8 秒觸發結局，操作含手把無法輸入的組合。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84252/super-mario-bros-ai-claude-ace-exploit-57-second-tas-speedrun-ending-rta-record", "published": "2026-12-28", "region": "tw" },
+        { "title": "《寶可夢 Winds and Waves》外流影片讓回合制討論再升溫", "one_liner": "早期開發影片含騎乘與即時捕捉畫面，少量戰鬥片段讓部分粉絲擔心，但這些內容來自 2024 年的外洩。", "source": "Kotaku", "url": "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206", "published": "2026-12-29", "region": "intl" },
+        { "title": "初代《音速小子》原始碼外流，中裕司：好羞恥", "one_liner": "保存團體公開初代與二代原始碼，內含被刪掉的動物樂團圖像，中裕司在 X 上笑稱覺得難為情。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84249/sonic-the-hedgehog-1-2-source-code-yuji-naka", "published": "2026-12-28", "region": "tw" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "諾貝爾獎得主辛頓（Geoffrey Hinton）警告，若無法控制 AI 風險，前景將非常黯淡，主張比照美國食品暨藥物管理局（FDA）管藥的方式監管 AI。\nAnthropic 同日面臨兩起爭議：多家中國公司宣布抵制，理由是掃描書籍與限制中國用戶；另有用戶發現 Claude Desktop 內建名為「Umber Finch」的裝置驗證模組，蒐集大量裝置資料，Anthropic 已停用。\nGoogle 將自 2027 年 1 月起禁止 AI 代理進入 Ad Manager 等廣告平台，但 Google Ads 並非全面禁止。DeepMind 研究者則認為，AI 難以協調合作是它尚未衝擊經濟的原因。",
+      "note": null,
+      "items": [
+        { "title": "AI 教父辛頓警告：失控恐釀災，籲比照藥品加強監管", "one_liner": "辛頓說 AI 若變得比人類聰明可能取代人類，主張讓業者像藥廠一樣，須向監管機關證明益處大於危害。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612280126.aspx", "published": "2026-12-28", "region": "tw" },
+        { "title": "中國企業抵制 Anthropic，理由是拆書掃描與限制中國用戶", "one_liner": "報導稱 Anthropic 切書掃描逾 213 萬冊圖書，並限制中國用戶；原點星輝與聲湃已宣布限制其使用產品。", "source": "中央社", "url": "https://www.cna.com.tw/news/acn/202612280044.aspx", "published": "2026-12-28", "region": "tw" },
+        { "title": "Anthropic 因 Claude 應用程式隱藏資料蒐集遭批評", "one_liner": "Claude Desktop 的「Umber Finch」模組被測出執行 153 項系統查詢，Anthropic 表示僅在部分帳號啟用並已停用。", "source": "The Decoder", "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/", "published": "2026-12-28", "region": "intl" },
+        { "title": "Google 將自 2027 年 1 月起禁止 AI 代理使用廣告管理平台", "one_liner": "禁令適用 Google Ad Manager、Display & Video 360 等，Google Ads 則無全面禁止，仍開放符合政策的整合。", "source": "The Decoder", "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/", "published": "2026-12-28", "region": "intl" },
+        { "title": "DeepMind 研究者：AI 不擅長協作，工作暫時安全", "one_liner": "理論模型指出，AI 在單項任務上已能媲美人類，但協調能力不足是它尚未翻轉經濟的關鍵。", "source": "The Decoder", "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/", "published": "2026-12-28", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "新基準測試顯示：模糊的提示詞拖累 AI 程式代理", "source": "The Decoder", "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/", "published": "2026-12-29", "region": "intl" },
+        { "title": "AI 代理與 AI 輔助同行審查正讓科學界的統計方法趨於一致", "source": "The Decoder", "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/", "published": "2026-12-28", "region": "intl" },
+        { "title": "用戶可能要為 AI 代理的行為負責，即使幾乎無法控制", "source": "The Decoder", "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/", "published": "2026-12-28", "region": "intl" },
+        { "title": "GitHub 推送保護新增三類 Anthropic OAuth 憑證攔截", "source": "iThome", "url": "https://www.ithome.com.tw/news/181725", "published": "2026-12-28", "region": "tw" },
+        { "title": "「暫停使用 AI 擋不住員工」：報告指員工愈來愈常隱瞞自己使用 AI", "source": "TechRadar", "url": "https://www.techradar.com/pro/pausing-ai-doesnt-stop-employees-using-it-new-report-finds-workers-are-increasingly-trying-to-hide-how-much-they-use-ai-at-work", "published": "2026-12-29", "region": "intl" }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "美國擬議的晶片出口管制法案成為焦點：據報導，川普透過訊息警告共和黨議員，新管制可能「落得第三次世界大戰」，中國則表示將採取「堅決反制」。\n另一起與輝達（Nvidia）晶片有關的案件，新加坡對 Megaspeed 提出刑事指控，指其共謀非法轉移價值約 1.62 億美元、內含輝達晶片的 576 台伺服器。\n輝達執行長黃仁勳表示，公司要成為前沿 AI 模型開發者，但不認為短期內能超越通用 LLM。SK 海力士提前量產 HBM4E，三星也推出刷新率 1,100Hz 的 OLED 螢幕。",
+      "note": null,
+      "items": [
+        { "title": "川普警告共和黨：晶片出口法案恐讓攻台「無可避免」", "one_liner": "據 Axios 報導，川普的訊息稱新管制可能釀成世界大戰，與他先前表示會簽署法案的態度不同，中國則稱將反制。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/", "published": "2026-12-28", "region": "intl" },
+        { "title": "Megaspeed 在新加坡面臨刑事指控", "one_liner": "新加坡指控該公司共謀非法轉移 576 台內含輝達晶片的伺服器，價值約 1.62 億美元。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/", "published": "2026-12-29", "region": "intl" },
+        { "title": "輝達布局前沿 AI 模型，收購 Hugging Face 成關鍵拼圖", "one_liner": "黃仁勳說輝達將提供開放基礎模型，讓 Mistral 等夥伴微調；擬以 129.3 億美元收購 Hugging Face。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612280016.aspx", "published": "2026-12-28", "region": "tw" },
+        { "title": "SK 海力士提前量產 HBM4E，能源效率提升逾 20%", "one_liner": "先量產 8 層、32GB 版本，每接腳傳輸速率超過 16Gbps，客戶近期更青睞這個規格。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181691", "published": "2026-12-28", "region": "tw" },
+        { "title": "三星將在 CES 展出 1,100Hz 的 OLED 螢幕", "one_liner": "這款 27 吋 QD-OLED 在高刷新率模式下達 1,100Hz，高解析度模式則限制在 600Hz。", "source": "Engadget", "url": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/", "published": "2026-12-29", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "Mistral 揭露資安事件波及 AI「vibe」沙盒，無法確認當時有哪些資料", "source": "TechRadar", "url": "https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes", "published": "2026-12-29", "region": "intl" },
+        { "title": "資安：Rogers 電視與網路客戶受重大資料外洩影響", "source": "TechRadar", "url": "https://www.techradar.com/pro/security/rogers-tv-and-internet-customers-affected-by-major-data-breach", "published": "2026-12-28", "region": "intl" },
+        { "title": "知名種子網站 EZTV 遭劫持，幾乎全被換成惡意連結", "source": "TechRadar", "url": "https://www.techradar.com/pro/security/top-torrent-site-hijacked-with-windows-malware-experts-warn-eztv-almost-completely-replaced-with-malicious-links", "published": "2026-12-29", "region": "intl" },
+        { "title": "三星半導體部門 1,625 筆個資外洩，駭客從合作夥伴下手", "source": "科技新報", "url": "https://infosecu.technews.tw/2026/12/28/samsungs-chip-division-suffers-data-breach-after-external-partner-hack/", "published": "2026-12-28", "region": "tw" },
+        { "title": "2026 年社群媒體公司開始在法庭上連連敗訴", "source": "Engadget", "url": "https://www.engadget.com/2355696/in-2026-social-media-companies-really-started-losing-in-court/", "published": "2026-12-28", "region": "intl" }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "美軍空襲哈瓦那軍事設施後，古巴與美國斷交。川普稱古巴是「直接威脅」，並援引強化的門羅主義，說這只是「第一階段」，未設政權更迭期限，也警告「我們還沒結束」。\n古巴總統狄亞士－卡奈（Díaz-Canel）首度在電視露面，稱古巴不會攻擊美國，並說願在平等基礎上對話。法律專家與美國議員則認為這次攻擊違反國內與國際法。\n烏克蘭方面，俄軍攻擊造成至少 4 人死亡、基輔停電；普丁（Putin）告訴芬蘭總統史塔布（Stubb），上週飛入芬蘭的飛彈是「技術故障」。",
+      "note": null,
+      "items": [
+        { "title": "古巴總統空襲後首度露面：不會攻擊美國", "one_liner": "狄亞士－卡奈身穿戎裝在電視談話中批評美國，同時表示古巴願在平等與尊重主權下對話。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612290009.aspx", "published": "2026-12-29", "region": "tw" },
+        { "title": "川普稱空襲為第一階段，未設古巴政權更迭期限", "one_liner": "川普在約 50 分鐘的記者會上說第一階段不是終點，但沒有說明下一步，並稱空襲前已通知國會。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612290004.aspx", "published": "2026-12-29", "region": "tw" },
+        { "title": "專家：美國攻擊古巴違反國內與國際法", "one_liner": "川普政府反駁質疑，稱 F-35 轟炸的是無人機與飛彈儲存設施，若後續接觸不如預期「我們還沒結束」。", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss", "published": "2026-12-29", "region": "intl" },
+        { "title": "川普援引門羅主義正當化攻擊古巴，其歷史脈絡為何", "one_liner": "川普稱古巴違反「更新強化的門羅主義」原則；該主義自 1823 年起從警告歐洲列強演變為軍事行動的依據。", "source": "NPR", "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine", "published": "2026-12-29", "region": "intl" },
+        { "title": "俄軍攻擊烏克蘭致至少 4 死，基輔停電；普丁稱飛彈入境芬蘭是技術故障", "one_liner": "澤倫斯基警告俄方正籌備新一波大規模攻擊，節日停火第二階段即將到來。", "source": "France 24", "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire", "published": "2026-12-29", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "西班牙國王費利佩在桑切斯落敗後展開組閣會談", "source": "South China Morning Post", "url": "https://www.scmp.com/news/world/europe/article/3379603/spains-king-felipe-begins-talks-forming-government-after-defeat-pedro-sanchez", "published": "2026-12-29", "region": "intl" },
+        { "title": "川普攻擊古巴引發全球反彈", "source": "South China Morning Post", "url": "https://www.scmp.com/news/us/diplomacy/article/3379596/trumps-cuba-strikes-trigger-global-backlash", "published": "2026-12-29", "region": "intl" },
+        { "title": "加州錫克教寺廟遭「針對性」攻擊，6 人受傷", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss", "published": "2026-12-29", "region": "intl" },
+        { "title": "蘇丹為何指控衣索比亞支持快速支援部隊（RSF）", "source": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss", "published": "2026-12-29", "region": "intl" },
+        { "title": "泰國最高法院在涉嫌選舉舞弊案中停職 25 名參議員", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss", "published": "2026-12-29", "region": "intl" }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "美國晶片出口管制法案可能自動生效，加上美軍攻擊古巴，美股週一開盤下跌，標普 500 開盤跌 0.48%。\n台股同日收 37,870 點、下跌約 169 點，成交值為 11 月 24 日以來低點。法人認為量縮整理屬健康打底，並指出後續須留意川普對晶片法的態度、聯準會會議紀錄與國安基金立法。",
+      "note": null,
+      "items": [
+        { "title": "台股量能探一個月低點，法人提醒留意三大變數", "one_liner": "台股收 37,870 點、成交值 5,467 億元，法人看 1 月有營收、CES 與法說會等利多。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9967296", "published": "2026-12-29", "region": "tw" },
+        { "title": "台股盤後：高低震盪逾千點，失守 38K 並寫今年次低量", "one_liner": "權值股走勢分歧，台積電平盤作收，日經 225 指數同日失守 6 萬點、韓國 KOSPI 跌 2.05%。", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=dc4f8c95-e5ad-4f6e-b4f7-502a085fe581&utm_source=965796676657181837573767&utm_medium=RSS", "published": "2026-12-28", "region": "tw" },
+        { "title": "晶片管制法與攻擊古巴衝擊信心，美股開低", "one_liner": "道瓊開盤跌 83.2 點、那斯達克跌 0.62%，投資人對 AI 交易題材再度存疑。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612280319.aspx", "published": "2026-12-28", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "日圓貶至 7 月以來新低，美襲古巴引發避險潮", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612290006.aspx", "published": "2026-12-29", "region": "tw" },
+        { "title": "川普稱聯準會是美國最大敵人，為何他無法阻止升息", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories", "published": "2026-12-29", "region": "intl" },
+        { "title": "天然氣價格因暖冬預測下挫，古巴航運風險加深供給過剩疑慮", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories", "published": "2026-12-29", "region": "intl" },
+        { "title": "不只晶片：對中國的新出口管制可能衝擊更廣泛的 AI 交易", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories", "published": "2026-12-29", "region": "intl" },
+        { "title": "銅價跌至一年新低，專家估長期供應缺口仍難補", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a9aedfa2-2ca1-467d-a340-98d0d3c05fdb&utm_source=965796676657181837573767&utm_medium=RSS", "published": "2026-12-28", "region": "tw" }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "2027 年是太空時代 70 週年，預計出現多項第一，包括商業太空站、首批對準地球的太空鏡，以及載人登月的下一步；NASA 的阿提米絲三號（Artemis III）目前排定在 2027 年。\nNASA 錢卓拉 X 射線天文台則結合多座望遠鏡資料，發布四張節慶風格的恆星形成區影像。",
+      "note": "今日相關新聞較少",
+      "items": [
+        { "title": "2027 年太空新趨勢：商業太空站、太空鏡與登月下一步", "one_liner": "文章預期 2027 年將有商業太空站與首批太空鏡，前 NASA 官員稱這是邁向長期目標的「概念驗證」之年。", "source": "MIT Technology Review", "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/", "published": "2026-12-28", "region": "intl" },
+        { "title": "NASA 送上聖誕禮物：四張星雲影像化身聖誕樹、馴鹿與雪天使", "one_liner": "錢卓拉整合多波段資料，其中聖誕樹星雲 NGC 2264 的年輕恆星約 100 萬至 500 萬歲。", "source": "科技新報", "url": "https://technews.tw/2026/12/28/a-spectacular-christmas-nebula-in-the-universe/", "published": "2026-12-28", "region": "tw" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "動漫",
+      "tier": "light",
+      "summary": "京阿尼製作的《瑠璃龍龍》動畫確定 2027 年秋季開播，女主角由小見川千明配音。\n圓谷製作公布《NEXT GRIDMAN PROJECT》，由 TriF Studio 製作、岡本紗英擔任監督。\n另一方面，一部長達 103 分鐘、以《鬼滅之刃》漫畫內容製作的 AI 生成「電影」，在 YouTube 與 X 被 Sony Music Entertainment 下架，上傳不到兩天就累積逾百萬觀看。",
+      "note": null,
+      "items": [
+        { "title": "京阿尼《瑠璃龍龍》動畫 2027 年秋季開播", "one_liner": "官方公開新預告，女主角青木瑠璃由小見川千明配音，原作累計發行量已突破 150 萬部。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84254/ruridragon-animation-release-in-2027-autumn", "published": "2026-12-28", "region": "tw" },
+        { "title": "圓谷公布新動畫《NEXT GRIDMAN PROJECT》", "one_liner": "新作由 TriF Studio 製作、岡本紗英任監督，重新描繪古立特世界觀，概念視覺出現制服少女背影。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84256/next-gridman-project-anime-concept-visual-schoolgirl-giant-gridman-tsuburaya-productions", "published": "2026-12-28", "region": "tw" },
+        { "title": "103 分鐘 AI 生成《鬼滅之刃》「電影」破百萬觀看後遭 Sony 下架", "one_liner": "影片 12 月 26 日上傳，內容取自尚未被 ufotable 電影涵蓋的漫畫情節，遭 Sony Music 版權警告。", "source": "Kotaku", "url": "https://kotaku.com/103-minute-ai-generated-demon-slayer-movie-earns-over-a-million-views-before-being-nuked-by-sony-2001014169", "published": "2026-12-29", "region": "intl" }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    { "name": "半導體", "reason": "美國晶片出口管制法案、輝達晶片走私案與 SK 海力士提前量產 HBM4E，都牽動今天的科技與股市新聞。" },
+    { "name": "資安", "reason": "今天有 Mistral 沙盒事件、三星半導體個資外洩與 EZTV 遭劫持等多起資安新聞。" },
+    { "name": "拉丁美洲", "reason": "美軍空襲古巴、古巴宣布斷交，後續動向牽動區域局勢。" },
+    { "name": "棒球", "reason": "今天候選新聞中有統一獅簽下洋投、台電奪得爆米花棒球聯盟隊史首冠等多則棒球消息。" },
+    { "name": "能源儲存", "reason": "TechCrunch 今天盤點能源儲存在 2026 年的大幅成長，科技新報也報導了超長時儲能的新選擇。" }
+  ]
+}
