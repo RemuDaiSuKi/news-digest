@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T05:37:43+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "勇士與巫師完成大型交易，勇士送出崔蒙．格林（Draymond Green）、波辛吉斯（Kristaps Porziņģis）、穆迪（Moses Moody）和一個 2032 年首輪籤，換來安東尼．戴維斯（Anthony Davis）。勇士戰績 16 勝 17 敗，希望替柯瑞（Stephen Curry）再拚一次爭冠；巫師則回到重建路線。\n2027 年明星賽第一輪球迷投票公布，文班亞馬（Victor Wembanyama）以超過 125 萬票居首。金塊則同意釋出 37 歲的德羅森（DeMar DeRozan），合作不到半季。",
+      "note": null,
+      "items": [
+        { "title": "勇士以格林等人交易換來戴維斯，運動視界分析兩隊盤算", "one_liner": "勇士送出格林、波辛吉斯、穆迪與 2032 首輪籤換來戴維斯；巫師清出薪資空間、重心轉向重建。", "source": "運動視界", "url": "https://www.sportsv.net/articles/130024", "published": "2026-12-30", "region": "tw" },
+        { "title": "戴維斯交易評分：勇士替柯瑞再拚一次，巫師回頭專注未來", "one_liner": "CBS 評論認為勇士正在補上爭冠缺的一塊拼圖，巫師則是把戴維斯轉手、回到年輕球隊的路線。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/", "published": "2026-12-30", "region": "intl" },
+        { "title": "2027 年明星賽球迷投票第一輪：文班亞馬、字母哥領先", "one_liner": "第一批票數公布，文班亞馬得票超過 125 萬居全聯盟之冠；球迷票佔先發票數 50%。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/", "published": "2026-12-30", "region": "intl" },
+        { "title": "NBA金塊同意釋出德羅森　合作不到半季", "one_liner": "37 歲的德羅森今年 9 月簽下底薪約，為金塊出賽 26 場，在輪替中排在三名新加入球員之後。", "source": "中央社", "url": "https://www.cna.com.tw/news/aspt/202612290136.aspx", "published": "2026-12-29", "region": "tw" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "賓士（Mercedes）副技術總監雷斯塔（Simone Resta）回顧今年奪冠，認為在大改規的賽季一開始就有具競爭力的賽車是關鍵。\n另一邊，法拉利（Ferrari）自 12 月 14 日瓦瑟（Fred Vasseur）請辭後車隊代表一職懸缺，據報已接洽前紅牛（Red Bull）的霍納（Christian Horner），但執行長維格納（Benedetto Vigna）反對。\n國際汽聯（FIA）主席本蘇萊姆（Mohammed Ben Sulayem）則提議替車手薪資設上限性質的「額度」；2023 年拉斯維加斯練習賽取消的球迷也終於拿到賠償。",
+      "note": null,
+      "items": [
+        { "title": "雷斯塔談賓士奪冠背後的選擇、疑慮與策略", "one_liner": "賓士副技術總監說明，規則大改下開季就握有有競爭力的賽車，是今年奪冠的重要原因。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/f1-simone-resta-on-the-choices-doubts-and-strategies-behind-mercedes-title-win/10885412/", "published": "2026-12-30", "region": "intl" },
+        { "title": "2023 拉斯維加斯練習賽事件，球迷終於從 300 萬美元基金獲賠", "one_liner": "賽車壓到鬆脫的井蓋導致練習賽取消，集體訴訟的票券持有人 12 月 28 日每張領到約 68 至 121 美元。", "source": "The Race", "url": "https://www.the-race.com/business/fans-finally-repaid-from-3million-pool-over-f1s-2023-las-vegas-practice-debacle/", "published": "2026-12-30", "region": "intl" },
+        { "title": "國際汽聯主席提議為 F1 車手薪資設「額度」", "one_liner": "本蘇萊姆在杜拜表示部分車手年薪超過 1.1 億美元，不叫上限而叫額度；他未說明金額或是否正式提出。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/", "published": "2026-12-29", "region": "intl" },
+        { "title": "報導：法拉利考慮找霍納擔任車隊代表，執行長反對", "one_liner": "BBC 報導霍納獲主席埃爾坎（John Elkann）認真考慮，但執行長維格納持反對立場。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/", "published": "2026-12-29", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "Valve 公布 Steam 2027 上半年活動排程，6 月新品節（Steam Next Fest）將回歸，並承諾改善遊戲審核與玩家探索方式。\n索尼（Sony）更新 PlayStation 隱私政策，允許用個人資料開發 AI 工具且無法選擇退出；美國急診醫師學會也要求 Rockstar 移除《GTA 6》中的醫院暴力任務。\n另外，大阪寶可夢中心將在 2027 年 2 月停業搬遷，3 月重新開幕。",
+      "note": null,
+      "items": [
+        { "title": "Steam 公布 2027 上半年活動排程，新品節 6 月回歸", "one_liner": "新品節將於 6 月 15 日起舉行一週，Valve 也預告改善審核與個人化推薦。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84276/valve-steam-2027-first-half-events-next-fest-june-developer-verification", "published": "2026-12-29", "region": "tw" },
+        { "title": "大阪寶可夢中心 2027 年 2 月停業搬遷，3 月重新開幕", "one_liner": "自 2 月 7 日起停業，從 LUCUA SOUTH 13 樓搬到 12 樓，規模更大，重開時有特別商品與活動。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84285/pokemon-center-osaka-to-reopen-at-march-2027", "published": "2026-12-30", "region": "tw" },
+        { "title": "索尼更新 PlayStation 隱私政策，可用用戶資料訓練 AI 且無法退出", "one_liner": "新條款允許用個人資訊開發 AI 工具，追溯至三個多月前生效，目前看不到退出方式。", "source": "PC Gamer", "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/", "published": "2026-12-30", "region": "intl" },
+        { "title": "急診醫師呼籲 Rockstar 移除《GTA 6》醫院暴力任務", "one_liner": "美國急診醫師學會發表聲明，要求把遊戲中的醫療機構設為玩家無法施暴的保護區。", "source": "Kotaku", "url": "https://kotaku.com/grand-theft-auto-6-gta6-hospital-mission-scene-violence-2001014480", "published": "2026-12-30", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "Google 表示有駭客利用涉及員工登入憑證的漏洞，闖入託管 Gemini 模型的雲端測試環境，竊取 Gemini 4 Hydrogen 與 Carbon 兩款模型的程式碼；資安專家指出，嚴重程度取決於外流的是推論程式還是模型權重。Anthropic 則為在 Claude 應用程式中偷偷蒐集裝置資料道歉，並表示會刪除這些資料。\nOpenAI 總裁表示今後以營收為首要指標，公司仍計畫 2027 上半年上市；OpenAI 也讓付費用戶能用 ChatGPT 在 iPhone 上開發並預覽 App。\n美國民主黨即將掌握國會多數，馬斯克、阿特曼（Sam Altman）、阿莫戴（Dario Amodei）等 5 位 AI 公司執行長預計 2 月 9 日赴眾議院作證。",
+      "note": null,
+      "items": [
+        { "title": "Google 資料外洩　駭客竊取兩款 Gemini 模型程式碼", "one_liner": "駭客 24、25 日利用員工憑證漏洞入侵雲端測試環境；Google 正與執法機關調查，未說明外流範圍。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612300006.aspx", "published": "2026-12-30", "region": "tw" },
+        { "title": "Anthropic 為偷偷蒐集 Claude 用戶裝置資料道歉並刪除", "one_liner": "公司承認被稱為「Umber Finch」的測試模組做得過頭，行動版 App 也有類似檢查，並稱會刪除資料。", "source": "The Decoder", "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/", "published": "2026-12-29", "region": "intl" },
+        { "title": "ChatGPT現在可在iPhone上開發、預覽App，不需要Xcode", "one_liner": "Codex Cloud 新功能開放給付費用戶，但要建置、簽署與安裝原生 App，仍需 Mac 上的 Xcode。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181760", "published": "2026-12-29", "region": "tw" },
+        { "title": "OpenAI 上市前把營收與效率排在用戶成長之前", "one_liner": "總裁 Brockman 告訴員工營收是最重要指標；據報公司仍計畫在 2027 上半年上市。", "source": "The Decoder", "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/", "published": "2026-12-29", "region": "intl" },
+        { "title": "民主黨擬加強AI審查　馬斯克等科技大咖明年2/9赴眾院作證", "one_liner": "5 位 AI 公司執行長將出席眾院能源與商務委員會聽證，這是新國會最早的聽證會之一。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612300007.aspx", "published": "2026-12-30", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "微軟測試顯示：AI 程式代理人「炒掉主管」後表現更好也更便宜", "source": "The Decoder", "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/", "published": "2026-12-29", "region": "intl" },
+        { "title": "小鵬執行長：人形機器人未來可能比汽車更賺錢", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/", "published": "2026-12-30", "region": "intl" },
+        { "title": "2027 年 AI 使用會更便宜，打造會更昂貴", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/", "published": "2026-12-29", "region": "intl" },
+        { "title": "輝達自 2023 年以來最大的新創投資：從 AI 實驗室到機器人", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/", "published": "2026-12-30", "region": "intl" },
+        { "title": "有人可能用 AI 證明了「數學大一統理論」的一部分", "source": "The Decoder", "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/", "published": "2026-12-30", "region": "intl" }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "晶片管制與走私持續成為焦點：美國情報單位在伊朗無人機中發現輝達（Nvidia）處理器，據信經東南亞和中國的中間商流入；新加坡警方也起訴 Megaspeed，指其涉嫌共謀轉移 576 臺搭載 H800 晶片的伺服器，但尚未證實流入中國。\n資安事件方面，Ivanti 雲端 ITSM 服務自 12 月 21 日停機，六天後仍未恢復，公司說明須重建核心基礎設施；台灣數發部則表示，駭客利用 AI 工具繞過 MyData 的身分驗證，45 萬 8,986 戶戶籍資料可能遭不當下載。\n另外，TechCrunch 指出核能新創正把小型模組化反應爐（SMR）做大，因為物理條件有利大型反應爐。",
+      "note": null,
+      "items": [
+        { "title": "輝達晶片現身伊朗攻擊無人機，疑經亞洲轉運", "one_liner": "美方檢視的無人機搭載 Jetson Orin 與 Thor 處理器，調查指出貨物可能經馬來西亞等東南亞國家和中國流入。", "source": "TechRadar", "url": "https://www.techradar.com/pro/nvidia-chips-found-in-iranian-drones-that-attacked-us-soldiers-thought-to-have-travelled-there-from-asia", "published": "2026-12-30", "region": "intl" },
+        { "title": "Ivanti 雲端 ITSM 環境被迫下架，微軟指攻擊者使用 ARTEX", "one_liner": "Ivanti 自 12 月 21 日暫停所有商業 ITSM 環境，12 月 27 日仍有 13 個環境重大中斷，也未給恢復日期。", "source": "TechRadar", "url": "https://www.techradar.com/pro/security/ivanti-forced-to-take-down-itsm-cloud-environments-after-microsoft-flags-attackers-using-artex-hacks", "published": "2026-12-30", "region": "intl" },
+        { "title": "新加坡首度起訴Megaspeed，涉嫌共謀非法轉移搭載Nvidia晶片的伺服器", "one_liner": "新加坡警方指控 Megaspeed 與 Aperia 共謀轉移 576 臺 H800 伺服器，但未證實流入中國。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181755", "published": "2026-12-29", "region": "tw" },
+        { "title": "MyData 爆資安事件　數發部：45 萬戶籍資料恐被不當下載", "one_liner": "駭客以 AI 工具繞過驗證程式，約占全台戶籍資料 4.6%；民眾可於 30 日起上網查詢是否受影響。", "source": "科技新報", "url": "https://infosecu.technews.tw/2026/12/29/mydata-data-breach-security-incident-ministry-of-information-and-communications-450000-household-registration-data-may-be-improperly-downloaded/", "published": "2026-12-29", "region": "tw" },
+        { "title": "核能新創為何把小型模組化反應爐做大", "one_liner": "SMR 原本期待靠工廠生產降低成本，但物理條件偏向大型反應爐，許多設計規模已逐步放大。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/", "published": "2026-12-30", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "LG 在 CES 2027 前發表多款新 Gram Pro 筆電", "source": "Engadget", "url": "https://www.engadget.com/2358915/lg-just-unveiled-several/", "published": "2026-12-30", "region": "intl" },
+        { "title": "三星為美國部分 Galaxy Buds 機型加入助聽器功能", "source": "Engadget", "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/", "published": "2026-12-30", "region": "intl" },
+        { "title": "OpenSSH 10.7 更換預設金鑰演算法，從 Ed25519 改用 ECDSA P-384", "source": "iThome", "url": "https://www.ithome.com.tw/news/181758", "published": "2026-12-29", "region": "tw" },
+        { "title": "VMware vCenter 重大漏洞公開 5 天即遭利用，駭客 69 秒竊取逾 1,500 筆 SSO 目錄資料", "source": "iThome", "url": "https://www.ithome.com.tw/news/181750", "published": "2026-12-29", "region": "tw" },
+        { "title": "HPE 執行長：沒有 AI 泡沫，只可能是無底洞資金不足", "source": "The Register", "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461", "published": "2026-12-29", "region": "intl" }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "美軍 28 日空襲古巴哈瓦那港口，古巴宣布與美國斷交。聯合國安理會應古巴要求召開緊急會議，秘書長古特瑞斯（António Guterres）稱攻擊違反國際法；美國大使瓦爾茲（Mike Waltz）為行動辯護，並提出自由選舉等 4 項解除禁運的條件。\n俄烏方面，川普表示最後 1,400 名戰俘將在 12 月 30、31 日於白俄羅斯交換，並期盼雙方遵守新年停火。\n孟加拉前總理哈希娜（Sheikh Hasina）28 日試圖從印度跨境返國受阻，兩派支持者在邊境一帶衝突，至少 7 人死亡、50 人受傷。",
+      "note": null,
+      "items": [
+        { "title": "美軍空襲古巴聯合國召開緊急會議　美大使提解除禁運4要求", "one_liner": "瓦爾茲稱攻擊是為摧毀古巴的無人機與飛彈設施，並說只要古巴承諾自由選舉等 4 件事就能解除禁運。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612300010.aspx", "published": "2026-12-30", "region": "tw" },
+        { "title": "美國在聯合國安理會緊急會議上為古巴空襲辯護", "one_liner": "安理會多數成員譴責空襲；古特瑞斯呼籲美古透過外交管道降溫。", "source": "NPR", "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack", "published": "2026-12-29", "region": "intl" },
+        { "title": "美軍投32枚炸彈空襲哈瓦那港口　古巴總統宣布與美斷交", "one_liner": "F-35 戰機炸毀造船廠與 4 座倉庫，1 人受傷；川普稱這只是「第一階段」，民主黨將提戰爭權力決議案。", "source": "公視新聞", "url": "https://news.pts.org.tw/article/842170", "published": "2026-12-29", "region": "tw" },
+        { "title": "川普：俄烏再換俘1400人　盼雙方遵守新年假期停火承諾", "one_liner": "俄烏各釋放 700 人，新年停火自莫斯科時間 12 月 31 日凌晨開始。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612300002.aspx", "published": "2026-12-30", "region": "tw" },
+        { "title": "孟加拉前總理哈希娜返國受阻　兩派人士流血衝突釀7死", "one_liner": "哈希娜在印孟邊界被擋下，她已被判死刑；各派支持者衝突造成至少 7 死 50 傷。", "source": "公視新聞", "url": "https://news.pts.org.tw/article/842233", "published": "2026-12-29", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "美軍空襲哈瓦那後，多名古巴異議人士遭拘留，人權團體說", "source": "South China Morning Post", "url": "https://www.scmp.com/news/world/americas/article/3379730/several-cuban-dissidents-detained-after-us-strike-havana-rights-groups-say", "published": "2026-12-30", "region": "intl" },
+        { "title": "美軍空襲哈瓦那後，中國國航古巴航班取消", "source": "South China Morning Post", "url": "https://www.scmp.com/news/china/diplomacy/article/3379728/air-chinas-cuba-flight-will-not-take-after-all-following-us-strikes-havana", "published": "2026-12-30", "region": "intl" },
+        { "title": "中美就古巴空襲在聯合國安理會交鋒", "source": "South China Morning Post", "url": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session", "published": "2026-12-30", "region": "intl" },
+        { "title": "援助團體：今年逾 5,700 名移民在前往西班牙途中喪生", "source": "South China Morning Post", "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says", "published": "2026-12-29", "region": "intl" },
+        { "title": "無國界醫生在遭員工遇襲後暫停南蘇丹診所服務", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss", "published": "2026-12-30", "region": "intl" }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "台股 29 日大漲 904.10 點、收 38,774.44 點，收復月線；費半尾盤翻紅、載板族群漲停帶動電子股。法人認為美軍空襲古巴屬有限打擊的短期情緒干擾，對元月行情看法偏樂觀，但提醒美國晶片出口管制、成交量能退潮等變數。\n半導體年度震盪創高：費城半導體指數今年單日漲跌幅達 5% 以上的交易日有 33 天，為 2002 年以來最多，輝達今年累計下跌 24%。集邦預期美國擴大管制和消費性電子需求疲弱，使明年第 1 季一般型 DRAM 合約價漲幅收斂到 3% 至 8%，NAND 則轉為下跌。\n另外，美國年底購物旺季零售支出年增 5%，Visa 股價今年上漲 27%，有望是 2019 年以來最佳的一年。",
+      "note": null,
+      "items": [
+        { "title": "《台股盤後》量縮收漲904點、重返月線，外資連四買", "one_liner": "加權指數收 38,774.44 點、漲 2.39%，成交量縮至 5,271.72 億元，三大法人合計買超 378.42 億元。", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=cc38d8c6-3d61-498c-ada8-57585799e6cb", "published": "2026-12-29", "region": "tw" },
+        { "title": "台股暖身元月行情　挑戰黃仁勳防線　樂觀情境攻44,525點", "one_liner": "法人預估元月高點 42,655 至 44,525 點，並提醒出口管制、量能退潮、本益比被壓抑與地緣政治等變數。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9969642", "published": "2026-12-30", "region": "tw" },
+        { "title": "2026半導體股走勢如雲霄飛車　創網路泡沫破裂以來最動盪一年", "one_liner": "費半今年有 33 個交易日單日漲跌至少 5%，其中 4 天達 10%；輝達今年累計下跌 24%。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612290328.aspx", "published": "2026-12-29", "region": "tw" },
+        { "title": "集邦：記憶體最猛漲價潮趨緩　NAND下季轉跌", "one_liner": "明年第 1 季一般型 DRAM 合約價漲幅收斂至 3% 至 8%，NAND 預估季跌 3% 至 8%。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5710/9969316", "published": "2026-12-29", "region": "tw" },
+        { "title": "美消費強勁助攻　Visa股價迎七年來最佳表現", "one_liner": "Visa 今年來漲約 27%，勝過標普 500 的 8.4%；年底購物旺季美國零售支出年增 5%。", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3f445e0e-6eeb-4c8c-8b43-042d24adff28", "published": "2026-12-29", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "道瓊與標普 500 出現自 2025 年 4 月以來首度「死亡交叉」", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories", "published": "2026-12-30", "region": "intl" },
+        { "title": "今年又沒有「聖誕行情」怎麼辦？投資人為何不必對 2027 年恐慌", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories", "published": "2026-12-30", "region": "intl" },
+        { "title": "淨零經濟？2026 年底 GDP 可能顯示零成長，但別被騙了", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories", "published": "2026-12-30", "region": "intl" },
+        { "title": "投資人關注古巴局勢發展　歐股收盤走勢不一", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612300004.aspx", "published": "2026-12-30", "region": "tw" },
+        { "title": "12月30日 五件財經大事搶先看", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9969820", "published": "2026-12-30", "region": "tw" }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "NASA 的兩名太空人完成第 3 次太空漫步，替換 12 月 21 日故障的國際太空站冷卻泵；新泵已啟動並正常運作，上週為降低負載而關閉的非必要系統將逐步恢復。\nSpaceX 向美國聯邦傳播委員會申請部署 605 枚衛星，建立名為 Lunarlink 的月球通訊網路。\n另外，NASA 公開羅曼太空望遠鏡（Nancy Grace Roman Space Telescope）首批七張影像，並開放民眾免費認養畫素。",
+      "note": null,
+      "items": [
+        { "title": "國際太空站更換冷卻泵　兩太空人成功完成任務", "one_liner": "梅農與庫特里克完成太空漫步，新冷卻泵運作正常，站上 7 名組員均平安。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612300009.aspx", "published": "2026-12-30", "region": "tw" },
+        { "title": "SpaceX申請美國核准　部署605枚月球通訊衛星", "one_liner": "Lunarlink 含 288 枚環月衛星與 317 枚地月之間的衛星，申請文件未說明發射時間與成本。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612300008.aspx", "published": "2026-12-30", "region": "tw" },
+        { "title": "NASA 慶羅曼太空望遠鏡首波影像公開，免費開放「認養畫素」", "one_liner": "民眾可在船底座星雲 10 億畫素影像上認領座標並下載紀念證書，活動不具任何法律效力。", "source": "科技新報", "url": "https://technews.tw/2026/12/29/nasa-launches-adopt-a-pixel-to-mark-nancy-roman-space-telescope-images/", "published": "2026-12-29", "region": "tw" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "動漫",
+      "tier": "light",
+      "summary": "白上吹雪將在 2027 年 1 月 6 日發行單曲〈White Dawn〉，擔任電視動畫《亂世千金倪亞‧利斯頓》第 2 季片頭曲，詞曲由搖滾樂團 Fear, and Loathing in Las Vegas 操刀。\n《名偵探光之美少女！》與《快打旋風 6》的聯動動畫第二話公開，片尾預告出現光之美少女畫風的成步堂龍一。\n今敏導演的電影《東京教父》則在公視+ 限時免費，到 1 月 1 日為止。",
+      "note": null,
+      "items": [
+        { "title": "白上吹雪首度獨唱動畫《亂世千金倪亞．利斯頓》第2季片頭曲", "one_liner": "單曲〈White Dawn〉1 月 6 日數位發行，由 FaLiLV 負責詞曲，是她首次以個人名義參與動畫主題曲。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84283/hololive-shirakami-fubuki-white-dawn-nia-liston-season-2-opening-theme-2027", "published": "2026-12-29", "region": "tw" },
+        { "title": "成步堂龍一登場？《快打旋風6》×《名偵探光之美少女！》聯動劇情預告曝光", "one_liner": "聯動動畫共 4 集，第三話將於台灣時間 1 月 7 日起限期開放觀看。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84274/phoenix-wright-appears-in-street-fighter-6---you-and-idol-precure-crossover-story", "published": "2026-12-29", "region": "tw" },
+        { "title": "限時免費！今敏《東京教父》1/1前公視+可免費收看", "one_liner": "電影描述三名街友在平安夜撿到棄嬰的故事，註冊並登入公視+ 即可觀看。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84280/tokyo-godfathers-free-on-ptsplus-limited-time", "published": "2026-12-29", "region": "tw" }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    { "name": "半導體", "reason": "費城半導體指數今年劇烈震盪，加上美國晶片出口管制與記憶體價格轉向，都牽動台股。" },
+    { "name": "資訊安全", "reason": "今天有 Google Gemini 程式碼遭竊、MyData 戶籍資料外洩和 Ivanti 雲端服務停機等事件。" },
+    { "name": "能源", "reason": "TechCrunch 報導核能新創正把小型模組化反應爐做大，值得追蹤能源產業走向。" },
+    { "name": "拉丁美洲", "reason": "美軍空襲古巴後，聯合國安理會緊急開會，局勢仍在發展。" }
+  ]
+}
