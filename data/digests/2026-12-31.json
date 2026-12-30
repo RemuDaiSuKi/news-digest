@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T05:37:37+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "勇士用 Draymond Green、Kristaps Porzingis、Moses Moody 和 2032 年無保護首輪籤，從巫師換來 Anthony Davis。評論認為這是為 Stephen Curry 生涯尾聲所下的低風險賭注；Davis 本季場均 24.2 分、11.7 籃板，巫師目前戰績為 12 勝 21 敗。\n詹姆斯在 42 歲生日前夕，拿下 16 分、10 籃板、11 助攻的大三元，刷新自己保持的最年長大三元紀錄，帶領 76 人以 128 比 85 擊敗國王。國王新秀 Darius Acuff Jr. 儘管球隊只贏 4 場，仍是最佳新秀的領先人選。",
+      "note": null,
+      "items": [
+        { "title": "神來一筆的交易！為了柯瑞，勇士終於敢賭了", "one_liner": "評論認為勇士用狀態不佳或無法出賽的球員加一張首輪籤換來 Anthony Davis，是替 Curry 把握最後巔峰期的低風險賭注。", "source": "運動視界", "url": "https://www.sportsv.net/articles/130034", "published": "2026-12-30", "region": "tw" },
+        { "title": "Green 轉戰巫師後會如何？這位老將可能不會久留", "one_liner": "Green 結束 14 年勇士生涯，與 Porzingis、Moody 和 2032 年首輪籤一起交易到 12 勝 21 敗的巫師。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/draymond-green-trade-wizards-warriors-whats-next/", "published": "2026-12-30", "region": "intl" },
+        { "title": "詹姆斯42歲生日前刷新最老大三元紀錄 率76人宰國王", "one_liner": "詹姆斯繳出 16 分、10 籃板、11 助攻，76 人以 128 比 85 大勝，戰績升到 22 勝 11 敗。", "source": "中央社", "url": "https://www.cna.com.tw/news/aspt/202612300211.aspx", "published": "2026-12-30", "region": "tw" },
+        { "title": "NBA 新人排行：Acuff Jr. 續居第一，Mikel Brown Jr. 首度上榜", "one_liner": "Acuff Jr. 與 Lendeborg 的最佳新秀賠率差距拉大，雖然所屬國王只贏 4 場，作者認為戰績很少影響這項獎項。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/nba-rookie-rankings-darius-acuff-jr-mikel-brown-jr/", "published": "2026-12-31", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "F1 車隊領隊的年度匿名投票中，Max Verstappen 連續第六年排名第一。他雖然落後新科年度冠軍 Kimi Antonelli 101 分，卻靠最後 11 站拿下 5 勝、10 次登台的表現，贏得領隊肯定；Antonelli 排第二。\nRed Bull 2026 年反覆遇到車輛性能衰退的問題，Verstappen 曾在蒙札排位賽後公開談到。Racing Bulls 首度領先中游集團，靠的是整季穩定的表現。\nEddie Irvine 認為 Ferrari 不該讓 Leclerc 與 Hamilton 的摩擦公開上演，應該私下談開。",
+      "note": null,
+      "items": [
+        { "title": "Verstappen 小勝冠軍 Antonelli，贏得 F1 車隊領隊 2026 年投票", "one_liner": "9 支車隊參與匿名投票，Verstappen 連續第六年居首，Antonelli 第二、Norris 第三、Hamilton 第四。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/", "published": "2026-12-30", "region": "intl" },
+        { "title": "Red Bull 說明 Verstappen 2026 年神祕問題的背後原因", "one_liner": "2026 年 Red Bull 賽車的性能會在比賽或練習中逐漸衰退，尤其是車尾，Verstappen 曾在蒙札公開提到，賽季後段較少被提起。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/red-bull-explains-what-was-behind-max-verstappens-mysterious-issue-in-2026/10885524/", "published": "2026-12-30", "region": "intl" },
+        { "title": "F1 2026 回顧：Racing Bulls 在史上最佳賽季領跑中游", "one_liner": "Racing Bulls 首度領先中游集團，巴塞隆納站之後多數週末 VCARB 03 都是中游最快的車，並在摩納哥拿下第 5、6 名。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/", "published": "2026-12-31", "region": "intl" },
+        { "title": "Eddie Irvine：Ferrari 的 Hamilton 與 Leclerc 爭執「早該直接關起門來談」", "one_liner": "Irvine 認為 Ferrari 讓兩位車手今年的摩擦太過公開，並拿 Todt 時代把問題留在車隊內部處理來對比。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/eddie-irvine-ferraris-lewis-hamilton-charles-leclerc-rows-shouldve-been-straight-in-a-room/10885624/", "published": "2026-12-31", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "《英雄聯盟》LCK 宣布取得 DK 戰隊參賽席次的出售權，並要求出售所得優先用來清償積欠選手與教練的薪資，LCK 之後每月檢查發薪與欠款狀況。\n演員 George Anthony Richardson 控告 Rockstar 與 Take-Two，指稱《俠盜獵車手 6》角色「波比‧艾克」未經授權使用他的肖像；另一方面，Twitch 推出以已故創作者 TotalBiscuit 肖像改作的表情符號，遺孀公開批評事前未經同意。\n任天堂公布 2026 年下載版遊戲排行榜，《Pokemon Pokopia》在台日兩地的 Switch 2 榜單都拿下第一。",
+      "note": null,
+      "items": [
+        { "title": "《英雄聯盟》DK 戰隊欠薪爭議！LCK 出手主導參賽席次出售", "one_liner": "LCK 取得 DK 參賽席次的出售權，所得款項優先清償選手與教練欠薪，並每月檢視發薪與營運資金。", "source": "巴哈姆特 GNN", "url": "https://gnn.gamer.com.tw/detail.php?sn=317728", "published": "2026-12-30", "region": "tw" },
+        { "title": "美國演員指控《俠盜獵車手 6》未經授權使用其肖像", "one_liner": "演員 Richardson 提告 Rockstar 與 Take-Two，稱角色波比‧艾克長得像他；公司郵件則稱遊戲只用了他的聲音。", "source": "巴哈姆特 GNN", "url": "https://gnn.gamer.com.tw/detail.php?sn=317727", "published": "2026-12-30", "region": "tw" },
+        { "title": "Switch 2／Switch 2026 年度下載版遊戲排行榜出爐", "one_liner": "台灣與日本任天堂公布年度榜單，《Pokemon Pokopia》在兩地 Switch 2 榜都是第一，前三名皆為同三款遊戲。", "source": "巴哈姆特 GNN", "url": "https://gnn.gamer.com.tw/detail.php?sn=317720", "published": "2026-12-30", "region": "tw" },
+        { "title": "TotalBiscuit 遺孀痛批 Twitch 以亡夫肖像製作的盲盒式表情符號", "one_liner": "Genna Bain 表示 2017 年只同意授權單一表情符號，這次改作的新版本未經她同意，她形容那是「令人毛骨悚然」。", "source": "Kotaku", "url": "https://kotaku.com/totalbiscuits-widow-condems-twitchs-ghoulish-new-lootbox-style-emotes-based-on-her-deceased-husbands-likeness-2001014840", "published": "2026-12-30", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "紐約時報報導，SpaceX 團隊花了一年多比對 Grok 與 Anthropic 模型的回答，有時還拿 Claude 的回覆當作 Grok 的訓練資料。\n美國眾議院能源暨商務委員會宣布，OpenAI、Anthropic、Google、Meta 與 SpaceX 的執行長將在 2 月 9 日出席 AI 聽證會，民主黨把制定有法律約束力的 AI 規範列為優先立法事項。\nGoogle 雲端測試環境遭入侵，兩款 Gemini 模型的程式碼被竊，Alphabet 在文件中稱事件「重大」，FBI 正在調查，但模型權重是否外流仍不清楚。\n路透報導，輝達的客戶已願意考慮競爭對手的晶片，Google 預計明年的晶片產量將與輝達大致相當。\n醫學期刊 NEJM AI 從 2027 年起，會把外部審查人數下限從兩位降為一位，並例行使用 AI 檢查稿件。",
+      "note": null,
+      "items": [
+        { "title": "SpaceX 據報用 Claude 的回答訓練 Grok", "one_liner": "紐約時報引述十多位現任與前任員工，指 SpaceX 團隊花超過一年比對 Grok 與 Anthropic 模型的回答，有時直接拿 Claude 的回覆當訓練資料。", "source": "The Decoder", "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/", "published": "2026-12-31", "region": "intl" },
+        { "title": "美國國會推動強制性 AI 監管，5 大科技業執行長明年 2 月赴眾院作證", "one_liner": "OpenAI、Anthropic、Google、Meta 與 SpaceX 的執行長預定 2 月 9 日出席眾院 AI 聽證會，民主黨主張結束由業者自行監管的做法。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181797", "published": "2026-12-30", "region": "tw" },
+        { "title": "Alphabet 稱 Gemini 程式碼遭竊「重大」，但不說模型權重是否也被偷", "one_liner": "Alphabet 在向美國證管會提交的文件中稱事件「重大」，FBI 已介入調查，消息人士說光靠被竊的程式碼很難重建模型。", "source": "The Decoder", "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/", "published": "2026-12-30", "region": "intl" },
+        { "title": "黃仁勳風波未平 路透：輝達對AI市場掌控力鬆動", "one_liner": "路透訪問業界人士指出，輝達客戶願考慮改用對手晶片，Google 預計明年在台積電等代工廠的產量與輝達大致相當。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612300028.aspx", "published": "2026-12-30", "region": "tw" },
+        { "title": "醫學期刊 NEJM AI 將 AI 檢查納入同儕審查標準流程", "one_liner": "該期刊 2027 年起外部審查最少由兩位降為一位，編輯會用 AI 檢查統計錯誤與被忽略的干擾因素，原因是找不到足夠專家應付暴增的投稿。", "source": "The Decoder", "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/", "published": "2026-12-31", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "AI 代理人來電，南韓說可以掛斷", "source": "The Decoder", "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/", "published": "2026-12-31", "region": "intl" },
+        { "title": "字節跳動推出 SeedWorld，可程式化的世界模型，用於建立互動式 4D 世界", "source": "The Decoder", "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/", "published": "2026-12-30", "region": "intl" },
+        { "title": "阿里巴巴稱 Qwen-Image-3.5 可在數百次編輯後保留圖像細節", "source": "The Decoder", "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/", "published": "2026-12-30", "region": "intl" },
+        { "title": "Meta AI 負責人 Alexandr Wang 稱「人類太蠢」的言論只是思想實驗", "source": "The Decoder", "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/", "published": "2026-12-30", "region": "intl" },
+        { "title": "Cohere 與 Aleph Alpha 完成合併，擴大 AI 業務並推動歐洲主權 AI 基礎設施發展", "source": "iThome", "url": "https://www.ithome.com.tw/news/181671", "published": "2026-12-30", "region": "tw" }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "Snap 同意向 39 個州與地方檢察長支付至少 3.5 億美元和解兒童安全訴訟，分八年付清，並為青少年調整平台功能，例如預設七天聊天紀錄保留期；若更多州加入，總額最多可達 5 億美元。\n資安方面，Bloomberg 調查指出事件應變公司人手吃緊，LevelBlue 每天收到的求救量是 9 月初的五倍，部分業者甚至拒絕新客戶；台灣數發部則表示 MyData 系統疑似外洩 458,986 戶戶籍資料，已開放民眾上網查詢是否受影響。\n中國國家發改委提議擴大加密貨幣挖礦的定義，進口、製造、儲存、維修與銷售礦機都可能受影響。\nSemiAnalysis 預測高通 2027 年手機晶片營收將明顯下滑，主因是蘋果改用自研數據機，加上 Android 出貨量預估減少。",
+      "note": null,
+      "items": [
+        { "title": "Snap 同意支付 3.5 億美元，和解青少年社群媒體成癮訴訟", "one_liner": "Snap 分八年付給參與的州至少 3.5 億美元，若其他州加入可能增至 5 億美元，並承諾調整平台、降低對孩子的風險。", "source": "Engadget", "url": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/", "published": "2026-12-31", "region": "intl" },
+        { "title": "中國擬擴大加密貨幣挖礦管制，涵蓋礦機製造與銷售", "one_liner": "發改委的提案公開徵求意見到 2027 年 1 月 21 日，礦機的進口、製造、儲存、維修與銷售都可能受影響；比特大陸佔礦機市場 82%。", "source": "TechRadar", "url": "https://www.techradar.com/pro/china-wants-to-ban-all-bitcoin-mining-hardware-production-and-sales-which-could-be-huge-news-for-some-of-the-worlds-biggest-builders", "published": "2026-12-31", "region": "intl" },
+        { "title": "AI 攻擊激增，資安公司忙到拒收新客戶", "one_liner": "Bloomberg 調查指出，攻擊者把更多工作交給 AI 代理，事件應變公司人手不足，LevelBlue 每日求助量是 9 月初的五倍。", "source": "TechRadar", "url": "https://www.techradar.com/pro/security/cybersecurity-firms-are-turning-away-new-clients-as-surge-in-ai-powered-cyberattacks-pushes-them-to-capacity", "published": "2026-12-31", "region": "intl" },
+        { "title": "蘋果改用自研數據機、Android 出貨承壓，高通手機晶片營收 2027 年恐降至 110 億美元", "one_liner": "SemiAnalysis 預估高通來自蘋果的營收將從 2025 年約 60 億美元降到 2027 年不到 5 億美元，Android 手機出貨量也預估減少 15.8%。", "source": "科技新報", "url": "https://finance.technews.tw/2026/12/30/qualcomm-mobile-chip-revenue-risk-apple-memory-hikes/", "published": "2026-12-30", "region": "tw" },
+        { "title": "數發部開放 MyData 個資影響查詢服務，民眾可上網確認是否受影響", "one_liner": "數發部說可能涉及 458,986 戶戶籍資料，約佔全國的 4.6%，12 月 30 日上午 10 時起開放查詢，且不含手機號碼與電子郵件。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181792", "published": "2026-12-30", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "三星將帶電視尺寸的 OLED 電競螢幕亮相 CES", "source": "Engadget", "url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/", "published": "2026-12-31", "region": "intl" },
+        { "title": "日本 2026 年度流行語是「被 AI 搶走工作」", "source": "TechRadar", "url": "https://www.techradar.com/pro/japans-2026-word-of-the-year-is-a-term-for-losing-your-job-to-ai", "published": "2026-12-31", "region": "intl" },
+        { "title": "2026 年最嚴重的駭客攻擊、資料外洩與網路攻擊", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/", "published": "2026-12-31", "region": "intl" },
+        { "title": "去中心化網路 Freenet 推出 1.0，但沒有旗艦隱私保證", "source": "The Register", "url": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588", "published": "2026-12-30", "region": "intl" },
+        { "title": "MariaDB 歡迎 AI 輔助貢獻，但要求由人類負責", "source": "The Register", "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036", "published": "2026-12-30", "region": "intl" }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "美軍空襲古巴後，美國官員稱古巴無人機的影像來自古巴政權內部異議者；路透則報導，以色列情報單位曾在 2025 年 6 月向美方提供伊朗向古巴交付無人機的資訊，川普政府以可能遭無人機攻擊作為空襲理由。已卸任的以色列前總理尼坦雅胡否認知情。\n尼坦雅胡自 12 月 10 日卸任後仍拒絕搬出總理官邸，新任總理艾森科特只能暫住飯店；尼坦雅胡方面稱，要等私宅完成安全加強工程才會搬。\n俄羅斯與烏克蘭在美國斡旋下再度各交換 350 名戰俘，換俘行動持續到 31 日，本月交換人數合計將逾 3,400 人。\n希臘宣布 1 月 1 日起禁止 15 歲以下兒童使用主要社群媒體，業者須做年齡驗證。",
+      "note": null,
+      "items": [
+        { "title": "美空襲古巴前獲無人機情資 傳為政權內部異議者提供", "one_liner": "一名美國高層官員說，古巴無人機影像並非美國間諜取得，而是由政權內部人士主動提供，並稱這是體制內的世代之爭。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612310010.aspx", "published": "2026-12-31", "region": "tw" },
+        { "title": "尼坦雅胡否認知情以色列向美方分享古巴伊朗無人機情報", "one_liner": "路透引述消息人士稱，以色列情報部門 2025 年 6 月曾向美方通報；尼坦雅胡發言人稱他從未與川普談過古巴威脅，報導純屬假新聞。", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss", "published": "2026-12-31", "region": "intl" },
+        { "title": "尼坦雅胡拒搬出總理官邸 以色列新總理艾森科特被迫住飯店", "one_liner": "尼坦雅胡原說會在 1 月 10 日搬離，如今以私宅需施工為由要求再延一個月，艾森科特則決心盡快搬進官邸。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612310009.aspx", "published": "2026-12-31", "region": "tw" },
+        { "title": "美斡旋俄烏最大規模換俘 莫斯科宣布再各交換350人", "one_liner": "雙方今天再各交換 350 名戰俘，這輪行動在白俄羅斯進行到 31 日，計畫各換 700 人。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612300314.aspx", "published": "2026-12-30", "region": "tw" },
+        { "title": "希臘將自 1 月 1 日起執行 15 歲以下社群媒體禁令", "one_liner": "總理表示已獲歐盟執委會同意，法律要求社群平台做年齡驗證，違規會受罰，Meta 與 TikTok 已承諾配合。", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss", "published": "2026-12-31", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "西班牙國王提名右翼領袖，交付國會表決總理人選", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss", "published": "2026-12-31", "region": "intl" },
+        { "title": "以色列空襲的黎波里，為 6 月以來黎巴嫩北部首度遭襲", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss", "published": "2026-12-31", "region": "intl" },
+        { "title": "川普在拉丁美洲盟友會議上承諾「自由古巴」", "source": "NPR", "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies", "published": "2026-12-30", "region": "intl" },
+        { "title": "法國總理勒科爾尼將國會網站遭攻擊歸咎於 AI 引發的網攻「浪潮」", "source": "France 24", "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit", "published": "2026-12-31", "region": "intl" },
+        { "title": "哥倫比亞三名士兵死於無人機攻擊，當局指向反叛組織", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss", "published": "2026-12-31", "region": "intl" }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "台股 30 日尾盤買盤湧入，加權指數收 39,075 點、上漲 301 點，重新站上 39,000 點；四位投顧名師建議投資人可適度抱股跨年，持股維持五到七成，並留意 1 月 Fed 動向與台積電 1 月 14 日的法說會。\n摩根士丹利看好台積電，預期明年資本支出達 800 億至 850 億美元、訂單需求遠高於產能，維持「優於大盤」評等與 3,088 元目標價；台積電 30 日收 2,175 元。\n日本與南韓股市 30 日封關，在 AI 晶片熱潮帶動下，日經 225 指數全年上漲 21.3%，KOSPI 上漲 22.9%。歐洲主要股市同日收高，投資人等待 Fed 會議紀要。",
+      "note": null,
+      "items": [
+        { "title": "台股2026封關 四名師喊抱股跨年 持股比維持五至七成", "one_liner": "台股 30 日漲 301 點收 39,075 點，名師建議保留部分現金，並關注 Fed、美國國會晶片法案與地緣政治風險。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9971948", "published": "2026-12-31", "region": "tw" },
+        { "title": "大摩挺台積目標價喊3,088元 預期訂單需求仍遠高於產能", "one_liner": "大摩預估台積電 2027 年每股純益 148.64 元，認為以 2,120 元收盤價計算本益比約 14 倍，低於 2018 年以來平均。", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9971920", "published": "2026-12-31", "region": "tw" },
+        { "title": "市場關注美國利率走向 歐股收高", "one_liner": "Fed 會議紀要即將公布，投資人在假期期間交投清淡下觀望，倫敦、法蘭克福、巴黎股市小幅收高。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612310006.aspx", "published": "2026-12-31", "region": "tw" },
+        { "title": "《台股盤後》量縮收漲301點、重返39K，外資轉賣", "one_liner": "資訊服務類股大漲 7.70% 領漲，台積電、欣興、創意、聯發科走揚，成交量縮到 4,584 億元。", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8a6ed7db-745a-46ee-b8ad-113d816c07d5&utm_source=9668185796566657676857185656&utm_medium=RSS", "published": "2026-12-30", "region": "tw" },
+        { "title": "AI晶片熱潮助攻 日韓股市封關2026全年漲逾20%", "one_liner": "日經 225 收 61,060 點，全年漲逾 1 萬點創紀錄，東證指數全年漲 16.8%。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612300271.aspx", "published": "2026-12-30", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "Fed 官員支持 2027 年更積極升息，因對抗通膨的進展「停滯」", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories", "published": "2026-12-31", "region": "intl" },
+        { "title": "10 年期美債殖利率有望自 2001 年以來首度在年底收在 5% 之上", "source": "MarketWatch", "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories", "published": "2026-12-31", "region": "intl" },
+        { "title": "國家隊尾盤奇襲 穩台股多頭信心", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9971950", "published": "2026-12-31", "region": "tw" },
+        { "title": "美債標售需求疲弱 全球公債市場掀賣壓", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=59da5d61-f61a-49b1-b53e-7cd941d31880&utm_source=9668185796566657676857185656&utm_medium=RSS", "published": "2026-12-30", "region": "tw" },
+        { "title": "12月31日 五件財經大事搶先看", "source": "經濟日報", "url": "https://money.udn.com/money/story/5607/9972136", "published": "2026-12-31", "region": "tw" }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "SpaceX 向美國聯邦通訊傳播委員會申請建置 Lunarlink，共 605 枚衛星，其中 288 枚在月球軌道、317 枚在地月空間，為月面作業與往返地月的太空船提供通訊。\n台灣國家太空中心表示，福衛八號第二顆衛星 FS-8B 已起運赴美，最早 2027 年 2 月搭乘 SpaceX Transporter-19 升空。國際太空站則在三次太空漫步後修復冷卻迴路，恢復正常運作。",
+      "note": null,
+      "items": [
+        { "title": "SpaceX布局月球通訊網 605枚衛星支援未來太空任務", "one_liner": "Lunarlink 以星鏈技術為基礎，每枚衛星約 2,500 公斤、設計壽命 5 年，結合雷射與無線電通訊。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612300095.aspx", "published": "2026-12-30", "region": "tw" },
+        { "title": "福衛八號第二顆衛星 FS-8B 起運赴美，拚明年 2 月升空", "one_liner": "FS-8B 預定部署在 561 公里太陽同步軌道，目的是驗證一年內複製衛星的能力，並提高對同一地點的重訪率。", "source": "科技新報", "url": "https://technews.tw/2026/12/30/formosat-8-fs-8b-satellite-shipped-us-launch-february/", "published": "2026-12-30", "region": "tw" },
+        { "title": "國際太空站在假期中降溫", "one_liner": "太空站一組冷卻迴路在 12 月 21 日因泵故障停擺，經 12 月 24、27、29 日三次太空漫步更換泵後，迴路 B 已確認恢復正常。", "source": "The Register", "url": "https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603", "published": "2026-12-30", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "動漫",
+      "tier": "light",
+      "summary": "《Mou Ippon!》作者 Yuu Muraoka 宣布，新作漫畫《Hoshikuzu Cross》將於 2027 年 1 月 10 日在 MangaONE 開始連載，內容以女孩們透過袋棍球結識、共度青春為主題；原作電視動畫也會在 1 月 3 日重播。\n電視動畫《Nia Liston》公布後半部的配音與主題曲，第二個 cour 將在 1 月 5 日從第 13 集開播。",
+      "note": "今日相關新聞較少，含前一天的新聞",
+      "items": [
+        { "title": "《Mou Ippon!》作者將於 2027 年 1 月開始新漫畫《Hoshikuzu Cross》", "one_liner": "新作是以袋棍球為題材的運動漫畫，採雙週連載；《Mou Ippon!》電視動畫也將從 1 月 3 日重播。", "source": "MyAnimeList", "url": "https://myanimelist.net/news/75109594", "published": "2026-12-30", "region": "intl" },
+        { "title": "《Nia Liston》公布配角陣容、主題曲與第二個 cour 的第三支宣傳影片", "one_liner": "第二個 cour 從第 13 集開始，1 月 5 日在 Tokyo MX 等頻道播出，片頭曲由 VTuber 白上吹雪演唱。", "source": "MyAnimeList", "url": "https://myanimelist.net/news/75108513", "published": "2026-12-29", "region": "intl" }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    { "name": "半導體", "reason": "摩根士丹利看好台積電的訂單與資本支出，高通也因蘋果改用自研數據機而面臨營收下滑，晶片供應鏈是今天股市與科技新聞的共同主線。" },
+    { "name": "網路安全", "reason": "Gemini 程式碼遭竊、MyData 疑似外洩 45 萬戶資料，以及資安公司忙到拒收新客戶，顯示資安事件持續升溫。" },
+    { "name": "加密貨幣", "reason": "中國擬擴大挖礦管制，涵蓋礦機製造與銷售，可能影響比特大陸等主要礦機廠商。" },
+    { "name": "拉丁美洲", "reason": "美軍空襲古巴後，無人機情資來源與川普的「自由古巴」說法引發各方討論。" },
+    { "name": "兒少網路安全", "reason": "Snap 同意和解青少年成癮訴訟，希臘也將自 1 月 1 日起禁止 15 歲以下兒童使用主要社群平台。" }
+  ]
+}
