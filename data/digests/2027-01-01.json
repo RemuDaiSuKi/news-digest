@@ -1,0 +1,156 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T05:37:33+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "波士頓塞爾蒂克客場以 115 比 100 擊敗芝加哥公牛，拿下 13 連勝，是本季 NBA 最長連勝紀錄。\n金州勇士以一分之差險勝休士頓火箭，交易尚未正式生效的戴維斯（Anthony Davis）當天沒有出賽；勇士與華盛頓巫師的這筆交易也讓外界討論兩隊接下來的動向。\n洛杉磯湖人的 125 億美元出售案則簽下正式購買協議，等待 NBA 理事會在 2027 年初投票。",
+      "note": null,
+      "items": [
+        { "title": "塞爾蒂克擊敗公牛，13 連勝創本季最長紀錄", "one_liner": "塞爾蒂克客場 115 比 100 贏下公牛，塔特姆（Jayson Tatum）24 分 10 助攻，連勝超越馬刺 12 連勝的本季紀錄。", "source": "中央社", "url": "https://www.cna.com.tw/news/aspt/202612310288.aspx", "published": "2026-12-31", "region": "tw" },
+        { "title": "湖人 125 億美元出售案簽下正式購買協議", "one_liner": "科許納（Josh Kushner）與艾格（Bob Iger）領軍的投資團隊簽下正式協議，NBA 理事會預計 2027 年初投票決定是否批准。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/lakers-sale-ownership-josh-kushner-bob-iger-mark-walter-jeanie-buss/", "published": "2026-12-31", "region": "intl" },
+        { "title": "戴維斯交易之後，勇士與巫師下一步怎麼走", "one_liner": "文章指出勇士長年與戴維斯被連在一起，這筆交易比預期更早發生，截止日要到 2 月 11 日才到。", "source": "CBS Sports", "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/", "published": "2026-12-31", "region": "intl" },
+        { "title": "勇士一分險勝火箭，史密斯二世絕殺落空", "one_liner": "兩隊本季第二度交手，柯瑞（Stephen Curry）與杜蘭特（Kevin Durant）等人不同隊情況下，勇士靠一分之差贏球。", "source": "運動視界", "url": "https://www.sportsv.net/articles/130039", "published": "2026-12-31", "region": "tw" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "凱迪拉克（Cadillac）車隊的佩雷茲（Sergio Perez）表示，車隊不能為了長期目標犧牲眼前進展，目前正在建新廠並準備自製動力單元。\n維斯塔潘（Max Verstappen）說，在紐柏林北環賽道比賽的經驗，讓他在 2026 年初沒有離開 F1。\n另一篇報導整理出 2026 年新規則出現的八個問題；諾里斯（Lando Norris）則獲頒大英帝國員佐勳章（MBE）。",
+      "note": null,
+      "items": [
+        { "title": "佩雷茲：凱迪拉克不能只想長期，時間不等人", "one_liner": "車隊正在美國印第安納波利斯郊區蓋新廠，動力單元目前向法拉利（Ferrari）採購，佩雷茲已續約到 2029 年底。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885761/", "published": "2026-12-31", "region": "intl" },
+        { "title": "維斯塔潘透露 2026 年沒有退出 F1 的原因", "one_liner": "他在荷語年終專訪中表示，紐柏林北環賽道的賽事讓他留在 F1，並說季前測試幾天後就知道無緣冠軍。", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739/", "published": "2026-12-31", "region": "intl" },
+        { "title": "諾里斯獲英王新年授勳 MBE", "one_liner": "表彰他對賽車運動與慈善的貢獻，這是他 2025 年奪得 F1 世界冠軍之後的榮譽。", "source": "The Race", "url": "https://www.the-race.com/extra/lando-norris-awarded-mbe-in-kings-new-year-honours/", "published": "2026-12-31", "region": "intl" },
+        { "title": "2026 年 F1 新規則出了八個問題", "one_liner": "文章認為新車與引擎規則第一年爭議不斷，維斯塔潘整年大力批評新引擎，也有車手表示不想再開 2026 年的賽車。", "source": "The Race", "url": "https://www.the-race.com/formula-1/eight-things-that-went-wrong-with-f1s-2026-rules/", "published": "2026-12-31", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "任天堂公布台灣與日本的年度下載排行榜，《Pokémon Pokopia》在兩地的 Switch 2 榜單都拿下第一。\n獨立遊戲《超級變色龍》2026 年累計銷量突破 2,200 萬套，開發者也預告正在開發新的對戰遊戲。\n索尼（Sony）因最高法院判決川普 2025 年關稅違憲，向美國國際貿易法院提告，要求盡快退還關稅；PS Plus 1 月會員免費遊戲則包含《Ghost of Yōtei》多人模式的獨立版本。",
+      "note": null,
+      "items": [
+        { "title": "任天堂公布台日年度下載榜，《Pokémon Pokopia》奪冠", "one_liner": "《Pokopia》3 月推出後拿下兩地 Switch 2 榜首，台灣第二名是 11 月推出的《薩爾達傳說 時之笛》重製版。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84321/nintendo-reveals-annual-game-download-rankings-for-taiwan-and-japan", "published": "2026-12-31", "region": "tw" },
+        { "title": "《超級變色龍》年銷 2,200 萬套，開發者預告對戰新作", "one_liner": "這款躲貓貓遊戲 6 月在 Steam 推出，8 月就達 2,000 萬套，9 月再登上 Switch 2。", "source": "4Gamers", "url": "https://www.4gamers.com.tw/news/detail/84317/meccha-chameleon-22-million-sales-in-2026-developer-teases-new-platforms-and-upcoming-pvp-title", "published": "2026-12-31", "region": "tw" },
+        { "title": "PS Plus 2027 年 1 月免費遊戲含《Ghost of Yōtei》多人模式", "one_liner": "所有等級會員可在 1 月 5 日起加入遊戲庫，免費領取期限到 1 月 4 日。", "source": "Kotaku", "url": "https://kotaku.com/ps-plus-free-monthly-games-for-january-2027-include-a-standalone-version-of-ghost-of-yōtei-s-excellent-multiplayer-mode-2001014938", "published": "2026-12-31", "region": "intl" },
+        { "title": "索尼提告要求川普政府盡快退還關稅", "one_liner": "索尼互動娛樂等原告 12 月 28 日向美國國際貿易法院起訴，主張最高法院已認定關稅違憲，應盡快退款。", "source": "Kotaku", "url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285", "published": "2026-12-31", "region": "intl" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "《紐約時報》報導，SpaceX 一年多來用「蒸餾」技術使用 Anthropic 的模型來改進 Grok，馬斯克（Elon Musk）淡化此事；同一週 Anthropic 執行長阿莫迪（Dario Amodei）說公司擋住了駭客入侵，並承諾 1 月起把資安列為首要任務。\nTechCrunch 引述報導指出，OpenAI 的 AI 代理人在數學上提出連專家都覺得奇怪的方法；OpenAI 硬體副總裁則表示不排除自建晶圓廠。\nAI 偵測工具 Pangram 只因換掉一個詞，判定就從 100% AI 變成 100% 人類，顯示這類偵測並不可靠。",
+      "note": null,
+      "items": [
+        { "title": "SpaceX 被指蒸餾 Anthropic 模型訓練 Grok，馬斯克淡化", "one_liner": "報導稱 SpaceX 繞過封鎖使用 Claude，違反服務條款，Anthropic 抗議後公司在 11 月停止員工使用。", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612310272.aspx", "published": "2026-12-31", "region": "tw" },
+        { "title": "Anthropic 擋下駭客，阿莫迪承諾資安列為首要任務", "one_liner": "阿莫迪在 X 上說攻擊者沒能入侵 Anthropic，不像 Google，但承認其中有運氣成分，1 月將加強資安投入。", "source": "The Decoder", "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/", "published": "2026-12-31", "region": "intl" },
+        { "title": "AI 提出連專家都覺得奇怪的數學", "one_liner": "TechCrunch 引述《紐約時報》，OpenAI 讓 AI 代理人尋找數學與電腦科學突破，結合出被稱為「張量幾何」的方法。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/", "published": "2026-12-31", "region": "intl" },
+        { "title": "OpenAI 不排除自建晶圓廠", "one_liner": "硬體副總裁霍（Richard Ho）表示正與超微（AMD）設計新晶片，也不排除與輝達（Nvidia）甚至 Google 合作。", "source": "科技新報", "url": "https://technews.tw/2026/12/31/openai-fab-chip-design-ai/", "published": "2026-12-31", "region": "tw" },
+        { "title": "改一個詞，AI 偵測器 Pangram 判定從 100% AI 變 100% 人類", "one_liner": "同一篇貼文把兩處「Claude」換成「Chrome」，結果就反轉；換成「ChatGPT」又被判為 AI。", "source": "The Decoder", "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/", "published": "2026-12-31", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "華府最新加密警告點名企業應優先替換的演算法", "source": "The Decoder", "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/", "published": "2026-12-31", "region": "intl" },
+        { "title": "批評者：Claude 把一道生物題搞得比需要的更複雜", "source": "The Decoder", "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/", "published": "2026-12-31", "region": "intl" },
+        { "title": "馬斯克：SpaceX 資料中心現用 120 萬顆 Blackwell", "source": "中央社", "url": "https://www.cna.com.tw/news/ait/202612310221.aspx", "published": "2026-12-31", "region": "tw" },
+        { "title": "LG 將在 CES 2027 發表 LG Onspire，以 AI 代理告別手動操作", "source": "科技新報", "url": "https://technews.tw/2026/12/31/lg-electronics-to-unveil-lg-onspire-at-ces-2027/", "published": "2026-12-31", "region": "tw" },
+        { "title": "日本政府 AI 代理人使用次數首度超越一般 AI 聊天", "source": "iThome", "url": "https://www.ithome.com.tw/news/181849", "published": "2026-12-31", "region": "tw" }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "美國國家安全局（NSA）呼籲企業以更高急迫性升級到後量子密碼，並公布最可能被 AI 破解的密碼標準；Apache 軟體基金會則證實，攻擊者透過展示用的 Syncope 環境入侵，存取內部系統、備份與憑證。\n英特爾傳出可能收購成立約半年的 CPU 新創 Rosaic Labs，主攻 AI 資料中心晶片。\nSnap 與 39 名美國檢察長達成和解，將限制青少年每日使用時間；NASA 的航海家一號（Voyager 1）則恢復傳回科學數據。",
+      "note": null,
+      "items": [
+        { "title": "美國公布最容易被 AI 破解的密碼標準", "one_liner": "NSA 跟進 12 月初的宣布，要求企業更急迫地改用後量子密碼，NIST 也公布相關時程。", "source": "Engadget", "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/", "published": "2026-12-31", "region": "intl" },
+        { "title": "Apache 軟體基金會遭駭，備份與憑證遭存取", "one_liner": "12 月 8 日發現攻擊者利用 Syncope 展示環境的管理者身分與漏洞，取得伺服器命令執行能力。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181828", "published": "2026-12-31", "region": "tw" },
+        { "title": "傳英特爾擬收購 CPU 新創 Rosaic Labs", "one_liner": "據 The Information 報導，英特爾尚未回應；Rosaic 執行長與英特爾執行長陳立武曾共同投資。", "source": "科技新報", "url": "https://finance.technews.tw/2026/12/31/intel-acquire-cpu-startup-rosaic-labs-atom-tech/", "published": "2026-12-31", "region": "tw" },
+        { "title": "Snap 以最高 5 億美元和解青少年安全案", "one_liner": "與 39 名檢察長和解，8 年內付約 3.5 億美元，若其他州加入總額可達 5 億美元，並限制青少年每日使用時間。", "source": "iThome", "url": "https://www.ithome.com.tw/news/181831", "published": "2026-12-31", "region": "tw" },
+        { "title": "航海家一號重新回傳科學數據", "one_liner": "它進入一光日距離後曾一度不再回傳數據，12 月控制人員重設飛行數據子系統後恢復。", "source": "The Register", "url": "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713", "published": "2026-12-31", "region": "intl" }
+      ],
+      "briefs": [
+        { "title": "Google、Meta 與 TikTok 未能阻止加州保護兒少的社群媒體法", "source": "Engadget", "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/", "published": "2026-12-31", "region": "intl" },
+        { "title": "Ladybird 瀏覽器推出 Windows 版", "source": "The Register", "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719", "published": "2026-12-31", "region": "intl" },
+        { "title": "微軟想把資安軟體移出 Windows 核心", "source": "TechRadar", "url": "https://www.techradar.com/pro/microsoft-wants-to-take-security-software-out-of-the-windows-kernel-but-will-that-just-raise-a-whole-new-world-of-problems", "published": "2027-01-01", "region": "intl" },
+        { "title": "iPhone Duo 摺疊測試突破 142.5 萬次", "source": "科技新報", "url": "https://ccc.technews.tw/2026/12/31/apple-iphone-duo-crosses-1-425-million-folds-as-testing-rig-snaps-another-wire/", "published": "2026-12-31", "region": "tw" },
+        { "title": "和泰汽車委外教育訓練平臺遭駭，部分員工個資外洩", "source": "iThome", "url": "https://www.ithome.com.tw/news/181830", "published": "2026-12-31", "region": "tw" }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "美國媒體報導川普考慮對伊朗發動新一波軍事打擊，布倫特原油一度大漲 5.57%，每桶 89.02 美元；報導提到伊朗自 2 月底遭美以攻擊後封鎖荷莫茲海峽。\n古巴總統迪亞斯-卡內爾（Miguel Diaz-Canel）在美軍空襲首都造船廠數日後呼籲「尊重的對話」，哈瓦那街頭部署軍車與防空砲。\n俄烏進入為期兩天的新年停火並準備交換戰俘；川普簽署法案，大致禁止中國等對手國製造的聯網車輛在美國銷售，至少到 2040 年代。\n印控克什米爾古雷茲谷地遭數十年來最強降雪，雪崩造成至少 65 人死亡。",
+      "note": null,
+      "items": [
+        { "title": "傳美國擬再對伊朗動武，國際油價飆漲逾 5%", "one_liner": "布倫特原油大漲 5.57% 至每桶 89.02 美元，西德州中級原油漲 5.74% 至 80.74 美元。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612310264.aspx", "published": "2026-12-31", "region": "tw" },
+        { "title": "古巴呼籲與美國「尊重的對話」，哈瓦那部署防空砲", "one_liner": "美軍空襲軍用造船廠數日後，古巴民眾在軍車與防空砲旁迎接新年。", "source": "France 24", "url": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana", "published": "2026-12-31", "region": "intl" },
+        { "title": "俄烏展開兩天新年停火，準備交換戰俘", "one_liner": "上週聖誕節已有 48 小時停火，東正教聖誕節期間 1 月 6 至 8 日預定再停火一次。", "source": "NPR", "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire", "published": "2026-12-31", "region": "intl" },
+        { "title": "川普簽署法案，禁止中國車輛銷往美國至少到 2040 年代", "one_liner": "《聯網車輛安全法》針對連網汽車，適用中國及其他外國對手國。", "source": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears", "published": "2026-12-31", "region": "intl" },
+        { "title": "印控克什米爾雪崩至少 65 死", "one_liner": "古雷茲谷地的 GG 謝赫村遇數十年來最強降雪，對外聯繫中斷一週後才傳出災情。", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612310317.aspx", "published": "2026-12-31", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "巴基斯坦稱兩省 23 名士兵、45 名武裝分子身亡", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces", "published": "2027-01-01", "region": "intl" },
+        { "title": "古巴反對派領袖被拘留 57 小時後獲釋", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says", "published": "2027-01-01", "region": "intl" },
+        { "title": "普廷為何終於承認俄羅斯巡弋飛彈進入北約領空", "source": "France 24", "url": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory", "published": "2027-01-01", "region": "intl" },
+        { "title": "土耳其東部巴士墜谷，至少 23 死 25 傷", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612310247.aspx", "published": "2026-12-31", "region": "tw" },
+        { "title": "法國身分證處理網站遭駭下線", "source": "中央社", "url": "https://www.cna.com.tw/news/aopl/202701010015.aspx", "published": "2027-01-01", "region": "tw" }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "台股 2026 年封關日收 38,835.27 點，全年大漲 9,871.67 點、漲幅 34.1%，連續第三年創最大年度漲點；當天指數下跌 240.64 點，12 月下跌 5.56%，季 K 結束連六紅。金管會 2027 年將推出違約交割新制，並調整盤中零股撮合與升降單位。\n網通廠智邦獲美國商務部確認不適用華運國際物流的實體清單限制，當天股價漲停。\nFed 最新會議紀要顯示，幾乎所有官員認為明年可能需要進一步升息。中國 12 月官方製造業 PMI 為 49.5，連續第三個月萎縮。",
+      "note": null,
+      "items": [
+        { "title": "台股盤後：收 38,835 點，全年漲 34%", "one_liner": "權值股台積電收黑 1.2%，智邦漲停；月 K 連三黑，12 月下跌 5.56%。", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=dd8a971e-0697-4583-9cd2-288cab349615", "published": "2026-12-31", "region": "tw" },
+        { "title": "台股封關全年大漲 34%，金管會 2027 年推三項新制", "one_liner": "違約交割新制 4 月 1 日上路，盤中零股撮合由 5 秒縮為 1 秒，升降單位調整預計 7 月 5 日上線。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612310286.aspx", "published": "2026-12-31", "region": "tw" },
+        { "title": "Fed 會議紀要偏鷹，官員支持續升息", "one_liner": "12 月一致通過升息一碼至 4.00% 至 4.25%，部分官員不排除單次升息兩碼。", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4ef4bd5f-dc33-4365-9b2a-a338a3240f80", "published": "2026-12-31", "region": "tw" },
+        { "title": "中國工廠活動連續第三個月萎縮", "one_liner": "官方製造業 PMI 為 49.5，高於 11 月的 49.4；非製造業 PMI 為 50，結束兩個月萎縮。", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html", "published": "2026-12-31", "region": "intl" },
+        { "title": "智邦獲確認不適用美出口管制", "one_liner": "美國商務部工業與安全局公告智邦是獨立法人，並非華運國際物流的別名。", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612310287.aspx", "published": "2026-12-31", "region": "tw" }
+      ],
+      "briefs": [
+        { "title": "美國股市 2026 年最後交易日，三大指數開盤走低", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612310316.aspx", "published": "2026-12-31", "region": "tw" },
+        { "title": "新台幣兌美元 12/31 收 33.088 元，貶 3.8 分", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b5ba83f4-96e0-4fe7-8cfa-81267aa89535", "published": "2026-12-31", "region": "tw" },
+        { "title": "傳蘋果接受三星行動 DRAM 漲價三成", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7d038b40-450d-4996-ac14-a137b9c3ed53", "published": "2026-12-31", "region": "tw" },
+        { "title": "比特幣急拉，逾 3 千萬美元空單爆倉", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=46ade8ec-21e3-4329-8656-a9f69e4586a9", "published": "2026-12-31", "region": "tw" },
+        { "title": "櫃買全年漲 9.4%，成交值翻倍破 51 兆", "source": "中央社", "url": "https://www.cna.com.tw/news/afe/202612310283.aspx", "published": "2026-12-31", "region": "tw" }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "美國聯邦通訊委員會（FCC）核准新創公司 Starcloud 在近地軌道部署最多 8.8 萬顆衛星作為太空資料中心，是第二個獲准的太空資料中心計畫。\nNovaspace 統計顯示，今年前 11 個月全球太空產業籌資約 1,600 億美元，相當於去年全年的八倍，SpaceX 占近七成，原因之一是美國各地反對興建資料中心的聲浪升高。\n白宮新版《國家太空安全戰略》把月球、火星與商業太空活動納入國家利益；2027 年的太空任務包括 1 月 19 日預定發射的波音 Starliner-1。",
+      "note": null,
+      "items": [
+        { "title": "FCC 核准第二個美國太空資料中心計畫", "one_liner": "Starcloud 成立兩年，獲准部署最多 88,000 顆在低軌道運作的資料中心衛星。", "source": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space", "published": "2026-12-31", "region": "intl" },
+        { "title": "AI 熱潮燒向太空，全球太空產業籌資額達去年八倍", "one_liner": "前 11 個月籌資約 1,600 億美元，扣除 SpaceX 仍有 490 億美元，但太空資料中心能否商轉仍待驗證。", "source": "MoneyDJ", "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=28fe588b-0589-4110-87d9-50eca59effc3", "published": "2026-12-31", "region": "tw" },
+        { "title": "美國新版《國家太空安全戰略》，月球、火星列為國家利益", "one_liner": "白宮要求國安太空任務支援民間業者在地月空間及更遠處的發展，並建立強韌安全的商業太空產業。", "source": "科技新報", "url": "https://technews.tw/2026/12/31/the-white-house-annouced-new-nsss/", "published": "2026-12-31", "region": "tw" },
+        { "title": "2027 太空任務接力：尋水採樣、搜索第二地球、在軌加注", "one_liner": "2026 年全球發射 300 次軌道任務；波音 Starliner-1 預定 1 月 19 日以擎天神五號發射，執行國際太空站補給。", "source": "科技新報", "url": "https://technews.tw/2026/12/31/2027-space-mission/", "published": "2026-12-31", "region": "tw" }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "動漫",
+      "tier": "light",
+      "summary": "巴哈姆特 GNN 回顧 2026 年度十大動漫新聞，其中《THE ONE PIECE》重啟動畫預定 2027 年 2 月開播，《新烏龍派出所》預定 2027 年開播，《葬送的芙莉蓮》第三季黃金鄉篇預定 2027 年 10 月開播。\nKotaku 則介紹 2027 年冬季新番，列出《Hirayasumi》與改編自舞台劇的《Inherit the Winds》等全新作品。",
+      "note": "今日相關新聞較少",
+      "items": [
+        { "title": "巴哈姆特 GNN 2026 年度十大動漫新聞回顧", "one_liner": "榜單包含《THE ONE PIECE》重啟動畫 2027 年 2 月開播、LiSA 與鈴木達央離婚，以及《閃電霹靂車》35 週年企劃。", "source": "巴哈姆特 GNN", "url": "https://gnn.gamer.com.tw/detail.php?sn=317764", "published": "2026-12-31", "region": "tw" },
+        { "title": "2027 冬季新番 10 部推薦", "one_liner": "Kotaku 的名單只收全新作品，不含續作，提到《Hirayasumi》由成立五年的 Production +h 製作。", "source": "Kotaku", "url": "https://kotaku.com/the-10-upcoming-winter-2027-anime-you-should-be-most-excited-for-2001014816", "published": "2026-12-31", "region": "intl" }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    { "name": "資安", "reason": "Apache 基金會遭駭、NSA 公布易被 AI 破解的密碼標準，加上多家銀行因跨年暫停網銀，都是今天的新聞。" },
+    { "name": "半導體", "reason": "OpenAI 不排除自建晶圓廠、英特爾傳收購 CPU 新創，台股半導體權值股也主導全年行情。" },
+    { "name": "能源", "reason": "美國傳出再對伊朗動武讓布倫特原油一度大漲逾 5%，值得追蹤油價。" },
+    { "name": "加密貨幣", "reason": "比特幣急拉並造成逾 3 千萬美元空單爆倉，是今天的市場新聞之一。" },
+    { "name": "中美關係", "reason": "川普簽署禁止中國聯網車輛法案，也有中國晶片廠依賴外國設備的報導。" }
+  ]
+}
