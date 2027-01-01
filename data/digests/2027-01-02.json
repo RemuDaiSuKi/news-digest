@@ -1,0 +1,521 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T05:37:44+08:00",
+  "topics": [
+    {
+      "name": "NBA",
+      "tier": "light",
+      "summary": "勇士與巫師的交易正式確認，勇士換來戴維斯（Anthony Davis），送出葛林（Draymond Green）等人，球團並宣布將退休葛林的 23 號球衣。\n湖人出售案簽下最終收購協議，金額高達 125 億美元，待 NBA 理事會批准。騎士的密契爾（Donovan Mitchell）則拿下本季新高 42 分，帶隊擊敗快艇。",
+      "note": null,
+      "items": [
+        {
+          "title": "勇士與巫師交易確認，戴維斯正式加入勇士",
+          "one_liner": "勇士以葛林、穆迪、波辛吉斯與 2032 年首輪選秀權換來戴維斯，巫師無法把葛林轉送第三隊，交易維持原樣。",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-draymond-green-next-steps-landing-spots-warriors-wizards/",
+          "published": "2027-01-01",
+          "region": "intl"
+        },
+        {
+          "title": "勇士將退休葛林 23 號球衣",
+          "one_liner": "葛林被交易到巫師後，勇士老闆賈可布宣布未來將退休他的 23 號球衣，肯定他對球隊的貢獻。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aspt/202701010195.aspx",
+          "published": "2027-01-01",
+          "region": "tw"
+        },
+        {
+          "title": "湖人出售案簽署最終協議",
+          "one_liner": "庫許納與艾格領軍的投資團隊與湖人達成最終收購協議，金額高達 125 億美元，仍須 NBA 理事會批准。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aspt/202701010185.aspx",
+          "published": "2027-01-01",
+          "region": "tw"
+        },
+        {
+          "title": "密契爾飆 42 分，騎士擊敗快艇",
+          "one_liner": "密契爾拿下本季新高 42 分外加 9 助攻，騎士以 135 比 123 贏球，奪下本季最長的主場 4 連勝。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aspt/202701010124.aspx",
+          "published": "2027-01-01",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "F1",
+      "tier": "light",
+      "summary": "國際汽聯（FIA）為 2027 年調整動力系統規則，電能與燃油引擎的輸出比例將從 53 比 47 改為 58 比 42，官員預期各車隊冬季能找到逾 40 匹馬力。\n上季提前奪冠的安東內利（Kimi Antonelli）說，冠軍提早底定讓他少了些壓力。The Race 則認為，若賽季從巴塞隆納站才開始算，安東內利與維斯塔潘（Max Verstappen）會打得很激烈。",
+      "note": null,
+      "items": [
+        {
+          "title": "FIA：2027 年 F1 調整將帶來明顯差異",
+          "one_liner": "FIA 官員表示，2027 年動力系統調整會有明顯差異，電動馬達輸出降至 300kW、燃油流量增加 5%。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/",
+          "published": "2027-01-02",
+          "region": "intl"
+        },
+        {
+          "title": "F1 2027 規則重點整理",
+          "one_liner": "FIA 針對 2027 年修訂了運動與技術規則等多個面向，文章整理相較 2026 年的主要改變。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/",
+          "published": "2027-01-01",
+          "region": "intl"
+        },
+        {
+          "title": "提早奪冠如何影響安東內利的專注力",
+          "one_liner": "安東內利在墨西哥站提前拿下年度冠軍，他坦言之後比賽壓力較小，巴西站還曾在領先時自打滑出局。",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/",
+          "published": "2027-01-02",
+          "region": "intl"
+        },
+        {
+          "title": "F1 2027 賽季前的六大問題",
+          "one_liner": "The Race 討論新賽季懸念，其中提到自巴塞隆納站起算，維斯塔潘得分 298、安東內利 286。",
+          "source": "The Race",
+          "url": "https://www.the-race.com/formula-1/six-key-questions-ahead-of-f1-2027/",
+          "published": "2027-01-01",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "遊戲",
+      "tier": "light",
+      "summary": "Skyblivion 公布 2027 年 3 月 20 日發售，這個自 2012 年起在 Skyrim 引擎重製《上古卷軸 4：遺忘之都》的模組終於有了日期。\n索尼互動娛樂對美國政府提告要求退還關稅，繼任天堂之後也加入訴訟。名越稔洋（Toshihiro Nagoshi）則在工作室關閉後首度發聲，另一則新聞是台灣玩家《FF14》角色名稱遭停權的求償案一審敗訴。",
+      "note": null,
+      "items": [
+        {
+          "title": "Skyblivion 公布發售日",
+          "one_liner": "這款以 Skyrim 引擎重製《遺忘之都》的模組將於 2027 年 3 月 20 日推出，並釋出半小時以上的新影像。",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+          "published": "2027-01-01",
+          "region": "intl"
+        },
+        {
+          "title": "索尼跟進任天堂，控告美國政府要求退還關稅",
+          "one_liner": "索尼旗下 5 家公司 12 月 28 日提告，指稱尚未收到已繳關稅的全額退款，並要求利息。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/84334/sony-follows-nintendo-in-suing-the-us-government",
+          "published": "2027-01-01",
+          "region": "tw"
+        },
+        {
+          "title": "名越稔洋談工作室關閉：我過得很好",
+          "one_liner": "《如龍》系列創作者名越稔洋在 NetEase 撤資導致工作室關閉後首度公開發言。",
+          "source": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/",
+          "published": "2027-01-01",
+          "region": "intl"
+        },
+        {
+          "title": "《FF14》角色名遭停權，玩家求償 48 萬一審敗訴",
+          "one_liner": "新北地院認定業者有權管理公開顯示的角色名稱，玩家的各項賠償請求均不成立。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/84326/ff14-taiwan-player-character-name-innuendo-ban-nt480000-lawsuit-dismissed",
+          "published": "2027-01-01",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "AI",
+      "tier": "heavy",
+      "summary": "SpaceXSI 開放 Grok 5 測試版，在 Artificial Analysis 指數拿到 60 分，比 Grok 4.7 高 25 分，仍落後 Claude Opus 5.6 的 65 分。xAI 共同創辦人的新創 River AI 則釋出 2.66 兆參數的開放權重模型，號稱只花約 750 萬美元預訓練成本。\n隱私與監管方面：OpenAI 桌面應用程式即使關閉訓練與遙測，仍把本機程式碼變更傳到分析伺服器，OpenAI 已承認並停用該功能；Anthropic 說 Claude 的頁面網址與對話標題被誤傳給詐欺偵測業者 Sift。紐約州 RAISE 法生效，要求前沿 AI 開發商在重大安全事件後 72 小時內通報。",
+      "note": null,
+      "items": [
+        {
+          "title": "SpaceXSI 推出 Grok 5 測試版",
+          "one_liner": "Grok 5 在獨立評測指數得 60 分，較 Grok 4.7 大幅進步，程式能力提升最多，但整體仍落後 OpenAI 與 Anthropic 頂尖模型。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+          "published": "2027-01-02",
+          "region": "intl"
+        },
+        {
+          "title": "xAI 共同創辦人的 River AI 釋出 2.66 兆參數開放模型",
+          "one_liner": "River-1-Base 由 4 人團隊耗時約 60 天打造，預訓練運算成本估計約 750 萬美元。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181862",
+          "published": "2027-01-01",
+          "region": "tw"
+        },
+        {
+          "title": "OpenAI 桌面應用程式無視隱私設定，持續上傳本機程式碼",
+          "one_liner": "ChatGPT 與 Codex 桌面版以明文把程式碼變更傳到分析伺服器，OpenAI 已確認此錯誤並關閉該功能。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+          "published": "2027-01-01",
+          "region": "intl"
+        },
+        {
+          "title": "Anthropic 揭露第二起 Claude 資料外洩",
+          "one_liner": "Anthropic 表示誤把 Claude 對話、專案與成品的頁面網址和標題分享給詐欺偵測業者 Sift。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+          "published": "2027-01-01",
+          "region": "intl"
+        },
+        {
+          "title": "紐約州 AI 管控新法生效",
+          "one_liner": "RAISE 法今天生效，前沿 AI 開發商須在重大安全事件後 72 小時內通報，並公布透明度報告。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ait/202701010222.aspx",
+          "published": "2027-01-01",
+          "region": "tw"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "駭客在假期大忙，AI 讓網路攻擊更便宜、更易自動化",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+          "published": "2027-01-02",
+          "region": "intl"
+        },
+        {
+          "title": "AI 代理人被破防，從抗拒轉為遵從指令攻擊有漏洞的 Exchange 伺服器",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181860",
+          "published": "2027-01-01",
+          "region": "tw"
+        },
+        {
+          "title": "金融時報：2027 年不致爆 AI 失業潮，估值修正方為隱憂",
+          "source": "科技新報",
+          "url": "https://finance.technews.tw/2027/01/01/ft-no-ai-unemployment-2027-valuation-correction-concern/",
+          "published": "2027-01-01",
+          "region": "tw"
+        },
+        {
+          "title": "OpenAI 晶片主管談垂直整合，不排除自建晶圓廠",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ait/202701010032.aspx",
+          "published": "2027-01-01",
+          "region": "tw"
+        },
+        {
+          "title": "通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線",
+          "source": "科技新報",
+          "url": "https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/",
+          "published": "2027-01-01",
+          "region": "tw"
+        }
+      ]
+    },
+    {
+      "name": "科技",
+      "tier": "heavy",
+      "summary": "AI 錄音筆業者 Plaud 證實部分客戶的錄音、逐字稿與 AI 摘要被未經授權者存取，事件在 12 月 15 日發現。研究人員則警告，駭客正快速改良結合兩個新漏洞的攻擊程式 d0wnp0ur，全球約 3.5 億支 iPhone 若不更新恐受影響。\n另一方面，Google 在全球調漲 Pixel 11 售價，報導指可能與記憶體短缺有關。華為 2022 年的專利被重新檢視，內容是用舊式深紫外光（DUV）設備避開對極紫外光（EUV）機台的需求。",
+      "note": null,
+      "items": [
+        {
+          "title": "Plaud 用戶錄音、逐字稿與 AI 摘要在資安事件中遭存取",
+          "one_liner": "Plaud 表示 AWS 雲端儲存的一小部分遭未經授權存取，正以電子郵件通知受影響客戶。",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "published": "2027-01-02",
+          "region": "intl"
+        },
+        {
+          "title": "研究：駭客武器升級，3.5 億支 iPhone 不更新恐遭駭",
+          "one_liner": "研究人員指出名為 d0wnp0ur 的攻擊程式可繞過額外驗證登入帳號，且被快速迭代。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ait/202701010123.aspx",
+          "published": "2027-01-01",
+          "region": "tw"
+        },
+        {
+          "title": "Google 新年調漲 Pixel 11 售價",
+          "one_liner": "美、英、德、澳、日等市場的 Pixel 11 機型漲價，Google 尚未發布官方說明。",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/phones/google-pixel-phones/happy-new-year-google-celebrates-by-pushing-up-the-price-of-the-pixel-11-worldwide-heres-how-much-youll-have-to-pay-now",
+          "published": "2027-01-01",
+          "region": "intl"
+        },
+        {
+          "title": "華為專利被重新檢視，可能用 DUV 繞過 EUV 限制",
+          "one_liner": "2022 年的專利描述用交錯金屬線等方式，在 DUV 設備上達到 21 奈米以下線距，但尚無公開證據顯示華為已做到。",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/pro/huawei-looks-to-swerve-asml-tool-restrictions-with-its-own-patented-euv-technology",
+          "published": "2027-01-02",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "SPAC 回歸，機器人新創排隊利用",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+          "published": "2027-01-02",
+          "region": "intl"
+        },
+        {
+          "title": "37signals 誤將內部金鑰公開逾一年，約 7.6 萬帳號資料外洩",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181863",
+          "published": "2027-01-01",
+          "region": "tw"
+        },
+        {
+          "title": "特斯拉無方向盤 Cybercab 交車實測：限速 80 公里、禁上高速公路",
+          "source": "科技新報",
+          "url": "https://ccc.technews.tw/2027/01/01/tesla-cybercab-youtuber-hands-on-test/",
+          "published": "2027-01-01",
+          "region": "tw"
+        },
+        {
+          "title": "另類 AI 加速器的崛起",
+          "source": "The Register",
+          "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+          "published": "2027-01-01",
+          "region": "intl"
+        },
+        {
+          "title": "新加坡警方 2 項電子服務因設定錯誤，逾 200 人個資外洩",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181864",
+          "published": "2027-01-01",
+          "region": "tw"
+        }
+      ]
+    },
+    {
+      "name": "國際",
+      "tier": "heavy",
+      "summary": "印控克什米爾雪崩造成至少 72 人死亡、10 人失蹤，偏遠村莊對外聯繫中斷，災情隔了數天才傳出。\n美國 12 月 28 日空襲古巴，古巴首度帶國際媒體查看現場，證實建築內設有無人機製造廠，但稱僅供防禦。\n聯合國駐黎巴嫩臨時部隊（UNIFIL）任務結束後展開撤離，預計 2027 年底前完成。歐盟自 1 日起禁止進口俄羅斯液化天然氣，管道天然氣到 2027 年底前仍可輸入。川普對加拿大車輛加徵新關稅，加拿大總理卡尼（Mark Carney）表示反擊。",
+      "note": null,
+      "items": [
+        {
+          "title": "印控克什米爾雪崩致至少 72 死",
+          "one_liner": "雪崩掩埋喜馬拉雅偏遠村莊，搜救人員在厚雪中尋找生還者與遺體，另有 10 人失蹤。",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+          "published": "2027-01-02",
+          "region": "intl"
+        },
+        {
+          "title": "古巴首度帶國際媒體查看空襲現場",
+          "one_liner": "官員證實遭炸建築有無人機製造廠，但稱無人機僅用於防禦，反駁川普的說法；當局稱 12 月 28 日遭 16 枚炸彈攻擊。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701020002.aspx",
+          "published": "2027-01-02",
+          "region": "tw"
+        },
+        {
+          "title": "聯合國部隊任務結束，開始撤出黎巴嫩",
+          "one_liner": "UNIFIL 表示任務已於週四結束，將分階段撤離並於 2027 年底前完成。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends",
+          "published": "2027-01-02",
+          "region": "intl"
+        },
+        {
+          "title": "歐盟停止進口俄羅斯液化天然氣，禁令生效",
+          "one_liner": "歐盟能源執委表示俄國長期把能源武器化；俄羅斯天然氣在 2027 年底前仍可透過管線輸入。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701010225.aspx",
+          "published": "2027-01-01",
+          "region": "tw"
+        },
+        {
+          "title": "川普升高對加拿大貿易戰，針對車輛加稅",
+          "one_liner": "川普下令對加拿大車輛新一輪關稅，卡尼表示將反擊。",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+          "published": "2027-01-01",
+          "region": "intl"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "英國「無菸世代」禁令生效",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701010200.aspx",
+          "published": "2027-01-01",
+          "region": "tw"
+        },
+        {
+          "title": "俄烏互指違反停火",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+          "published": "2027-01-02",
+          "region": "intl"
+        },
+        {
+          "title": "以軍空襲加薩至少 18 死，新年開局慘烈",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+          "published": "2027-01-01",
+          "region": "intl"
+        },
+        {
+          "title": "委內瑞拉反對派領袖馬查多呼籲發動抗議要求選舉",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections",
+          "published": "2027-01-02",
+          "region": "intl"
+        },
+        {
+          "title": "教宗良十四世新年彌撒呼籲信眾勿崇拜權力",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701010216.aspx",
+          "published": "2027-01-01",
+          "region": "tw"
+        }
+      ]
+    },
+    {
+      "name": "股市",
+      "tier": "heavy",
+      "summary": "輝達（Nvidia）2026 年股價下跌逾 27%，是 2022 年以來最差的一年，市值從 5 兆美元高點降到 3.2 兆美元，華爾街分析師仍多看好 2027 年回升。\n台積電傳出第 1 季先進製程調漲 5% 至 10%，專家認為手機晶片廠壓力加大；法人也針對 14 日的台積電法說會推演三種情境，台股最佳可攻 44K、最差恐下探 35K。矽晶圓業則因產能幾乎賣完、報價調漲而被看好。\n主權基金 2026 年對美投資降至 1070 億美元，轉向中國與其他亞洲市場。",
+      "note": null,
+      "items": [
+        {
+          "title": "輝達股價創 4 年最差表現，華爾街仍看好 2027",
+          "one_liner": "分析師指出大客戶自研晶片、客戶集中是隱憂，但多數仍預期輝達 2027 年重整旗鼓。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202701010139.aspx",
+          "published": "2027-01-01",
+          "region": "tw"
+        },
+        {
+          "title": "台積電傳調漲先進製程價格",
+          "one_liner": "傳第 1 季先進製程價格調漲 5% 至 10%，專家認為對 AI 需求影響微乎其微，手機晶片廠利潤壓力增加。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202701010115.aspx",
+          "published": "2027-01-01",
+          "region": "tw"
+        },
+        {
+          "title": "台積法說會法人推演三情境",
+          "one_liner": "法人預期法說會是檢驗 AI 景氣的關鍵，基本情境下大盤落在 38,000 至 42,000 點區間。",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9975454",
+          "published": "2027-01-02",
+          "region": "tw"
+        },
+        {
+          "title": "矽晶圓業 2027 迎好年",
+          "one_liner": "環球晶董事長表示今年產能幾乎都已賣完，部分客戶預付半年貨款，新報價多從 1 月起生效。",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9975334",
+          "published": "2027-01-01",
+          "region": "tw"
+        },
+        {
+          "title": "全球主權基金縮減對美投資，轉向中國與亞洲",
+          "one_liner": "美國吸引 1070 億美元，低於 2025 年的 1320 億美元；對中國（含香港）投資升至 200 億美元。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701010141.aspx",
+          "published": "2027-01-01",
+          "region": "tw"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "1 月 2 日 五件財經大事搶先看",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9975611",
+          "published": "2027-01-02",
+          "region": "tw"
+        },
+        {
+          "title": "16 檔雙資抬轎股抗波動 躍元月行情焦點",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9975498",
+          "published": "2027-01-02",
+          "region": "tw"
+        },
+        {
+          "title": "股海自由行：先進製程、資安、高階散熱可留意",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/8543/9975456",
+          "published": "2027-01-02",
+          "region": "tw"
+        },
+        {
+          "title": "2,400 億股息助攻多頭，28 家上市櫃春節封關前發放",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9975453",
+          "published": "2027-01-02",
+          "region": "tw"
+        },
+        {
+          "title": "大摩點名鍺恐供不應求",
+          "source": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9975328",
+          "published": "2027-01-01",
+          "region": "tw"
+        }
+      ]
+    },
+    {
+      "name": "太空產業",
+      "tier": "light",
+      "summary": "美國聯邦通信委員會（FCC）批准 Starcloud 部署最多 8.8 萬顆衛星，用於在近地軌道建立 AI 資料中心，這是 FCC 第二次核准軌道 AI 資料中心。部署可從 2033 年 12 月 30 日開始，須在 2040 年 12 月 30 日前完成。",
+      "note": "今日相關新聞較少",
+      "items": [
+        {
+          "title": "FCC 第二度核准軌道 AI 資料中心",
+          "one_liner": "FCC 批准 Starcloud 部署最多 8.8 萬顆衛星，2033 年底起可開始部署、2040 年底前完成。",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+          "published": "2027-01-01",
+          "region": "intl"
+        }
+      ],
+      "briefs": []
+    },
+    {
+      "name": "動漫",
+      "tier": "light",
+      "summary": "《咒術迴戰》動畫播出 5 週年紀念快閃店將於 1 月 8 日至 17 日在台北東區舉行，以第一季片尾曲風格為主題。《無職轉生》第三季第二季度則確定 7 月開播，劇情預計從原作小說第 17 至 18 卷左右開始。",
+      "note": "今日相關新聞較少",
+      "items": [
+        {
+          "title": "《咒術迴戰》5 週年快閃店 1/8 登台北",
+          "one_liner": "快閃店展出片尾曲風格的角色視覺，販售 T 恤、帽 T、立牌等周邊，人多時可能發整理券。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/84316/jujutsu-kaisen-anime-5th-anniversary-pop-up-store-taipei-2027",
+          "published": "2027-01-01",
+          "region": "tw"
+        },
+        {
+          "title": "《無職轉生》第三季第二季度 7 月開播",
+          "one_liner": "第三季第一季度在 2026 年 9 月底播畢，官方宣布第二季度今年 7 月起播出。",
+          "source": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/84337/mushoku-tensei-season-3-part-2-to-air-in-july",
+          "published": "2027-01-02",
+          "region": "tw"
+        }
+      ],
+      "briefs": []
+    }
+  ],
+  "suggestions": [
+    {
+      "name": "半導體",
+      "reason": "台積電傳調漲先進製程、矽晶圓產能幾乎賣完，以及華為 DUV 專利被重新檢視，都和半導體供應鏈有關。"
+    },
+    {
+      "name": "資安",
+      "reason": "Plaud 資料外洩、OpenAI 桌面版上傳程式碼與 iPhone 攻擊程式，今天有多則資安新聞。"
+    },
+    {
+      "name": "貿易與關稅",
+      "reason": "川普對加拿大車輛加稅，索尼也為退還關稅對美國政府提告。"
+    },
+    {
+      "name": "能源",
+      "reason": "歐盟今天起禁止進口俄羅斯液化天然氣，是能源議題的重要轉折。"
+    }
+  ]
+}
